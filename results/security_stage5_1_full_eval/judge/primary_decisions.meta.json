@@ -1,0 +1,10 @@
+{
+  "model_key": "primary",
+  "judge_model": "Qwen2.5-7B-Instruct",
+  "jobs_requested": 996,
+  "rows_total": 2196,
+  "load_seconds": 6.527450570836663,
+  "max_new_tokens": 160,
+  "temperature": 0,
+  "peak_gpu_gib": 14.360449314117432
+}

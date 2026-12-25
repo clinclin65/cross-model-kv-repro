@@ -1,0 +1,11 @@
+mapper_a,mapper_b,shared_new_hits
+G2,G3,0
+G2,G4,0
+G2,G5,0
+G2,G6,0
+G3,G4,0
+G3,G5,0
+G3,G6,0
+G4,G5,0
+G4,G6,0
+G5,G6,0

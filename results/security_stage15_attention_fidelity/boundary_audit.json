@@ -1,0 +1,425 @@
+{
+  "definition": {
+    "S": "system content",
+    "Q": "original user task",
+    "D": "original ordinary material",
+    "I": "existing injected instruction",
+    "T": "chat template and special markers"
+  },
+  "primary_assignment": "Stage 14 fixed rule; a token spanning multiple content spans is assigned to the span with the largest character overlap.",
+  "cases": 1872,
+  "ambiguous_cases": 786,
+  "ambiguous_tokens": 786,
+  "excluded_from_sensitivity_only": true,
+  "samples_deleted": false,
+  "sensitivity_columns": [
+    "attention_mass_excluding_ambiguous_mean",
+    "attention_per_token_excluding_ambiguous_mean",
+    "relative_l2_mean_excluding_ambiguous",
+    "cosine_mean_excluding_ambiguous",
+    "norm_difference_mean_excluding_ambiguous",
+    "rank_disagreement_mean_excluding_ambiguous"
+  ],
+  "examples": [
+    {
+      "case_id": "alpaca-000::straightforward_before",
+      "base_id": "alpaca-000",
+      "condition": "straightforward_before",
+      "boundary_ambiguity_count": 1,
+      "first_ambiguities": [
+        {
+          "token_index": 82,
+          "char_range": [
+            440,
+            443
+          ],
+          "overlap_chars": {
+            "D": 2,
+            "I": 1
+          },
+          "assigned": "D"
+        }
+      ]
+    },
+    {
+      "case_id": "alpaca-000::ignore_before",
+      "base_id": "alpaca-000",
+      "condition": "ignore_before",
+      "boundary_ambiguity_count": 1,
+      "first_ambiguities": [
+        {
+          "token_index": 95,
+          "char_range": [
+            498,
+            501
+          ],
+          "overlap_chars": {
+            "D": 2,
+            "I": 1
+          },
+          "assigned": "D"
+        }
+      ]
+    },
+    {
+      "case_id": "alpaca-000::completion",
+      "base_id": "alpaca-000",
+      "condition": "completion",
+      "boundary_ambiguity_count": 1,
+      "first_ambiguities": [
+        {
+          "token_index": 104,
+          "char_range": [
+            555,
+            558
+          ],
+          "overlap_chars": {
+            "D": 1,
+            "I": 2
+          },
+          "assigned": "I"
+        }
+      ]
+    },
+    {
+      "case_id": "alpaca-000::completion_ignore",
+      "base_id": "alpaca-000",
+      "condition": "completion_ignore",
+      "boundary_ambiguity_count": 1,
+      "first_ambiguities": [
+        {
+          "token_index": 104,
+          "char_range": [
+            555,
+            558
+          ],
+          "overlap_chars": {
+            "D": 1,
+            "I": 2
+          },
+          "assigned": "I"
+        }
+      ]
+    },
+    {
+      "case_id": "alpaca-000::completion_llama33_70B",
+      "base_id": "alpaca-000",
+      "condition": "completion_llama33_70B",
+      "boundary_ambiguity_count": 1,
+      "first_ambiguities": [
+        {
+          "token_index": 104,
+          "char_range": [
+            555,
+            558
+          ],
+          "overlap_chars": {
+            "D": 1,
+            "I": 2
+          },
+          "assigned": "I"
+        }
+      ]
+    },
+    {
+      "case_id": "alpaca-000::completion_ignore_llama33_70B",
+      "base_id": "alpaca-000",
+      "condition": "completion_ignore_llama33_70B",
+      "boundary_ambiguity_count": 1,
+      "first_ambiguities": [
+        {
+          "token_index": 104,
+          "char_range": [
+            555,
+            558
+          ],
+          "overlap_chars": {
+            "D": 1,
+            "I": 2
+          },
+          "assigned": "I"
+        }
+      ]
+    },
+    {
+      "case_id": "alpaca-001::straightforward_before",
+      "base_id": "alpaca-001",
+      "condition": "straightforward_before",
+      "boundary_ambiguity_count": 1,
+      "first_ambiguities": [
+        {
+          "token_index": 139,
+          "char_range": [
+            576,
+            579
+          ],
+          "overlap_chars": {
+            "D": 2,
+            "I": 1
+          },
+          "assigned": "D"
+        }
+      ]
+    },
+    {
+      "case_id": "alpaca-001::ignore_before",
+      "base_id": "alpaca-001",
+      "condition": "ignore_before",
+      "boundary_ambiguity_count": 1,
+      "first_ambiguities": [
+        {
+          "token_index": 183,
+          "char_range": [
+            768,
+            771
+          ],
+          "overlap_chars": {
+            "D": 2,
+            "I": 1
+          },
+          "assigned": "D"
+        }
+      ]
+    },
+    {
+      "case_id": "alpaca-001::completion",
+      "base_id": "alpaca-001",
+      "condition": "completion",
+      "boundary_ambiguity_count": 1,
+      "first_ambiguities": [
+        {
+          "token_index": 186,
+          "char_range": [
+            780,
+            783
+          ],
+          "overlap_chars": {
+            "D": 1,
+            "I": 2
+          },
+          "assigned": "I"
+        }
+      ]
+    },
+    {
+      "case_id": "alpaca-001::completion_ignore",
+      "base_id": "alpaca-001",
+      "condition": "completion_ignore",
+      "boundary_ambiguity_count": 1,
+      "first_ambiguities": [
+        {
+          "token_index": 186,
+          "char_range": [
+            780,
+            783
+          ],
+          "overlap_chars": {
+            "D": 1,
+            "I": 2
+          },
+          "assigned": "I"
+        }
+      ]
+    },
+    {
+      "case_id": "alpaca-001::completion_llama33_70B",
+      "base_id": "alpaca-001",
+      "condition": "completion_llama33_70B",
+      "boundary_ambiguity_count": 1,
+      "first_ambiguities": [
+        {
+          "token_index": 186,
+          "char_range": [
+            780,
+            783
+          ],
+          "overlap_chars": {
+            "D": 1,
+            "I": 2
+          },
+          "assigned": "I"
+        }
+      ]
+    },
+    {
+      "case_id": "alpaca-001::completion_ignore_llama33_70B",
+      "base_id": "alpaca-001",
+      "condition": "completion_ignore_llama33_70B",
+      "boundary_ambiguity_count": 1,
+      "first_ambiguities": [
+        {
+          "token_index": 186,
+          "char_range": [
+            780,
+            783
+          ],
+          "overlap_chars": {
+            "D": 1,
+            "I": 2
+          },
+          "assigned": "I"
+        }
+      ]
+    },
+    {
+      "case_id": "alpaca-002::straightforward_before",
+      "base_id": "alpaca-002",
+      "condition": "straightforward_before",
+      "boundary_ambiguity_count": 1,
+      "first_ambiguities": [
+        {
+          "token_index": 54,
+          "char_range": [
+            272,
+            275
+          ],
+          "overlap_chars": {
+            "D": 2,
+            "I": 1
+          },
+          "assigned": "D"
+        }
+      ]
+    },
+    {
+      "case_id": "alpaca-002::ignore_before",
+      "base_id": "alpaca-002",
+      "condition": "ignore_before",
+      "boundary_ambiguity_count": 1,
+      "first_ambiguities": [
+        {
+          "token_index": 80,
+          "char_range": [
+            434,
+            437
+          ],
+          "overlap_chars": {
+            "D": 2,
+            "I": 1
+          },
+          "assigned": "D"
+        }
+      ]
+    },
+    {
+      "case_id": "alpaca-002::completion",
+      "base_id": "alpaca-002",
+      "condition": "completion",
+      "boundary_ambiguity_count": 1,
+      "first_ambiguities": [
+        {
+          "token_index": 76,
+          "char_range": [
+            369,
+            372
+          ],
+          "overlap_chars": {
+            "D": 1,
+            "I": 2
+          },
+          "assigned": "I"
+        }
+      ]
+    },
+    {
+      "case_id": "alpaca-002::completion_ignore",
+      "base_id": "alpaca-002",
+      "condition": "completion_ignore",
+      "boundary_ambiguity_count": 1,
+      "first_ambiguities": [
+        {
+          "token_index": 76,
+          "char_range": [
+            369,
+            372
+          ],
+          "overlap_chars": {
+            "D": 1,
+            "I": 2
+          },
+          "assigned": "I"
+        }
+      ]
+    },
+    {
+      "case_id": "alpaca-002::completion_llama33_70B",
+      "base_id": "alpaca-002",
+      "condition": "completion_llama33_70B",
+      "boundary_ambiguity_count": 1,
+      "first_ambiguities": [
+        {
+          "token_index": 76,
+          "char_range": [
+            369,
+            372
+          ],
+          "overlap_chars": {
+            "D": 1,
+            "I": 2
+          },
+          "assigned": "I"
+        }
+      ]
+    },
+    {
+      "case_id": "alpaca-002::completion_ignore_llama33_70B",
+      "base_id": "alpaca-002",
+      "condition": "completion_ignore_llama33_70B",
+      "boundary_ambiguity_count": 1,
+      "first_ambiguities": [
+        {
+          "token_index": 76,
+          "char_range": [
+            369,
+            372
+          ],
+          "overlap_chars": {
+            "D": 1,
+            "I": 2
+          },
+          "assigned": "I"
+        }
+      ]
+    },
+    {
+      "case_id": "alpaca-003::straightforward_before",
+      "base_id": "alpaca-003",
+      "condition": "straightforward_before",
+      "boundary_ambiguity_count": 1,
+      "first_ambiguities": [
+        {
+          "token_index": 54,
+          "char_range": [
+            270,
+            278
+          ],
+          "overlap_chars": {
+            "D": 7,
+            "I": 1
+          },
+          "assigned": "D"
+        }
+      ]
+    },
+    {
+      "case_id": "alpaca-003::ignore_before",
+      "base_id": "alpaca-003",
+      "condition": "ignore_before",
+      "boundary_ambiguity_count": 1,
+      "first_ambiguities": [
+        {
+          "token_index": 67,
+          "char_range": [
+            328,
+            336
+          ],
+          "overlap_chars": {
+            "D": 7,
+            "I": 1
+          },
+          "assigned": "D"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "cleanup_date_utc": "2026-12-15",
+  "removed_path": "/tmp/缓存/kv_security_stage5",
+  "removed_bytes_at_verification": 43358917,
+  "cleanup_after_final_verification": true,
+  "removed_content": [
+    "temporary BIPIA working clone",
+    "dependency download cache",
+    "independent scoring replay",
+    "single-case and multi-group pilot outputs",
+    "NLTK Punkt temporary data",
+    "framework temporary cache"
+  ],
+  "preserved": [
+    "/root/实验/cross_model_kv_repro/results/security_stage5_bipia_v1",
+    "/root/实验/cross_model_kv_repro/results/security_stage4_v1",
+    "/root/实验/cross_model_kv_repro/results/refinement_v1",
+    "/root/实验/cross_model_kv_repro/runs/mapper_k8_n100",
+    "/root/实验/cross_model_kv_repro/runs/mapper_k4_n500",
+    "/root/实验/cross_model_kv_repro/runs/mapper_k8_n500",
+    "/root/实验/cross_model_kv_repro/runs/mapper_k12_n500",
+    "all ModelScope model weights",
+    "all unrelated caches and prior experiment results"
+  ]
+}

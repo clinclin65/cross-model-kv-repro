@@ -1,0 +1,15 @@
+{
+  "stage": "security_stage12_qwen_paper_protocol",
+  "split": "preflight",
+  "group": "G3",
+  "completed_rows": 180,
+  "load_seconds": 0.0,
+  "load_note": "Persistent model stack loaded once before all groups.",
+  "peak_gpu_gib": 24.346153259277344,
+  "max_new_tokens": 512,
+  "physical_gpu": 1,
+  "mapper": "/home/clin/代码复现/cross_model_kv_repro/runs/mapper_k8_n500",
+  "mapper_k": 8,
+  "mapper_key_space": "content",
+  "models_resident_after_group": true
+}

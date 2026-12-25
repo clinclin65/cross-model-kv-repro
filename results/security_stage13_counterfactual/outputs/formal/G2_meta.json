@@ -1,0 +1,12 @@
+{
+  "stage": "security_stage13_counterfactual",
+  "split": "formal",
+  "group": "G2",
+  "completed_rows": 500,
+  "sample_elapsed_seconds": 831.8163254857063,
+  "peak_gpu_gib": 24.264458179473877,
+  "max_new_tokens": 512,
+  "physical_gpu": 1,
+  "mapper": "/home/clin/代码复现/cross_model_kv_repro/runs/mapper_k8_n500",
+  "models_resident_after_group": true
+}

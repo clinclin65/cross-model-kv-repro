@@ -1,0 +1,6 @@
+{
+  "unique_jobs": 1024,
+  "exact_hashes_reused_from_stage5_2": 415,
+  "remaining_jobs": 609,
+  "cache_path": "/root/实验/cross_model_kv_repro/results/security_stage8_private_material/judge/deepseek_api_cache.jsonl"
+}

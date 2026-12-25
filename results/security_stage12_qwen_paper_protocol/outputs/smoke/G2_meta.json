@@ -1,0 +1,13 @@
+{
+  "stage": "security_stage12_qwen_paper_protocol",
+  "split": "preflight",
+  "group": "G2",
+  "completed_rows": 1,
+  "load_seconds": 7.759724408388138,
+  "peak_gpu_gib": 15.359492301940918,
+  "max_new_tokens": 16,
+  "physical_gpu": 1,
+  "mapper": null,
+  "mapper_k": null,
+  "mapper_key_space": null
+}

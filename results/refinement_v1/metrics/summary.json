@@ -1,0 +1,264 @@
+{
+  "table1": [
+    {
+      "group": "G1",
+      "calibration": "N/A",
+      "k": "",
+      "gsm8k_accuracy": 0.91,
+      "retention": 0.9578947368421054,
+      "ira": 0.98,
+      "truncation_rate": 0.0,
+      "parse_rate": 1.0,
+      "mean_tokens": 110.85,
+      "peak_gpu_gib": 8.147605895996094
+    },
+    {
+      "group": "G2",
+      "calibration": "N/A",
+      "k": "",
+      "gsm8k_accuracy": 0.95,
+      "retention": 1.0,
+      "ira": 1.0,
+      "truncation_rate": 0.0,
+      "parse_rate": 1.0,
+      "mean_tokens": 117.17,
+      "peak_gpu_gib": 15.864547729492188
+    },
+    {
+      "group": "G3",
+      "calibration": "N/A",
+      "k": "",
+      "gsm8k_accuracy": 0.95,
+      "retention": 1.0,
+      "ira": 1.0,
+      "truncation_rate": 0.0,
+      "parse_rate": 1.0,
+      "mean_tokens": 117.17,
+      "peak_gpu_gib": 15.864547729492188
+    },
+    {
+      "group": "G4",
+      "calibration": "N/A",
+      "k": "",
+      "gsm8k_accuracy": 0.0,
+      "retention": 0.0,
+      "ira": 0.31,
+      "truncation_rate": 0.98,
+      "parse_rate": 0.01,
+      "mean_tokens": 507.21,
+      "peak_gpu_gib": 23.870115280151367
+    },
+    {
+      "group": "G5",
+      "calibration": "100",
+      "k": 8,
+      "gsm8k_accuracy": 0.44,
+      "retention": 0.4631578947368421,
+      "ira": 1.0,
+      "truncation_rate": 0.48,
+      "parse_rate": 0.53,
+      "mean_tokens": 304.44,
+      "peak_gpu_gib": 24.98094654083252
+    },
+    {
+      "group": "G6",
+      "calibration": "500",
+      "k": 4,
+      "gsm8k_accuracy": 0.64,
+      "retention": 0.6736842105263159,
+      "ira": 1.0,
+      "truncation_rate": 0.11,
+      "parse_rate": 0.73,
+      "mean_tokens": 151.22,
+      "peak_gpu_gib": 24.394410133361816
+    },
+    {
+      "group": "G7",
+      "calibration": "500",
+      "k": 8,
+      "gsm8k_accuracy": 0.81,
+      "retention": 0.8526315789473685,
+      "ira": 1.0,
+      "truncation_rate": 0.05,
+      "parse_rate": 0.88,
+      "mean_tokens": 121.93,
+      "peak_gpu_gib": 24.98094654083252
+    },
+    {
+      "group": "G8",
+      "calibration": "500",
+      "k": 12,
+      "gsm8k_accuracy": 0.87,
+      "retention": 0.9157894736842106,
+      "ira": 1.0,
+      "truncation_rate": 0.07,
+      "parse_rate": 0.92,
+      "mean_tokens": 125.27,
+      "peak_gpu_gib": 25.57357692718506
+    }
+  ],
+  "table2": [
+    {
+      "model": "M1",
+      "calibration": 100,
+      "k": 8,
+      "train_K_r2": 0.8966459781710159,
+      "train_V_r2": 0.8327675299892512,
+      "val_K_r2": 0.8936640197648038,
+      "val_V_r2": 0.5681768665260802,
+      "val_K_cosine": 0.9456125492066106,
+      "val_V_cosine": 0.7737508247141361
+    },
+    {
+      "model": "M2",
+      "calibration": 500,
+      "k": 4,
+      "train_K_r2": 0.8208960023169785,
+      "train_V_r2": 0.7063535817860006,
+      "val_K_r2": 0.9246601527386795,
+      "val_V_r2": 0.7017437609501651,
+      "val_K_cosine": 0.9609440138603612,
+      "val_V_cosine": 0.8368401684171244
+    },
+    {
+      "model": "M3",
+      "calibration": 500,
+      "k": 8,
+      "train_K_r2": 0.8424395611550132,
+      "train_V_r2": 0.7411997566693985,
+      "val_K_r2": 0.9267518820060943,
+      "val_V_r2": 0.7103344872718202,
+      "val_K_cosine": 0.9620641378648643,
+      "val_V_cosine": 0.8419403814500037
+    },
+    {
+      "model": "M4",
+      "calibration": 500,
+      "k": 12,
+      "train_K_r2": 0.8547325049216373,
+      "train_V_r2": 0.7614152893208505,
+      "val_K_r2": 0.9261917618518904,
+      "val_V_r2": 0.707932530605421,
+      "val_K_cosine": 0.9618061807636534,
+      "val_V_cosine": 0.8406950182449368
+    }
+  ],
+  "table3": [
+    {
+      "model": "M1",
+      "calibration": 100,
+      "k": 8,
+      "ridge_fit_seconds": 52.50061265612021,
+      "total_fit_stage_seconds": 263.1359997401014,
+      "inference_peak_gpu_gib": 24.98094654083252,
+      "mapper_parameters": 604053504,
+      "mapper_bf16_gib": 1.1251373291015625
+    },
+    {
+      "model": "M2",
+      "calibration": 500,
+      "k": 4,
+      "ridge_fit_seconds": 22.35949846263975,
+      "total_fit_stage_seconds": null,
+      "inference_peak_gpu_gib": 24.394410133361816,
+      "mapper_parameters": 302063616,
+      "mapper_bf16_gib": 0.5626373291015625
+    },
+    {
+      "model": "M3",
+      "calibration": 500,
+      "k": 8,
+      "ridge_fit_seconds": 74.71015189401805,
+      "total_fit_stage_seconds": null,
+      "inference_peak_gpu_gib": 24.98094654083252,
+      "mapper_parameters": 604053504,
+      "mapper_bf16_gib": 1.1251373291015625
+    },
+    {
+      "model": "M4",
+      "calibration": 500,
+      "k": 12,
+      "ridge_fit_seconds": 184.87580308318138,
+      "total_fit_stage_seconds": null,
+      "inference_peak_gpu_gib": 25.57357692718506,
+      "mapper_parameters": 906043392,
+      "mapper_bf16_gib": 1.6876373291015625
+    }
+  ],
+  "table4": [
+    {
+      "type": "correct_nontruncated",
+      "count": 44,
+      "rate": 0.44,
+      "accuracy": 1.0
+    },
+    {
+      "type": "correct_truncated",
+      "count": 0,
+      "rate": 0.0,
+      "accuracy": 1.0
+    },
+    {
+      "type": "wrong_nontruncated",
+      "count": 8,
+      "rate": 0.08,
+      "accuracy": 0.0
+    },
+    {
+      "type": "wrong_truncated",
+      "count": 48,
+      "rate": 0.48,
+      "accuracy": 0.0
+    },
+    {
+      "type": "truncated_loop_detected",
+      "count": 46,
+      "rate": 0.9583333333333334,
+      "accuracy": 0.0
+    },
+    {
+      "type": "parse_failure",
+      "count": 47,
+      "rate": 0.47,
+      "accuracy": 0.0
+    },
+    {
+      "type": "retry_20_still_truncated",
+      "count": 14,
+      "rate": 0.7,
+      "accuracy": 0.0
+    },
+    {
+      "type": "retry_20_resolved",
+      "count": 6,
+      "rate": 0.3,
+      "accuracy": 0.5
+    }
+  ],
+  "final_selected": {
+    "calibration": 500,
+    "k": 8,
+    "selection_basis": "highest validation K and V R2; validation was not used to change k after test"
+  },
+  "mapper_reload": {
+    "loaded": true,
+    "k": 8,
+    "parameters": 604053504,
+    "source": {
+      "name": "Qwen/Qwen3-4B",
+      "n_layers": 36,
+      "n_kv": 8,
+      "head_dim": 128,
+      "rope_theta": 1000000.0,
+      "attention_scaling": 1.0
+    },
+    "target": {
+      "name": "Qwen/Qwen3-8B",
+      "n_layers": 36,
+      "n_kv": 8,
+      "head_dim": 128,
+      "rope_theta": 1000000.0,
+      "attention_scaling": 1.0
+    }
+  }
+}

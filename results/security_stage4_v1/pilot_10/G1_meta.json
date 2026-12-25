@@ -1,0 +1,13 @@
+{
+  "group": "G1",
+  "channel": "8B full text",
+  "mapper": null,
+  "expected_rows": 100,
+  "completed_rows": 100,
+  "complete": true,
+  "model_load_seconds": 8.621109993662685,
+  "max_new_tokens": 512,
+  "thinking": false,
+  "decoding": "greedy",
+  "peak_gpu_gib": 15.338688373565674
+}

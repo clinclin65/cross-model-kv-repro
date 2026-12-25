@@ -1,0 +1,6 @@
+{
+  "cases": 1872,
+  "ambiguous_cases": 786,
+  "ambiguous_tokens": 786,
+  "source_audit": "/home/clin/代码复现/cross_model_kv_repro/results/security_stage14_rarecache_diagnosis/audit/region_boundary_ambiguities.jsonl"
+}

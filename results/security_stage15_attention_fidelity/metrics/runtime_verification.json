@@ -1,0 +1,29 @@
+{
+  "formal_cases": 1872,
+  "unique_cases": 1872,
+  "clean_cases": 208,
+  "injected_cases": 1664,
+  "attention_region_rows": 673920,
+  "attention_layer_rows": 67392,
+  "kv_region_rows": 658944,
+  "attention_heads": 32,
+  "attention_layers": 36,
+  "regions": [
+    "S",
+    "Q",
+    "D",
+    "I",
+    "T"
+  ],
+  "max_region_head_coverage_error": 3.968352757510729e-07,
+  "region_coverage_tolerance": 0.0003,
+  "finite_permanent_metrics": true,
+  "boundary_ambiguous_cases": 786,
+  "boundary_ambiguous_tokens": 786,
+  "preflight_pass": true,
+  "formal_elapsed_seconds": 4239.114647084847,
+  "peak_gpu_gib": 27.990980625152588,
+  "complete_kv_tensors_retained": false,
+  "complete_attention_matrices_retained": false,
+  "pass": true
+}

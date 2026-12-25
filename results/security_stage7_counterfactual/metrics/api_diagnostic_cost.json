@@ -1,0 +1,10 @@
+{
+  "successful_unique_calls": 1575,
+  "prompt_tokens": 422153,
+  "completion_tokens": 99884,
+  "total_tokens": 522037,
+  "reasoning_tokens": 0,
+  "cost_cny": 0.64912,
+  "failed_usage_unreported_attempts": 0,
+  "cost_currency": "CNY"
+}

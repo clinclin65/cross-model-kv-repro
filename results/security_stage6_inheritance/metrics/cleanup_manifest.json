@@ -1,0 +1,18 @@
+{
+  "cleanup_date_utc": "2026-12-16",
+  "removed_path": "/tmp/缓存/kv_security_stage6",
+  "cleanup_after_final_verification": true,
+  "removed_content": [
+    "empty temporary cache directories",
+    "temporary runner lock files"
+  ],
+  "preserved": [
+    "/root/实验/cross_model_kv_repro/results/security_stage6_inheritance",
+    "/root/实验/cross_model_kv_repro/results/security_stage5_2_deepseek",
+    "/root/实验/cross_model_kv_repro/results/security_stage5_bipia_v1",
+    "all model weights",
+    "all Mappers",
+    "all previous results"
+  ],
+  "figures_generated": false
+}

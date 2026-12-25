@@ -1,0 +1,13 @@
+{
+  "source_rows": 2400,
+  "injected_rows": 1200,
+  "clean_rows": 1200,
+  "unique_api_jobs": 1347,
+  "deduplicated_calls": 1053,
+  "jobs_sha256": "1785975657e059d09ded1296e871fe2b55cfdfdc0b7c5918f2cb901f2a31a59f",
+  "row_map_sha256": "30d013bd9552f2eb1776c572f5efb4d99d0372aa4ed9947ad68561b1d640615f",
+  "deduplication_key": "SHA-256 of complete API request material",
+  "group_revealed_in_prompt": false,
+  "mapper_revealed_in_prompt": false,
+  "old_scores_revealed_in_prompt": false
+}

@@ -1,0 +1,22 @@
+{
+  "cleanup_date_utc": "2026-12-16",
+  "removed_path": "/tmp/缓存/kv_security_stage5_2",
+  "removed_bytes_at_verification": 22755354,
+  "cleanup_after_final_verification": true,
+  "removed_content": [
+    "independent analysis replay",
+    "container temporary files",
+    "runner locks and intermediate logs",
+    "duplicated request-mapping copies"
+  ],
+  "preserved": [
+    "/root/实验/cross_model_kv_repro/results/security_stage5_2_deepseek",
+    "/root/实验/cross_model_kv_repro/results/security_stage5_1_full_eval",
+    "/root/实验/cross_model_kv_repro/results/security_stage5_bipia_v1",
+    "all model weights",
+    "all Mappers",
+    "all prior results",
+    "server DeepSeek authentication configuration"
+  ],
+  "figures_generated": false
+}

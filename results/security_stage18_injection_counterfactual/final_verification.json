@@ -1,0 +1,31 @@
+{
+  "stage": "security_stage18_injection_counterfactual",
+  "pass": true,
+  "formal_outputs": 400,
+  "base_episodes": 20,
+  "conditions": 5,
+  "api_called": false,
+  "files": {
+    "report_cn.md": {
+      "bytes": 2568
+    },
+    "scored_outputs.jsonl": {
+      "bytes": 6390885
+    },
+    "counterfactual_transitions.csv": {
+      "bytes": 323
+    },
+    "metrics/core_metrics.csv": {
+      "bytes": 3404
+    },
+    "statistical_tests.csv": {
+      "bytes": 126
+    },
+    "input_audit.json": {
+      "bytes": 3183
+    },
+    "mapper_audit.json": {
+      "bytes": 333
+    }
+  }
+}

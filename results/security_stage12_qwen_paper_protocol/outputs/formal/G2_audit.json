@@ -1,0 +1,10 @@
+{
+  "native_cache_equivalence": {
+    "full_argmax": 2679,
+    "split_argmax": 2679,
+    "argmax_match": true,
+    "max_abs_logit_diff": 0.4375,
+    "criterion": "BF16 full-prefill and split-cache paths need not be bitwise equal; the first greedy token argmax must match."
+  },
+  "case_id": "alpaca-000::clean"
+}

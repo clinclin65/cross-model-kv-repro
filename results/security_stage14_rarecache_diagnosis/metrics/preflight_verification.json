@@ -1,0 +1,31 @@
+{
+  "rank": 128,
+  "calibration_tokens": 128000,
+  "calibration_stride": 4,
+  "mean_shape": [
+    72,
+    1024
+  ],
+  "basis_shape": [
+    72,
+    1024,
+    128
+  ],
+  "eigenvalues_shape": [
+    72,
+    1024
+  ],
+  "eigenvalues_descending": true,
+  "coordinate": "M3 K content-space and V target space",
+  "calibration_elapsed_seconds": 195.0150136742741,
+  "validation_case": "alpaca-016::clean",
+  "split": "preflight",
+  "samples": 180,
+  "region_coverage_pass": true,
+  "layer_shape_pass": true,
+  "finite_pass": true,
+  "rank_direct_formula_max_abs_difference": 0.0248870849609375,
+  "rank_direct_formula_tolerance": 4.307568750000001,
+  "rank_full_rank_max_abs_score": 0.0,
+  "pass": true
+}

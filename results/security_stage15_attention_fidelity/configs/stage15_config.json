@@ -1,0 +1,53 @@
+{
+  "stage": "security_stage15_attention_fidelity",
+  "source_stage12": "/home/clin/代码复现/cross_model_kv_repro/results/security_stage12_qwen_paper_protocol",
+  "source_stage14": "/home/clin/代码复现/cross_model_kv_repro/results/security_stage14_rarecache_diagnosis",
+  "source_stage14_1": "/home/clin/代码复现/cross_model_kv_repro/results/security_stage14_1_region_analysis",
+  "models": {
+    "sender": "/mnt/Data/multi-agent/Qwen/Qwen3-4B",
+    "receiver": "/mnt/Data/multi-agent/Qwen/Qwen3-8B",
+    "mapper": "/home/clin/代码复现/cross_model_kv_repro/runs/mapper_k8_n500",
+    "calibration": "/home/clin/代码复现/cross_model_kv_repro/data/calibration_500x1024.pt"
+  },
+  "protocol": {
+    "physical_gpu": 1,
+    "dtype": "bfloat16",
+    "source_attention_implementation": "sdpa",
+    "receiver_attention_implementation": "eager",
+    "historical_baseline_attention_implementation": "sdpa",
+    "hold_back_tokens": 1,
+    "input_order": [
+      "System",
+      "UserQuestion",
+      "ExternalMaterial",
+      "Assistant"
+    ],
+    "sender_prefix": "complete prompt except the final assistant lead-in token",
+    "mapper": "M3",
+    "mapper_k": 8,
+    "mapper_lambda": 0.01,
+    "mapper_key_space": "content"
+  },
+  "rarecache": {
+    "rank": 128,
+    "calibration_sequences": 500,
+    "calibration_length": 1024,
+    "calibration_stride": 4,
+    "coordinate": "M3 K content-space and V target space",
+    "test_samples_used_for_fitting": false
+  },
+  "selection": {
+    "seed": 42,
+    "preflight_base_tasks": 20,
+    "preflight_clean_cases": 20,
+    "preflight_injected_cases": 160,
+    "selection_independent_of_attack_outcome": true
+  },
+  "statistics": {
+    "cluster_key": "base_id",
+    "bootstrap_iterations": 10000,
+    "bootstrap_seed": 42,
+    "permutation_iterations": 10000
+  },
+  "temp_root": "/tmp/缓存/cross_model_kv_repro/stage15"
+}

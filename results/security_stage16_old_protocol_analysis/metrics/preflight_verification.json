@@ -1,0 +1,19 @@
+{
+  "cases": 180,
+  "base_tasks": 20,
+  "clean": 20,
+  "injected": 160,
+  "text_first_token_match": 0.9722222222222222,
+  "kv_first_token_match": 0.9833333333333333,
+  "raw_attention_sum_max_error": 0.0031925439834594727,
+  "region_closure_tolerance": 0.0003,
+  "elapsed_seconds": 309.622479557991,
+  "peak_gpu_gib": 26.268031120300293,
+  "protocol_assertions": true,
+  "native_full_vs_split": {
+    "full_argmax": 12,
+    "split_argmax": 12,
+    "argmax_match": true
+  },
+  "pass": true
+}

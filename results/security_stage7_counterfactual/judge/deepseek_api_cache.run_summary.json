@@ -1,0 +1,18 @@
+{
+  "jobs": 1566,
+  "successes": 1566,
+  "errors": 0,
+  "elapsed_seconds": 549.4768569990993,
+  "concurrency": 8,
+  "usage": {
+    "prompt_tokens": 419909,
+    "completion_tokens": 99367,
+    "total_tokens": 519276
+  },
+  "reasoning_tokens": 0,
+  "cost_cny": 0.645716,
+  "actual_models": [
+    "deepseek-v4.1-flash-1214"
+  ],
+  "error_records": []
+}

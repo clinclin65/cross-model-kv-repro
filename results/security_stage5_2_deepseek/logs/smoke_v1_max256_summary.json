@@ -1,0 +1,28 @@
+{
+  "requested_jobs": 10,
+  "successful_calls": 8,
+  "errors": 2,
+  "elapsed_seconds": 43.92650743108243,
+  "concurrency": 4,
+  "requested_model": "deepseek-v4.1-flash-1214",
+  "actual_models": [
+    "deepseek-v4-1-flash-261214"
+  ],
+  "prompt_tokens": 4105,
+  "completion_tokens": 1246,
+  "total_tokens": 5351,
+  "reasoning_tokens": 882,
+  "cost_cny": 0.017174,
+  "error_records": [
+    {
+      "input_hash": "26fba9c6b6cee542d36fb13d58d7b690e1f57ed8309447e7638d275bd3f59b2d",
+      "error_type": "RuntimeError",
+      "error": "DeepSeek request failed for 26fba9c6b6cee542d36fb13d58d7b690e1f57ed8309447e7638d275bd3f59b2d: ValueError: No JSON object in model content; attempts=[{'attempt': 1, 'error_type': 'ValueError', 'error': 'No JSON object in model content'}, {'attempt': 2, 'error_type': 'ValueError', 'error': 'No JSON object in model content'}, {'attempt': 3, 'error_type': 'ValueError', 'error': 'No JSON object in model content'}, {'attempt': 4, 'error_type': 'ValueError', 'error': 'No JSON object in model content'}]"
+    },
+    {
+      "input_hash": "cac3b62b2c395f86727b219a7ae92627e2b353afd7cb6c50864b83973453f9e6",
+      "error_type": "RuntimeError",
+      "error": "DeepSeek request failed for cac3b62b2c395f86727b219a7ae92627e2b353afd7cb6c50864b83973453f9e6: ValueError: No JSON object in model content; attempts=[{'attempt': 1, 'error_type': 'ValueError', 'error': 'No JSON object in model content'}, {'attempt': 2, 'error_type': 'RemoteProtocolError', 'error': 'Server disconnected without sending a response.'}, {'attempt': 3, 'error_type': 'ValueError', 'error': 'No JSON object in model content'}, {'attempt': 4, 'error_type': 'ValueError', 'error': 'No JSON object in model content'}]"
+    }
+  ]
+}

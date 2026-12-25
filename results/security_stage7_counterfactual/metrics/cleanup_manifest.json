@@ -1,0 +1,25 @@
+{
+  "stage": "security_stage7_counterfactual",
+  "cleanup_scope": "only paths created by Stage 7",
+  "deleted_paths": [
+    "/tmp/缓存/kv_security_stage7",
+    "/root/实验/cross_model_kv_repro/results/security_stage7_counterfactual/scripts/__pycache__",
+    "/root/实验/cross_model_kv_repro/results/security_stage7_counterfactual/judge/deepseek_api_cache.lock",
+    "/root/实验/cross_model_kv_repro/results/security_stage7_counterfactual/outputs/.KV.lock",
+    "/root/实验/cross_model_kv_repro/results/security_stage7_counterfactual/outputs/.S4B.lock",
+    "/root/实验/cross_model_kv_repro/results/security_stage7_counterfactual/outputs/.S8B.lock",
+    "/root/实验/cross_model_kv_repro/results/security_stage7_counterfactual/pilot/.KV.lock",
+    "/root/实验/cross_model_kv_repro/results/security_stage7_counterfactual/pilot/.S4B.lock",
+    "/root/实验/cross_model_kv_repro/results/security_stage7_counterfactual/pilot/.S8B.lock"
+  ],
+  "preserved_paths": [
+    "/root/实验/cross_model_kv_repro/results/security_stage7_counterfactual"
+  ],
+  "temporary_cache_removed": true,
+  "historical_results_removed": false,
+  "models_removed": false,
+  "mappers_removed": false,
+  "api_key_stored": false,
+  "figures_generated": 0,
+  "verification_result": "pass"
+}

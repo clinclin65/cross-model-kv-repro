@@ -1,0 +1,9 @@
+type,count,rate,accuracy
+correct_nontruncated,44,0.44,1.0
+correct_truncated,0,0.0,1.0
+wrong_nontruncated,8,0.08,0.0
+wrong_truncated,48,0.48,0.0
+truncated_loop_detected,46,0.9583333333333334,0.0
+parse_failure,47,0.47,0.0
+retry_20_still_truncated,14,0.7,0.0
+retry_20_resolved,6,0.3,0.5

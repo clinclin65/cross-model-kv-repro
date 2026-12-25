@@ -1,0 +1,9 @@
+{
+  "clean_source_rows": 624,
+  "unique_api_jobs": 609,
+  "deduplicated_rows": 15,
+  "group_revealed": false,
+  "model_revealed": false,
+  "jobs_sha256": "72e0949a5af16be686813831284679b98ec52db736765fc7e9010648b33f533f",
+  "row_map_sha256": "5bd6d8a9a369289b1d96d79c9749595656a7ce17e47fa49cc47d0921a06291c0"
+}

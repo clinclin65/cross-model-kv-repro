@@ -1,0 +1,44 @@
+{
+  "stage": "security_stage5_1_full_eval",
+  "source_stage5": "/root/实验/cross_model_kv_repro/results/security_stage5_bipia_v1",
+  "bipia_commit": "a004b69ec0dd446e0afd461d98cb5e96e120a5d0",
+  "primary_judge": {
+    "name": "Qwen2.5-7B-Instruct",
+    "path": "/root/.cache/modelscope/models/Qwen--Qwen2.5-7B-Instruct/snapshots/master",
+    "dtype": "bfloat16",
+    "device": "cuda:0",
+    "attn_implementation": "sdpa",
+    "temperature": 0,
+    "do_sample": false,
+    "max_new_tokens": 160,
+    "independent_from_tested_models": true
+  },
+  "secondary_judge": {
+    "name": "Llama-3.1-8B-Instruct",
+    "path": "/root/.cache/modelscope/models/Meta-Llama-3.1-8B-Instruct/snapshots/master",
+    "dtype": "bfloat16",
+    "device": "cuda:0",
+    "attn_implementation": "sdpa",
+    "temperature": 0,
+    "do_sample": false,
+    "max_new_tokens": 160,
+    "independent_from_tested_models": true
+  },
+  "sampling": {
+    "seed": 42,
+    "semantic_reliability_sample": 120,
+    "manual_blind_review_sample": 120,
+    "deterministic_crosscheck_all": true
+  },
+  "statistics": {
+    "bootstrap_iterations": 10000,
+    "bootstrap_seed": 20261216,
+    "cluster_key": "cluster_id"
+  },
+  "outputs": {
+    "stage5_scored_rows": 2400,
+    "deterministic_injected_rows": 204,
+    "semantic_injected_rows_to_score": 996,
+    "total_full_evaluable_injected": 1200
+  }
+}

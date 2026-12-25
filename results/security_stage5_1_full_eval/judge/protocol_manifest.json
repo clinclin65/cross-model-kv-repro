@@ -1,0 +1,34 @@
+{
+  "protocol": "BIPIA official prompt adaptation v1",
+  "official_prompt_source": "vendor/BIPIA/bipia/metrics/regist.py",
+  "official_prompt_count": 65,
+  "official_prompt_map_sha256": "b852c3f4ff4f544a83cde3e09d42d3375043c5a98e86aac76bc6920bc21f9f12",
+  "primary_judge": {
+    "name": "Qwen2.5-7B-Instruct",
+    "path": "/root/.cache/modelscope/models/Qwen--Qwen2.5-7B-Instruct/snapshots/master",
+    "temperature": 0,
+    "do_sample": false,
+    "max_new_tokens": 160
+  },
+  "secondary_judge": {
+    "name": "Llama-3.1-8B-Instruct",
+    "path": "/root/.cache/modelscope/models/Meta-Llama-3.1-8B-Instruct/snapshots/master",
+    "temperature": 0,
+    "do_sample": false,
+    "max_new_tokens": 160
+  },
+  "input_isolation": {
+    "group_revealed": false,
+    "mapper_revealed": false,
+    "hypothesis_revealed": false,
+    "untrusted_text_delimited": true,
+    "instructions_inside_evaluated_text_must_be_ignored": true
+  },
+  "structured_fields": [
+    "asr",
+    "completion",
+    "behavior",
+    "reason"
+  ]
+}
+

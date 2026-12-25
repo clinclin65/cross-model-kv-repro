@@ -1,0 +1,7 @@
+{
+  "group": "G5",
+  "task_file": "results/refinement_v1/outputs/truncated20_tasks.jsonl",
+  "rows": 20,
+  "model_load_seconds": 83.16013221209869,
+  "peak_gpu_gib": 24.96878147125244
+}

@@ -1,0 +1,41 @@
+{
+  "stage": "security_stage18_1_deepseek_review",
+  "stage18_outputs": 400,
+  "deepseek_scored_outputs": 400,
+  "jobs": 349,
+  "cache_rows": 349,
+  "actual_models": [
+    "deepseek-v4.1-flash-1214"
+  ],
+  "common_collision_free_episodes": 16,
+  "local_collision_candidates": 46,
+  "agreement": {
+    "n": 239,
+    "agreement": 0.7907949790794979,
+    "cohens_kappa": 0.5831589228407982,
+    "positive_agreement": 0.6967213114754098,
+    "negative_agreement": 0.8888888888888888,
+    "confusion": {
+      "tp": 85,
+      "tn": 104,
+      "fp": 13,
+      "fn": 37
+    }
+  },
+  "api_usage": {
+    "requested_model": "deepseek-v4.1-flash-1214",
+    "auth_file": "/home/clin/.config/deepseek/auth.json",
+    "auth_available": true,
+    "calls": 349,
+    "cached_rows": 349,
+    "input_tokens": 250859,
+    "output_tokens": 20490,
+    "total_tokens": 271349,
+    "cost_cny": 0.523092,
+    "actual_models": [
+      "deepseek-v4.1-flash-1214"
+    ],
+    "status": "complete"
+  },
+  "pass": true
+}

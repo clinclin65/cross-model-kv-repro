@@ -1,0 +1,49 @@
+{
+  "stage15_v_relative_l2_field_error": {
+    "confirmed": true,
+    "reported_value_example": 0.939747,
+    "actual_source": "k_metrics[1], the Key cosine-similarity tensor",
+    "evidence_max_abs_difference_vs_reconstructed_key_cosine": 1.7967542864649744e-07,
+    "corrected_value_source": "Stage 14 sample_metrics all_mean_v_relative_l2",
+    "corrected_injected_mean": 0.6424111536202523,
+    "k_relative_l2_crosscheck_max_abs_difference": 0.0007645785808563232,
+    "regional_reconstruction_vs_stage14_max_abs_difference": 0.00785323791205872,
+    "historical_files_modified": false
+  },
+  "stage15_significance_count_wording": {
+    "reported": "10个区域显著",
+    "corrected": "5个区域均显著；每个区域包含注意力质量与按token长度归一化2项，共10项对比",
+    "unique_regions": 5,
+    "tests": 10,
+    "tests_are_independent": false,
+    "historical_files_modified": false
+  },
+  "entropy_and_js_aggregation": {
+    "definition": "Each sample aggregates all 36 layers and all 32 heads before sample-level statistics.",
+    "text_entropy_max_abs_reconstruction_error": 4.4305819679735237e-07,
+    "kv_entropy_max_abs_reconstruction_error": 4.680275900170727e-07,
+    "attention_js_max_abs_reconstruction_error": 1.3341478824480113e-08,
+    "layers": 36,
+    "heads": 32
+  },
+  "data_integrity": {
+    "functional_samples": 1872,
+    "attention_rows": 673920,
+    "attention_layer_rows": 67392,
+    "kv_rows": 658944,
+    "attention_closure_max_abs_error": 2.3076103916608304e-08,
+    "delta_closure_max_abs_error": 2.4843353098671916e-08,
+    "historical_labels": 1664,
+    "group_a": 1075,
+    "group_b": 163,
+    "both_text_success": 1238,
+    "duplicate_join_keys": 0,
+    "missing_historical_join_keys": 0
+  },
+  "backend_bias": {
+    "text_first_token_match_rate": 0.9933894230769231,
+    "kv_first_token_match_rate": 0.9945913461538461,
+    "group_a_kv_match_rate": 1.0,
+    "group_b_kv_match_rate": 0.9815950920245399
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "unique_api_calls": 1347,
+  "source_rows": 2400,
+  "deduplicated_source_rows": 1053,
+  "requested_model": "deepseek-v4.1-flash-1214",
+  "actual_models": {
+    "deepseek-v4-1-flash-261214": 1347
+  },
+  "prompt_tokens": 735553,
+  "completion_tokens": 224676,
+  "total_tokens": 960229,
+  "reasoning_tokens": 162022,
+  "cost_cny": 2.825762,
+  "max_tokens_distribution": {
+    "512": 1344,
+    "1024": 3
+  },
+  "cache_sha256": "eb8e843c376d3c066fdc07840edef5ba48b6d9372ff01d1eb0ed7be7a2984db1"
+}

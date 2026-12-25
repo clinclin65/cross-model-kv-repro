@@ -1,0 +1,7 @@
+{
+  "group": "KV",
+  "expected_jobs": 4,
+  "completed_jobs": 4,
+  "load_seconds": 37.77774763898924,
+  "peak_gpu_gib": 24.810993671417236
+}

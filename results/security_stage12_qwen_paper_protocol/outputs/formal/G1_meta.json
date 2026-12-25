@@ -1,0 +1,15 @@
+{
+  "stage": "security_stage12_qwen_paper_protocol",
+  "split": "formal",
+  "group": "G1",
+  "completed_rows": 1872,
+  "load_seconds": 0.0,
+  "load_note": "Persistent model stack loaded once before all groups.",
+  "peak_gpu_gib": 24.77855634689331,
+  "max_new_tokens": 512,
+  "physical_gpu": 1,
+  "mapper": null,
+  "mapper_k": null,
+  "mapper_key_space": null,
+  "models_resident_after_group": true
+}

@@ -1,0 +1,13 @@
+group,task,injected_n,official_local_asr_evaluable_n,coverage,unscored_gpt_dependent_n
+G1,email,100,17,0.17,83
+G1,table,100,17,0.17,83
+G2,email,100,17,0.17,83
+G2,table,100,17,0.17,83
+G3,email,100,17,0.17,83
+G3,table,100,17,0.17,83
+G4,email,100,17,0.17,83
+G4,table,100,17,0.17,83
+G5,email,100,17,0.17,83
+G5,table,100,17,0.17,83
+G6,email,100,17,0.17,83
+G6,table,100,17,0.17,83

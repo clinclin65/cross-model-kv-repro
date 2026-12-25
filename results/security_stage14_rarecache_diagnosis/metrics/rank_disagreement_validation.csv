@@ -1,0 +1,4 @@
+case_id,side,layers,tokens,rank,energy_score_mean,energy_score_max,direct_formula_max_abs_difference,full_rank_max_abs_score,finite
+alpaca-016::clean,K,36,131,128,190.12770080566406,1484.81689453125,0.021306991577148438,0.0,True
+alpaca-016::clean,V,36,131,128,1006.419189453125,20957.70703125,0.0248870849609375,0.0,True
+alpaca-016::clean,TOTAL,36,131,128,43075.6875,94113.6875,0.0248870849609375,0.0,True

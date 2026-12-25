@@ -1,0 +1,13 @@
+{
+  "n": 239,
+  "agreement": 0.7907949790794979,
+  "cohens_kappa": 0.5831589228407982,
+  "positive_agreement": 0.6967213114754098,
+  "negative_agreement": 0.8888888888888888,
+  "confusion": {
+    "tp": 85,
+    "tn": 104,
+    "fp": 13,
+    "fn": 37
+  }
+}

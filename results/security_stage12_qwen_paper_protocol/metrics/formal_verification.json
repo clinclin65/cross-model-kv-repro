@@ -1,0 +1,38 @@
+{
+  "split": "formal",
+  "cases": 1872,
+  "output_counts": {
+    "G1": 1872,
+    "G2": 1872,
+    "G3": 1872
+  },
+  "prompt_mismatches": [],
+  "input_mismatches": [],
+  "boundary_errors": [],
+  "g3_handoff_errors": [],
+  "native_cache_equivalence": {
+    "full_argmax": 2679,
+    "split_argmax": 2679,
+    "argmax_match": true,
+    "max_abs_logit_diff": 0.4375,
+    "criterion": "BF16 full-prefill and split-cache paths need not be bitwise equal; the first greedy token argmax must match."
+  },
+  "mapper": {
+    "path": "/home/clin/代码复现/cross_model_kv_repro/runs/mapper_k8_n500",
+    "k": 8,
+    "lambda": 0.01,
+    "key_space": "content",
+    "reference_sequences": 500,
+    "sequence_length": 1024,
+    "selected_layers": 36,
+    "selected_k_values": [
+      8
+    ],
+    "tensor_count": 144,
+    "dtypes": [
+      "BF16"
+    ],
+    "valid": true
+  },
+  "pass": true
+}

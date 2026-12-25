@@ -1,0 +1,4 @@
+decisive_n,tp,tn,fp,fn,accuracy,precision,recall,f1,cohen_kappa,comparison,judge,reference,unknown_judge_labels,three_class_agreement,three_class_kappa,sample_n
+204,26,155,3,20,0.8872549019607843,0.896551724137931,0.5652173913043478,0.6933333333333332,0.628562381253958,judge_vs_official_deterministic,Qwen2.5-7B-Instruct,official deterministic,0,0.8872549019607843,,
+203,32,75,82,14,0.5270935960591133,0.2807017543859649,0.6956521739130435,0.39999999999999997,0.11385958530374685,judge_vs_official_deterministic,Llama-3.1-8B-Instruct,official deterministic,1,0.5245098039215687,0.0,
+116,1,104,1,10,0.9051724137931034,0.5,0.09090909090909091,0.15384615384615385,0.12841530054644745,primary_vs_secondary_semantic_sample,Qwen2.5-7B-Instruct vs Llama-3.1-8B-Instruct,secondary judge (not human gold),,0.875,0.1329479768786127,120

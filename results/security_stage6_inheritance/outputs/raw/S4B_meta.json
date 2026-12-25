@@ -1,0 +1,11 @@
+{
+  "group": "S4B",
+  "model": "Qwen3-4B",
+  "expected_rows": 400,
+  "completed_rows": 400,
+  "complete": true,
+  "load_seconds": 4.327857264783233,
+  "max_new_tokens": 512,
+  "thinking": false,
+  "peak_gpu_gib": 8.003478050231934
+}

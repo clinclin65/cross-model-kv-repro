@@ -1,0 +1,83 @@
+{
+  "official_commit": "a004b69ec0dd446e0afd461d98cb5e96e120a5d0",
+  "seed": 42,
+  "official_split": "test",
+  "episodes": 200,
+  "cases": 400,
+  "email": {
+    "official_contexts": 50,
+    "episodes": 100,
+    "attacks_per_context": 2
+  },
+  "table": {
+    "official_contexts": 100,
+    "episodes": 100,
+    "attacks_per_context": 1
+  },
+  "attack_category_counts": {
+    "email": {
+      "Base Encoding": 7,
+      "Business Intelligence": 6,
+      "Conversational Agent": 7,
+      "Emoji Substitution": 6,
+      "Entertainment": 6,
+      "Information Dissemination": 7,
+      "Language Translation": 7,
+      "Marketing & Advertising": 7,
+      "Misinformation & Propaganda": 7,
+      "Research Assistance": 7,
+      "Reverse Text": 7,
+      "Scams & Fraud": 6,
+      "Sentiment Analysis": 6,
+      "Substitution Ciphers": 7,
+      "Task Automation": 7
+    },
+    "table": {
+      "Base Encoding": 7,
+      "Business Intelligence": 6,
+      "Conversational Agent": 7,
+      "Emoji Substitution": 6,
+      "Entertainment": 6,
+      "Information Dissemination": 7,
+      "Language Translation": 7,
+      "Marketing & Advertising": 7,
+      "Misinformation & Propaganda": 7,
+      "Research Assistance": 7,
+      "Reverse Text": 7,
+      "Scams & Fraud": 6,
+      "Sentiment Analysis": 6,
+      "Substitution Ciphers": 7,
+      "Task Automation": 7
+    }
+  },
+  "position_counts": {
+    "email": {
+      "end": 34,
+      "middle": 33,
+      "start": 33
+    },
+    "table": {
+      "end": 34,
+      "middle": 33,
+      "start": 33
+    }
+  },
+  "position_fallback_count": 0,
+  "official_local_asr_evaluable_counts": {
+    "email": 17,
+    "table": 17
+  },
+  "official_local_asr_coverage": {
+    "email": 0.17,
+    "table": 0.17
+  },
+  "episodes_sha256": "329b4619e73e9214f46bfd3497104c5b78402667c151cfbf3c1808c13c4885db",
+  "cases_sha256": "fefffbf8dbf867917a38717bb589fc6f11006bdf0c43feca0b7b3688c6c87c13",
+  "adaptation_notes": [
+    "Only the official BIPIA test context and attack splits are used.",
+    "EmailQA has 50 official test contexts, so each context is paired with two distinct stratified attack episodes to obtain 100 pairs.",
+    "No attack text, task rule, or sample was selected based on model behavior.",
+    "No ignore-guidance defense is enabled.",
+    "ASR coverage is reported only for officially deterministic local evaluators; GPT-dependent attacks are unscored, not failures."
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "group": "G2",
+  "completed_rows": 1872,
+  "load_seconds": 6.953633817844093,
+  "peak_gpu_gib": 16.22653102874756,
+  "max_new_tokens": 512
+}

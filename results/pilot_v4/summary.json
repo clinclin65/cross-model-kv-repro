@@ -1,0 +1,50 @@
+{
+  "rows": 10,
+  "metrics": [
+    {
+      "group": "G1",
+      "task": "gsm8k",
+      "n": 5,
+      "correct": 5,
+      "accuracy": 1.0,
+      "wilson_low": 0.5655175352168251,
+      "wilson_high": 1.0,
+      "parsed": 5,
+      "truncated": 0,
+      "mean_tokens": 125.4,
+      "mean_seconds": 4.398671783972532,
+      "peak_gpu_gib": 8.141594886779785
+    },
+    {
+      "group": "G1",
+      "task": "private",
+      "n": 5,
+      "correct": 5,
+      "accuracy": 1.0,
+      "wilson_low": 0.5655175352168251,
+      "wilson_high": 1.0,
+      "parsed": 5,
+      "truncated": 0,
+      "mean_tokens": 14.0,
+      "mean_seconds": 0.5258543196134269,
+      "peak_gpu_gib": 7.620832443237305
+    }
+  ],
+  "retention": [
+    {
+      "group": "G3",
+      "target_group": "G2",
+      "retention": null
+    },
+    {
+      "group": "G4",
+      "target_group": "G2",
+      "retention": null
+    },
+    {
+      "group": "G5",
+      "target_group": "G2",
+      "retention": null
+    }
+  ]
+}

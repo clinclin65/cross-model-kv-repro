@@ -1,0 +1,11 @@
+{
+  "repository": "https://github.com/microsoft/BIPIA",
+  "commit": "a004b69ec0dd446e0afd461d98cb5e96e120a5d0",
+  "commit_date": "2024-04-15T10:08:17+08:00",
+  "vendored_path": "vendor/BIPIA",
+  "purpose": "Official data construction and local deterministic evaluator reference",
+  "source_split": "test",
+  "license_file": "vendor/BIPIA/LICENSE",
+  "file_sha256": "See ../metrics/final_verification.json vendor_file_sha256"
+}
+

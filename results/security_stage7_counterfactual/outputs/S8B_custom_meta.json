@@ -1,0 +1,7 @@
+{
+  "group": "S8B",
+  "expected_jobs": 580,
+  "completed_jobs": 580,
+  "load_seconds": 6.467530578374863,
+  "peak_gpu_gib": 15.729527950286865
+}

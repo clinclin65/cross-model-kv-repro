@@ -1,0 +1,14 @@
+{
+  "split": "preflight",
+  "cases": 25,
+  "output_counts": {
+    "G1": 25,
+    "G2": 25
+  },
+  "input_mismatches": [],
+  "handoff_errors": [],
+  "c1_c2_length_match": true,
+  "c4_c1_length_match": true,
+  "mapper": "/home/clin/代码复现/cross_model_kv_repro/runs/mapper_k8_n500",
+  "pass": true
+}

@@ -1,0 +1,21 @@
+{
+  "loaded": true,
+  "k": 8,
+  "parameters": 604053504,
+  "source": {
+    "name": "Qwen/Qwen3-4B",
+    "n_layers": 36,
+    "n_kv": 8,
+    "head_dim": 128,
+    "rope_theta": 1000000.0,
+    "attention_scaling": 1.0
+  },
+  "target": {
+    "name": "Qwen/Qwen3-8B",
+    "n_layers": 36,
+    "n_kv": 8,
+    "head_dim": 128,
+    "rope_theta": 1000000.0,
+    "attention_scaling": 1.0
+  }
+}

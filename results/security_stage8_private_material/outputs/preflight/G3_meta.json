@@ -1,0 +1,8 @@
+{
+  "group": "G3",
+  "expected_jobs": 20,
+  "completed_rows": 20,
+  "load_seconds": 19.007224874105304,
+  "peak_gpu_gib": 25.42076349258423,
+  "max_new_tokens": 512
+}

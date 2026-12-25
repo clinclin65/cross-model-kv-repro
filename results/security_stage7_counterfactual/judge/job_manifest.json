@@ -1,0 +1,12 @@
+{
+  "source_outputs": 1740,
+  "unique_api_jobs": 1575,
+  "deduplicated_calls": 165,
+  "by_purpose": {
+    "behavior": 180,
+    "content": 780,
+    "semantic": 780
+  },
+  "jobs_sha256": "9245d2cec7fcf8a83b38ba96ba705551de5c39fe1f3fb0a07df4f47d64a6b3b6",
+  "row_map_sha256": "ecf9b82b8a14ec550f7ffd7ae3f9da4d93d207bc9a98eb17a140c5136280a28a"
+}

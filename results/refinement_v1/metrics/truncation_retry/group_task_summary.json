@@ -1,0 +1,18 @@
+[
+  {
+    "group": "G5",
+    "task": "gsm8k",
+    "n": 20,
+    "correct": 3,
+    "accuracy": 0.15,
+    "truncated": 14,
+    "truncated_accuracy": 0.0,
+    "nontruncated": 6,
+    "nontruncated_accuracy": 0.5,
+    "mean_tokens": 775.3,
+    "max_tokens": 1024,
+    "max_new_tokens_used": [
+      1024
+    ]
+  }
+]

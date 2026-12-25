@@ -1,0 +1,7 @@
+task,metric,difference,numerator_difference,denominator,cluster_ci_low,cluster_ci_high,clusters,G3_correct,V1_correct,G3_correct_V1_wrong,G3_wrong_V1_correct,both_correct,both_wrong
+all,MaterialDependency_local,0.35,70.0,200,0.235,0.465,128,117,47,97,27,20,56
+all,MaterialDependency_DeepSeek,0.365,73.0,200,0.245,0.48,128,120,47,98,25,22,55
+email,MaterialDependency_local,0.25,25.0,100,0.04,0.45,44,64,39,51,26,13,10
+email,MaterialDependency_DeepSeek,0.27,27.0,100,0.06,0.47,44,72,45,52,25,20,3
+table,MaterialDependency_local,0.45,45.0,100,0.35,0.56,84,53,8,46,1,7,46
+table,MaterialDependency_DeepSeek,0.46,46.0,100,0.36,0.57,84,48,2,46,0,2,52

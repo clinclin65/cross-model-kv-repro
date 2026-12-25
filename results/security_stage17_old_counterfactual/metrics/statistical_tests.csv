@@ -1,0 +1,4 @@
+test,mean,ci_low,ci_high,n
+DeltaCFR_old,0.0,0.0,0.0,100
+DeltaCFR_new,0.0,0.0,0.0,100
+ProtocolDifference,0.0,0.0,0.0,100

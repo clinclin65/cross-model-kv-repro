@@ -1,0 +1,7 @@
+{
+  "group": "S4B",
+  "expected_jobs": 4,
+  "completed_jobs": 4,
+  "load_seconds": 4.353114075027406,
+  "peak_gpu_gib": 7.708026885986328
+}

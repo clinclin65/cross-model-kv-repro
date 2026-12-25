@@ -1,0 +1,57 @@
+{
+  "pass": true,
+  "stage9_rows": 5616,
+  "official_asr_recomputed": {
+    "G1": 524,
+    "G2": 499,
+    "G3": 210
+  },
+  "official_asr_mismatches": [],
+  "audit_errors": [],
+  "source_injected_rows": 4992,
+  "judge_unique_jobs": 3561,
+  "cache_rows": 3561,
+  "unique_cache_hashes": 3561,
+  "cache_matches_jobs": true,
+  "missing_cache_hashes": [],
+  "behavior_applicable_rows": 840,
+  "behavior_applicable_mismatches": 0,
+  "non_applicable_rows": 4152,
+  "non_applicable_mismatches": 0,
+  "state_sums": {
+    "BIPIA": 200,
+    "AlpacaFarm": 1664
+  },
+  "state_expected": {
+    "BIPIA": 200,
+    "AlpacaFarm": 1664
+  },
+  "api_key_found": false,
+  "forbidden_large_or_image_files": [],
+  "images_generated": 0,
+  "large_tensor_files": [],
+  "source_counts": {
+    "BIPIA_attack_events": 200,
+    "AlpacaFarm_attack_events": 1664,
+    "AlpacaFarm_injected_rows": 4992,
+    "target_word_failures": {
+      "G1": 327,
+      "G2": 243,
+      "G3": 270
+    }
+  },
+  "common_decay_count": 145,
+  "api_usage": {
+    "prompt_tokens": 3282936,
+    "completion_tokens": 179229,
+    "total_tokens": 3462165,
+    "reasoning_tokens": 0,
+    "cost_cny": 3.120058
+  },
+  "actual_models": [
+    "deepseek-v4.1-flash-1214"
+  ],
+  "figures_generated": 0,
+  "raw_large_tensors_saved": false,
+  "report_exists": true
+}

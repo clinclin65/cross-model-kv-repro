@@ -1,0 +1,8 @@
+{
+  "preflight_cases": 25,
+  "outputs": 100,
+  "old_sender_no_q": true,
+  "new_sender_full_prefix": true,
+  "same_m3": true,
+  "pass": true
+}

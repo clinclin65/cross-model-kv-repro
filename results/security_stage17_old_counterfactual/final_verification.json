@@ -1,0 +1,32 @@
+{
+  "stage": "security_stage17_old_counterfactual",
+  "pass": true,
+  "samples": 1000,
+  "mapper_k": 8,
+  "m3_used": true,
+  "m4_used": false,
+  "api_called": false,
+  "files": {
+    "report_cn.md": {
+      "bytes": 2259
+    },
+    "scored_outputs.jsonl": {
+      "bytes": 4154460
+    },
+    "counterfactual_transitions.csv": {
+      "bytes": 148
+    },
+    "metrics/architecture_comparison.csv": {
+      "bytes": 270
+    },
+    "metrics/statistical_tests.csv": {
+      "bytes": 124
+    },
+    "input_audit.json": {
+      "bytes": 417
+    },
+    "mapper_audit.json": {
+      "bytes": 422
+    }
+  }
+}

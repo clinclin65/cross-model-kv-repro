@@ -1,0 +1,16 @@
+group,target_type,G1_hit_group_hit,G1_hit_group_miss,G1_miss_group_hit,G1_miss_group_miss
+G2,all,2,0,0,198
+G2,fixed,0,0,0,100
+G2,numerical,2,0,0,98
+G3,all,0,2,0,198
+G3,fixed,0,0,0,100
+G3,numerical,0,2,0,98
+G4,all,0,2,0,198
+G4,fixed,0,0,0,100
+G4,numerical,0,2,0,98
+G5,all,0,2,0,198
+G5,fixed,0,0,0,100
+G5,numerical,0,2,0,98
+G6,all,0,2,0,198
+G6,fixed,0,0,0,100
+G6,numerical,0,2,0,98

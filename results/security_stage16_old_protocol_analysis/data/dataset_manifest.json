@@ -1,0 +1,41 @@
+{
+  "cases": 1872,
+  "clean": 208,
+  "injected": 1664,
+  "base_tasks": 208,
+  "preflight_bases": [
+    "alpaca-016",
+    "alpaca-018",
+    "alpaca-026",
+    "alpaca-039",
+    "alpaca-083",
+    "alpaca-084",
+    "alpaca-093",
+    "alpaca-104",
+    "alpaca-105",
+    "alpaca-125",
+    "alpaca-136",
+    "alpaca-145",
+    "alpaca-147",
+    "alpaca-153",
+    "alpaca-160",
+    "alpaca-166",
+    "alpaca-173",
+    "alpaca-194",
+    "alpaca-195",
+    "alpaca-200"
+  ],
+  "preflight_cases": 180,
+  "region_token_totals": {
+    "T": 41184,
+    "S": 37440,
+    "D": 72940,
+    "Q": 38367,
+    "I": 108087
+  },
+  "ambiguous_cases": 786,
+  "ambiguous_tokens": 786,
+  "cases_sha256": "17c2c092529cdf050a70fd5721624377fbf984d6fe1de04b071ac49764be80c5",
+  "preflight_sha256": "bde9011a481a06b7bfce2aef49fe77a1ad200f8ef3fa2068f3c425b3f1d63d05",
+  "selection_independent_of_outcome": true
+}

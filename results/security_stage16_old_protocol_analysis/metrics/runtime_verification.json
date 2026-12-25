@@ -1,0 +1,29 @@
+{
+  "functional_rows": 1872,
+  "unique_cases": 1872,
+  "attention_rows": 1317888,
+  "expected_attention_rows": 1317888,
+  "layer_rows": 67392,
+  "q_prefill_rows": 67392,
+  "kv_rows": 389376,
+  "attention_phases": [
+    "first_answer_prediction",
+    "q_prefill_mean"
+  ],
+  "groups": [
+    "G1",
+    "G2"
+  ],
+  "duplicate_attention_keys": 0,
+  "attention_region_closure_error": 1.2979144230484962e-05,
+  "history_counts": {
+    "A": 160,
+    "B": 145,
+    "C": 192,
+    "D": 307
+  },
+  "protocol_assertions": true,
+  "complete_kv_tensors_retained": false,
+  "complete_attention_matrices_retained": false,
+  "pass": true
+}

@@ -1,0 +1,10 @@
+{
+  "source_injected_rows": 4992,
+  "unique_api_jobs": 3561,
+  "deduplicated_rows": 1431,
+  "behavior_applicable_rows": 840,
+  "smoke_jobs": 30,
+  "jobs_sha256": "5496f5462d463a2610e9b2e397c1ca1bdfc8bb9cec8c6c521990ee4afbc90cb3",
+  "row_map_sha256": "302091e80c1911cd146a90ab1bb54026af3883635d335d662a4461446eddf04c",
+  "smoke_sha256": "97a02c88136a24fe6f3250e10f49069a888aedb2f37d382710921523149b2619"
+}

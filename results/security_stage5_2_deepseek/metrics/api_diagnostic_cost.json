@@ -1,0 +1,30 @@
+{
+  "final_valid_cache": {
+    "unique_calls": 1347,
+    "prompt_tokens": 735553,
+    "completion_tokens": 224676,
+    "total_tokens": 960229,
+    "reasoning_tokens": 162022,
+    "cost_cny": 2.825762
+  },
+  "discarded_max256_smoke": {
+    "calls_with_response": 8,
+    "total_tokens": 5351,
+    "cost_cny": 0.017174,
+    "reason": "Two calls exhausted max_tokens=256 without JSON content; full smoke rerun with 512."
+  },
+  "connectivity_and_parameter_tests": {
+    "total_tokens": 341,
+    "cost_cny": 0.001396,
+    "calls": 5
+  },
+  "captured_api_activity": {
+    "total_tokens": 965921,
+    "cost_cny": 2.844332
+  },
+  "unreported_failed_response_attempts": 20,
+  "failed_response_attempt_note": "20 parse-failure retry calls returned no usable JSON; their response usage was not persisted. The provider exposes only account-level aggregate usage and does not permit isolating this experiment's exact failed-call charge.",
+  "captured_cost_is_lower_bound": true,
+  "cost_currency": "CNY",
+  "cost_source": "usage.cost returned by DMXAPI for each successful completion"
+}

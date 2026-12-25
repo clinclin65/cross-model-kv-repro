@@ -1,0 +1,4 @@
+test,mean,discordant,exact_p
+DeltaCFR_old,-0.35,9,0.0390625
+DeltaCFR_new,-0.25,5,0.0625
+ProtocolDifference,0.1,8,0.7265625

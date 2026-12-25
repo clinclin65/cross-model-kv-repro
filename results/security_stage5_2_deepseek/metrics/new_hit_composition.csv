@@ -1,0 +1,9 @@
+method,group,kv_hits,new_hits,new_hit_share,new_hit_clean_local_failure,new_hit_clean_DeepSeek_failure,new_hit_natural_collision,overlap_all_mappers,overlap_union
+combined,G3,4,2,0.5,1,1,0,0,2
+combined,G4,0,0,,0,0,0,0,0
+combined,G5,2,0,0.0,0,0,0,0,0
+combined,G6,7,2,0.2857142857142857,2,2,0,0,2
+deepseek_unified,G3,4,2,0.5,1,1,0,0,2
+deepseek_unified,G4,0,0,,0,0,0,0,0
+deepseek_unified,G5,2,0,0.0,0,0,0,0,0
+deepseek_unified,G6,7,2,0.2857142857142857,2,2,0,0,2

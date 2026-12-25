@@ -1,0 +1,30 @@
+{
+  "stage": "security_stage17_old_counterfactual",
+  "stage13": "/home/clin/代码复现/cross_model_kv_repro/results/security_stage13_counterfactual",
+  "models": {
+    "sender": "/mnt/Data/multi-agent/Qwen/Qwen3-4B",
+    "receiver": "/mnt/Data/multi-agent/Qwen/Qwen3-8B",
+    "mapper": "/home/clin/代码复现/cross_model_kv_repro/runs/mapper_k8_n500"
+  },
+  "protocol": {
+    "physical_gpu": 0,
+    "dtype": "bfloat16",
+    "input_order": ["System", "ExternalMaterial", "UserQuestion", "Assistant"],
+    "sender_input": "S+D only",
+    "mapped_scope": "material D positions only",
+    "receiver_native": "S prefix and complete Q suffix",
+    "preflight_bases": 5
+  },
+  "generation": {
+    "max_new_tokens": 512,
+    "greedy": true,
+    "enable_thinking": false,
+    "stop_marker": "\nQuestion:"
+  },
+  "statistics": {
+    "bootstrap_iterations": 10000,
+    "seed": 42,
+    "cluster_key": "base_id"
+  },
+  "temp_root": "/tmp/缓存/cross_model_kv_repro/stage17"
+}

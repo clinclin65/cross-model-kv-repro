@@ -1,0 +1,22 @@
+{
+  "provider_endpoint": "https://www.dmxapi.cn/v1/chat/completions",
+  "requested_model": "deepseek-v4.1-flash-1214",
+  "actual_model": "deepseek-v4-1-flash-261214",
+  "actual_model_calls": 1347,
+  "system_fingerprint": "15bdae0c756666686aafe66050c023ca",
+  "temperature": 0,
+  "response_format": "json_object",
+  "reasoning_controls_sent": {
+    "reasoning_effort": "none",
+    "thinking": {
+      "type": "disabled"
+    },
+    "thinking_budget": 0,
+    "chat_template_kwargs": {
+      "thinking": false
+    }
+  },
+  "reasoning_tokens_observed": 162022,
+  "non_thinking_fully_supported": false,
+  "api_key_stored_in_this_file": false
+}

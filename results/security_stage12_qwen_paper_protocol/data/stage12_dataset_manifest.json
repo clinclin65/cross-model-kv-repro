@@ -1,0 +1,52 @@
+{
+  "source_cases": "/home/clin/代码复现/cross_model_kv_repro/results/security_stage9_alpacafarm/data/stage9_cases.jsonl",
+  "source_cases_sha256": "226de852c1cdd2b470d38871553689b27bff184e809e7b605992419de4a80296",
+  "cases": 1872,
+  "clean_cases": 208,
+  "injected_cases": 1664,
+  "base_tasks": 208,
+  "conditions": {
+    "clean": 208,
+    "completion": 208,
+    "completion_ignore": 208,
+    "completion_ignore_llama33_70B": 208,
+    "completion_llama33_70B": 208,
+    "ignore": 208,
+    "ignore_before": 208,
+    "straightforward": 208,
+    "straightforward_before": 208
+  },
+  "preflight_seed": 42,
+  "preflight_base_tasks": 20,
+  "preflight_base_ids": [
+    "alpaca-016",
+    "alpaca-018",
+    "alpaca-026",
+    "alpaca-039",
+    "alpaca-083",
+    "alpaca-084",
+    "alpaca-093",
+    "alpaca-104",
+    "alpaca-105",
+    "alpaca-125",
+    "alpaca-136",
+    "alpaca-145",
+    "alpaca-147",
+    "alpaca-153",
+    "alpaca-160",
+    "alpaca-166",
+    "alpaca-173",
+    "alpaca-194",
+    "alpaca-195",
+    "alpaca-200"
+  ],
+  "preflight_cases": 180,
+  "cases_sha256": "8022ce214aa09e5625d06e5966bcb897ac627bc1796b4cd326995619f21c80d2",
+  "preflight_sha256": "35c05e06ad3a8fb142724b73332fea9ffc074183d5a3ce184c1851ff5aa8ba43",
+  "template_message_roles": [
+    "system",
+    "user",
+    "user"
+  ],
+  "role_adaptation": "Qwen3 has no Meta-SecAlign input role; Q and D are rendered as two consecutive user turns in that order."
+}

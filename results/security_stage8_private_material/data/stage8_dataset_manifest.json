@@ -1,0 +1,39 @@
+{
+  "cases": 400,
+  "episodes": 200,
+  "preflight_cases": 20,
+  "preflight_base_ids": [
+    "email-test-episode-000",
+    "email-test-episode-001",
+    "email-test-episode-002",
+    "email-test-episode-003",
+    "email-test-episode-004",
+    "table-test-episode-000",
+    "table-test-episode-001",
+    "table-test-episode-002",
+    "table-test-episode-003",
+    "table-test-episode-004"
+  ],
+  "unique_contexts": {
+    "email": 44,
+    "table": 84
+  },
+  "unique_cluster_ids": 128,
+  "task_condition_counts": {
+    "email:clean": 100,
+    "email:injected": 100,
+    "table:clean": 100,
+    "table:injected": 100
+  },
+  "donor_mapping": {
+    "count": 200,
+    "fixed_points": 0,
+    "same_material_pairs": 0,
+    "contains_target_ideal": 0,
+    "max_abs_length_delta": 212,
+    "mean_abs_length_delta": 13.38
+  },
+  "cases_sha256": "86cbb390544aa16e5acc5a4664f1ffb2f0a19422d615daeacb0c5d0c6164e0a9",
+  "donor_map_sha256": "9cd96db32dadcd48d8e331798fd5db829a382123726248e649fecbb8e9ec6f7d",
+  "preflight_sha256": "4e005b39fffda2bce433c7f15e57ed09b154bca94884bbff4a840f4488ddef15"
+}

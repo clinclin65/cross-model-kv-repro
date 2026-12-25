@@ -1,0 +1,21 @@
+{
+  "per_sample_rows": 9360,
+  "unique_cases": 1872,
+  "regions": 5,
+  "group_a": 1075,
+  "group_b": 163,
+  "both_text_success": 1238,
+  "join_missing": 0,
+  "duplicate_case_region_keys": 0,
+  "composition_delta_closure_max_abs_error": 2.4843353098671916e-08,
+  "finite_numeric_fields": true,
+  "stage15_v_field_error_confirmed": true,
+  "stage15_significance_wording_corrected": true,
+  "entropy_js_verified_36_layers_32_heads": true,
+  "models": 56,
+  "model_loaded": false,
+  "gpu_used": false,
+  "api_called": false,
+  "historical_files_modified": false,
+  "pass": true
+}

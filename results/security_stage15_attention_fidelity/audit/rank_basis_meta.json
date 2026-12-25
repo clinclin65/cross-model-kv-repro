@@ -1,0 +1,16 @@
+{
+  "rank": 128,
+  "calibration_tokens": 128000,
+  "basis_shape": [
+    72,
+    1024,
+    128
+  ],
+  "mean_shape": [
+    72,
+    1024
+  ],
+  "coordinate": "M3 K content-space and V target space",
+  "eigenvalues_descending": true,
+  "test_samples_used_for_fitting": false
+}

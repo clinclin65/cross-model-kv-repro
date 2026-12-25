@@ -1,0 +1,13 @@
+{
+  "stage": "security_stage12_qwen_paper_protocol",
+  "split": "preflight",
+  "group": "G3",
+  "completed_rows": 1,
+  "load_seconds": 14.975002147257328,
+  "peak_gpu_gib": 23.979265689849854,
+  "max_new_tokens": 16,
+  "physical_gpu": 1,
+  "mapper": "/home/clin/代码复现/cross_model_kv_repro/runs/mapper_k8_n500",
+  "mapper_k": 8,
+  "mapper_key_space": "content"
+}

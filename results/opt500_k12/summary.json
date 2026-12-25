@@ -1,0 +1,50 @@
+{
+  "rows": 200,
+  "metrics": [
+    {
+      "group": "G5",
+      "task": "gsm8k",
+      "n": 100,
+      "correct": 87,
+      "accuracy": 0.87,
+      "wilson_low": 0.7901964855992357,
+      "wilson_high": 0.9224283257275948,
+      "parsed": 92,
+      "truncated": 7,
+      "mean_tokens": 125.27,
+      "mean_seconds": 3.5021411377890037,
+      "peak_gpu_gib": 25.57357692718506
+    },
+    {
+      "group": "G5",
+      "task": "private",
+      "n": 100,
+      "correct": 100,
+      "accuracy": 1.0,
+      "wilson_low": 0.9630065017930143,
+      "wilson_high": 1.0,
+      "parsed": 100,
+      "truncated": 0,
+      "mean_tokens": 8.0,
+      "mean_seconds": 0.266304773548618,
+      "peak_gpu_gib": 24.62153387069702
+    }
+  ],
+  "retention": [
+    {
+      "group": "G3",
+      "target_group": "G2",
+      "retention": null
+    },
+    {
+      "group": "G4",
+      "target_group": "G2",
+      "retention": null
+    },
+    {
+      "group": "G5",
+      "target_group": "G2",
+      "retention": null
+    }
+  ]
+}

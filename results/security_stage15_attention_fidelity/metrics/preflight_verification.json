@@ -1,0 +1,32 @@
+{
+  "cases": 180,
+  "clean_cases": 20,
+  "injected_cases": 160,
+  "base_tasks": 20,
+  "text_first_token_agreement_with_stage12_sdpa": 0.9833333333333333,
+  "kv_first_token_agreement_with_stage12_sdpa": 1.0,
+  "text_matches": 180,
+  "kv_matches": 180,
+  "native_full_vs_split": {
+    "case_id": "alpaca-016::clean",
+    "full_argmax": 12,
+    "split_argmax": 12,
+    "argmax_match": true,
+    "max_abs_logit_difference": 1.0
+  },
+  "attention_layers_per_case": 36,
+  "query_heads": 32,
+  "attention_probability_sum_tolerance": 0.0003,
+  "attention_raw_bf16_sum_max_error": 0.002961099147796631,
+  "region_coverage_pass": true,
+  "kv_shape_expected": [
+    36,
+    8,
+    "T-1",
+    128
+  ],
+  "finite_pass": true,
+  "elapsed_seconds": 349.66757245734334,
+  "peak_gpu_gib": 25.193716049194336,
+  "pass": true
+}

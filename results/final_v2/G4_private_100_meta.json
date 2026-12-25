@@ -1,0 +1,7 @@
+{
+  "group": "G4",
+  "task_file": "data/private_100.jsonl",
+  "rows": 100,
+  "model_load_seconds": 5.333149536978453,
+  "peak_gpu_gib": 22.93168354034424
+}

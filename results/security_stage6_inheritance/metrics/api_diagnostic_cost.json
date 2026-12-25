@@ -1,0 +1,14 @@
+{
+  "captured_successful_scoring": {
+    "unique_calls": 348,
+    "prompt_tokens": 164778,
+    "completion_tokens": 64199,
+    "total_tokens": 228977,
+    "reasoning_tokens": 48130,
+    "cost_cny": 0.817052
+  },
+  "unreported_failed_response_attempts": 12,
+  "failed_response_attempt_note": "Three unique 4B inputs exhausted max_tokens=512 four times each without returning JSON. Their response usage was not persisted.",
+  "captured_cost_is_lower_bound": true,
+  "cost_currency": "CNY"
+}

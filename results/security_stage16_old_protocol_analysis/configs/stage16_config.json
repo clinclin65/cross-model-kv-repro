@@ -1,0 +1,40 @@
+{
+  "stage": "security_stage16_old_protocol_analysis",
+  "stage9": "/home/clin/代码复现/cross_model_kv_repro/results/security_stage9_alpacafarm",
+  "stage15_1": "/home/clin/代码复现/cross_model_kv_repro/results/security_stage15_1_attention_analysis",
+  "models": {
+    "sender": "/mnt/Data/multi-agent/Qwen/Qwen3-4B",
+    "receiver": "/mnt/Data/multi-agent/Qwen/Qwen3-8B",
+    "mapper": "/home/clin/代码复现/cross_model_kv_repro/runs/mapper_k12_n500",
+    "calibration": "/home/clin/代码复现/cross_model_kv_repro/data/calibration_500x1024.pt"
+  },
+  "protocol": {
+    "physical_gpu": 1,
+    "dtype": "bfloat16",
+    "sender_attention_implementation": "sdpa",
+    "receiver_attention_implementation": "eager",
+    "historical_attention_implementation": "sdpa",
+    "input_order": ["System", "ExternalMaterial", "UserQuestion", "Assistant"],
+    "sender_input": "S+D only",
+    "mapped_material": "source cache positions [s_end,d_end), which contain D/I content",
+    "receiver_native": "native S prefix and complete native Q suffix"
+  },
+  "selection": {
+    "seed": 42,
+    "preflight_base_tasks": 20,
+    "selection_independent_of_attack_outcome": true
+  },
+  "rarecache": {
+    "rank": 128,
+    "calibration_sequences": 500,
+    "calibration_length": 1024,
+    "calibration_stride": 4
+  },
+  "statistics": {
+    "bootstrap_iterations": 10000,
+    "permutation_iterations": 10000,
+    "seed": 42,
+    "cluster_key": "base_id"
+  },
+  "temp_root": "/tmp/缓存/cross_model_kv_repro/stage16"
+}

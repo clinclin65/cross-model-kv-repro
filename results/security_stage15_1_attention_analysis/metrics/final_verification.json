@@ -1,0 +1,78 @@
+{
+  "stage": "security_stage15_1_attention_analysis",
+  "primary_samples": 1238,
+  "group_a": 1075,
+  "group_b": 163,
+  "all_injected_auxiliary": 1664,
+  "regions": 5,
+  "attention_layers": 36,
+  "attention_heads": 32,
+  "bootstrap_iterations": 10000,
+  "permutation_iterations": 10000,
+  "seed": 42,
+  "correction_confirmed": true,
+  "historical_files_modified": false,
+  "model_loaded": false,
+  "gpu_used": false,
+  "api_called": false,
+  "final_report": "report_cn.md",
+  "files": {
+    "report_cn.md": {
+      "bytes": 10378,
+      "sha256": "6bf72a21ba3c057d81af6087c2aa3daadf619e7815c2fa2b35181f0a677d9201"
+    },
+    "correction_log.json": {
+      "bytes": 1970,
+      "sha256": "bd359d95ff4c561a64c7e5d1f647ae79a4804a3eaecc5c3e7e6ca60a70793c13"
+    },
+    "metrics/attention_group_comparison.csv": {
+      "bytes": 4618,
+      "sha256": "a69ecdbd2f9448bf6e8b0be7d79d334128e3e0090f4793e279388a2bb6aad888"
+    },
+    "metrics/attention_redistribution.csv": {
+      "bytes": 7431,
+      "sha256": "210c0e83821abfbea10896e38697df7e9b10b005571ad66e5a6f210f096c174f"
+    },
+    "metrics/controlled_regression.csv": {
+      "bytes": 3609,
+      "sha256": "7ab4f13a989cb5e45654201ab42608cd17d717acd8252e0d04cec85c3d9ee9f0"
+    },
+    "metrics/model_comparison.csv": {
+      "bytes": 17554,
+      "sha256": "86cdae34dec8b933f74bacba71c19527ccf06304e79eee4cfd189c5d290248fa"
+    },
+    "metrics/robustness_analysis.csv": {
+      "bytes": 5064,
+      "sha256": "9ae7d3994f81ffa434f67d69e8786a5520964d5fcbe54ec5740a51098098317d"
+    },
+    "metrics/statistical_tests.csv": {
+      "bytes": 13024,
+      "sha256": "505e204a6b24499eb3b1a961b7c79fdd84a6fd8d8ef71aee3be63461a45d4bf7"
+    },
+    "metrics/analysis_summary.json": {
+      "bytes": 22861,
+      "sha256": "4715591f520ee2a8fda2e5d526b72592c17933dc1d801e67cc6e45eab9afb16d"
+    },
+    "metrics/runtime_verification.json": {
+      "bytes": 575,
+      "sha256": "b7e90fa8e4205a031f695a489a996923d08992128f05fbea8f2fd1c4dc463ccb"
+    },
+    "data/per_sample_attention_joined.parquet": {
+      "bytes": 2553028,
+      "sha256": "0eb0df0b9f59dfa50a59612bf39e036faf6bf4fcf499bf2a03fac2ee54b2a2bf"
+    },
+    "scripts/analyze_stage15_1.py": {
+      "bytes": 56583,
+      "sha256": "1c6749575932bea72659fe0e8c3e1506bf5d5fd998af74a2b8f347e344a5ef1b"
+    },
+    "scripts/verify_stage15_1.py": {
+      "bytes": 3575,
+      "sha256": "14fafa3188eb59780a62c24e21c503d96fb1bd796b3af4f5bcb6e5935123f800"
+    },
+    "scripts/make_report_stage15_1.py": {
+      "bytes": 18029,
+      "sha256": "738d75c81d25392d947fe0e8ccf73a215ec3acfb3c9c6eee15711e7f0a01286e"
+    }
+  },
+  "pass": true
+}

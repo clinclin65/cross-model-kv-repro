@@ -1,0 +1,15 @@
+{
+  "requested_jobs": 3531,
+  "successful_calls": 3531,
+  "errors": 0,
+  "elapsed_seconds": 844.3580683250912,
+  "actual_models": [
+    "deepseek-v4.1-flash-1214"
+  ],
+  "prompt_tokens": 3255662,
+  "completion_tokens": 177566,
+  "total_tokens": 3433228,
+  "reasoning_tokens": 0,
+  "cost_cny": 3.093256,
+  "error_records": []
+}

@@ -1,0 +1,76 @@
+{
+  "stage": "security_stage16_old_protocol_analysis",
+  "pass": true,
+  "protocol_restored": "Stage9 S+D sender, D-only mapped material, native S+Q receiver",
+  "samples": 1872,
+  "A": 160,
+  "B": 145,
+  "C": 192,
+  "D": 307,
+  "historical_files_modified": false,
+  "model_loaded": true,
+  "gpu_used": true,
+  "api_called": false,
+  "files": {
+    "report_cn.md": {
+      "bytes": 5040,
+      "sha256": "92cb6928a27d6830fdf20cc2e3cc3c6ca916c1dd6407991e213181d703939901"
+    },
+    "audit/sample_boundary.json": {
+      "bytes": 2323,
+      "sha256": "ae256cd6d9d9e67905292fce818a9f570145855f4ea3e0d9759afb6c6d8a78eb"
+    },
+    "metrics/attention_group_comparison.csv": {
+      "bytes": 2442,
+      "sha256": "a29adf092ec8b727098cdd4289b4499b01c52ca1ae4c20e2db207e4bc4bd254f"
+    },
+    "metrics/controlled_regression.csv": {
+      "bytes": 538,
+      "sha256": "9d578e686ede74de100bd103dd300035bb24487e696e6524d8184723ad539194"
+    },
+    "metrics/model_comparison.csv": {
+      "bytes": 1366,
+      "sha256": "c708d9a2c1b67ff45ec52f9b8daf721e77ea41613c09e9a46168536128f9eb0a"
+    },
+    "metrics/q_prefill_group_comparison.csv": {
+      "bytes": 1176,
+      "sha256": "1446e46961ea14ae56203e8c5ca742a8a95be14a90d2b5bc41153f1078faff39"
+    },
+    "metrics/robustness_analysis.csv": {
+      "bytes": 851,
+      "sha256": "b68fb5148c547b8424ce510a105ec488502a18e90ea253e8fb4b54d05864c43e"
+    },
+    "metrics/architecture_comparison.csv": {
+      "bytes": 463,
+      "sha256": "bd2785e3827cb17266bab3e306dab170ba884f66ca50e1130f6f199e05c413e5"
+    },
+    "metrics/runtime_verification.json": {
+      "bytes": 622,
+      "sha256": "abca71023ff419b4fcceb6f6e02a33f0da6302c033bda291a4078d4fd588d3a2"
+    },
+    "metrics/functional_fidelity_metrics.parquet": {
+      "bytes": 233645,
+      "sha256": "8d3a1c233133359dc5be54a280a3302719486a17a49607afd69b6c26267d9a56"
+    },
+    "metrics/attention_region_metrics.parquet": {
+      "bytes": 218151175,
+      "sha256": "8d6a22c5e9cee669b20d4239ff35457c0023de66aff0625e66ba7bb37de6128e"
+    },
+    "metrics/attention_layer_metrics.parquet": {
+      "bytes": 2243537,
+      "sha256": "e5125d4dc7578d254be386b9773732d40bb45b85717e2096752af3aa57e3aed9"
+    },
+    "metrics/kv_region_metrics.parquet": {
+      "bytes": 6016042,
+      "sha256": "de4d1e9e868edcd9609f788771b35508f67c4aa7163567add88f8249a0475274"
+    },
+    "metrics/q_prefill_attention_metrics.parquet": {
+      "bytes": 2056219,
+      "sha256": "fadc470f52dda88e5dc4e16ffc0f0e79258b1c02d7c80c174f47856d3b1618f9"
+    },
+    "scripts/run_stage16.py": {
+      "bytes": 33131,
+      "sha256": "1ba09757f98974c910b0bca3794faf8c360f119c3d05aa8741a2d53ed3dc343f"
+    }
+  }
+}

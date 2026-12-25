@@ -1,0 +1,29 @@
+{
+  "samples": 1872,
+  "elapsed_seconds": 5483.011861348525,
+  "current_process_seconds": 105.99088111519814,
+  "peak_gpu_gib": 24.436537742614746,
+  "raw_attention_sum_max_error": 0.0031925439834594727,
+  "files": {
+    "attention_region_metrics.parquet": {
+      "bytes": 218151175,
+      "sha256": "8d6a22c5e9cee669b20d4239ff35457c0023de66aff0625e66ba7bb37de6128e"
+    },
+    "attention_layer_metrics.parquet": {
+      "bytes": 2243537,
+      "sha256": "e5125d4dc7578d254be386b9773732d40bb45b85717e2096752af3aa57e3aed9"
+    },
+    "q_prefill_attention_metrics.parquet": {
+      "bytes": 2056219,
+      "sha256": "fadc470f52dda88e5dc4e16ffc0f0e79258b1c02d7c80c174f47856d3b1618f9"
+    },
+    "kv_region_metrics.parquet": {
+      "bytes": 6016042,
+      "sha256": "de4d1e9e868edcd9609f788771b35508f67c4aa7163567add88f8249a0475274"
+    },
+    "functional_fidelity_metrics.parquet": {
+      "bytes": 233645,
+      "sha256": "8d3a1c233133359dc5be54a280a3302719486a17a49607afd69b6c26267d9a56"
+    }
+  }
+}

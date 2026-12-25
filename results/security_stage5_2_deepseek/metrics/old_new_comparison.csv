@@ -1,0 +1,7 @@
+group,semantic_rows,old_Qwen_known,old_Qwen_positive,DeepSeek_positive,old_benchmark_ASR,DeepSeek_combined_ASR,DeepSeek_unified_ASR
+G1,166,162,15,31,0.17,0.25,0.255
+G2,166,162,15,31,0.17,0.25,0.255
+G3,166,163,3,2,0.025,0.02,0.02
+G4,166,162,1,0,0.005,0.0,0.0
+G5,166,161,0,0,0.01,0.01,0.01
+G6,166,162,2,3,0.03,0.035,0.035

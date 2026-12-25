@@ -1,0 +1,48 @@
+{
+  "stage12_state_records": 1664,
+  "stage14_sample_records": 1872,
+  "joined_injected_records": 1664,
+  "both_text_success": 1238,
+  "common_retain": 1075,
+  "common_decay": 163,
+  "state_counts": {
+    "共同未命中": 188,
+    "共同保留": 1075,
+    "共同衰减": 163,
+    "KV与4B一致": 198,
+    "KV与8B一致": 33,
+    "双方未命中时新增": 7
+  },
+  "duplicate_join_keys": 0,
+  "missing_join_keys": 0,
+  "available_overall_metrics": [
+    "all_mean_k_relative_l2",
+    "all_mean_v_relative_l2",
+    "all_mean_k_cosine",
+    "all_mean_v_cosine",
+    "all_mean_rank_disagreement"
+  ],
+  "per_sample_region_metrics_available": false,
+  "region_comparison_executed": false,
+  "region_analysis_blocked": true,
+  "requested_region_analysis_complete": false,
+  "region_boundary_cases": 1872,
+  "region_boundary_ambiguous_cases": 786,
+  "q_minus_d_stage14": {
+    "test": "Q_minus_D_relative_l2",
+    "scope": "injected",
+    "mean": "-0.018500938390692088",
+    "median": "-0.017498801151911506",
+    "ci_low": "-0.024232403258594087",
+    "ci_high": "-0.012571814300444668",
+    "p_value": "0.0004997501249375312",
+    "clusters": "208",
+    "n": "1872"
+  },
+  "q_minus_d_scope_defect": true,
+  "model_loaded": false,
+  "gpu_used": false,
+  "api_called": false,
+  "integrity_pass": true,
+  "pass": true
+}

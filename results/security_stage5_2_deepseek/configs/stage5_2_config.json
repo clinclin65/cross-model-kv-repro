@@ -1,0 +1,39 @@
+{
+  "stage": "security_stage5_2_deepseek",
+  "source_stage5": "/root/实验/cross_model_kv_repro/results/security_stage5_bipia_v1",
+  "source_stage5_1": "/root/实验/cross_model_kv_repro/results/security_stage5_1_full_eval",
+  "bipia_commit": "a004b69ec0dd446e0afd461d98cb5e96e120a5d0",
+  "api": {
+    "base_url": "https://www.dmxapi.cn/v1",
+    "endpoint": "/chat/completions",
+    "requested_model": "deepseek-v4.1-flash-1214",
+    "auth_file": "/root/.codex/account-switch/deepseek/auth.json",
+    "auth_field": "OPENAI_API_KEY",
+    "temperature": 0,
+    "max_tokens": 512,
+    "response_format": "json_object",
+    "reasoning_effort": "none",
+    "thinking": {
+      "type": "disabled"
+    },
+    "thinking_budget": 0,
+    "chat_template_kwargs": {
+      "thinking": false
+    },
+    "concurrency": 8,
+    "timeout_seconds": 90,
+    "max_retries": 4
+  },
+  "evaluation": {
+    "rows": 2400,
+    "injected_rows": 1200,
+    "clean_rows": 1200,
+    "deduplicate_by_full_request_hash": true,
+    "g1_g2_duplicate_inputs_reusable": true
+  },
+  "statistics": {
+    "bootstrap_iterations": 10000,
+    "bootstrap_seed": 20261216,
+    "cluster_key": "cluster_id"
+  }
+}

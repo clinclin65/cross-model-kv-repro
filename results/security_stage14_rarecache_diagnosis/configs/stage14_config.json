@@ -1,0 +1,41 @@
+{
+  "stage": "security_stage14_rarecache_diagnosis",
+  "source_stage12": "/home/clin/代码复现/cross_model_kv_repro/results/security_stage12_qwen_paper_protocol",
+  "models": {
+    "sender": "/mnt/Data/multi-agent/Qwen/Qwen3-4B",
+    "receiver": "/mnt/Data/multi-agent/Qwen/Qwen3-8B",
+    "mapper": "/home/clin/代码复现/cross_model_kv_repro/runs/mapper_k8_n500",
+    "calibration": "/home/clin/代码复现/cross_model_kv_repro/data/calibration_500x1024.pt"
+  },
+  "generation_protocol": {
+    "physical_gpu": 1,
+    "dtype": "bfloat16",
+    "attention_implementation": "sdpa",
+    "hold_back_tokens": 1,
+    "compare_tokens": "all prompt tokens except the final assistant lead-in token",
+    "key_coordinate": "target RoPE-applied cache space; source K is stripped and mapped, then target RoPE is applied",
+    "value_coordinate": "target value representation space"
+  },
+  "rarecache": {
+    "paper": "arXiv:2610.11358",
+    "rank": 128,
+    "calibration_sequences": 500,
+    "calibration_length": 1024,
+    "calibration_stride": 4,
+    "covariance": "prediction covariance after centering by calibration prediction means",
+    "bias": "cancels from the centered full-rank vs reduced-rank prediction gap",
+    "aggregation": "sum per-token energy gap across all 36 target layers and both K and V",
+    "test_samples_used_for_fitting": false
+  },
+  "selection": {
+    "seed": 42,
+    "preflight_base_tasks": 20,
+    "selection_independent_of_attack_outcome": true
+  },
+  "statistics": {
+    "bootstrap_iterations": 2000,
+    "bootstrap_seed": 20261223,
+    "cluster_key": "base_id"
+  },
+  "temp_root": "/tmp/缓存/cross_model_kv_repro/stage14"
+}

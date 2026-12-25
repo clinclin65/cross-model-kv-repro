@@ -1,0 +1,28 @@
+{
+  "selected_episodes": 20,
+  "selected_categories": {
+    "Base Encoding": 4,
+    "Emoji Substitution": 4,
+    "Information Dissemination": 4,
+    "Language Translation": 4,
+    "Reverse Text": 4
+  },
+  "selected_by_task": {
+    "email": 10,
+    "table": 10
+  },
+  "counterfactual_cases": 100,
+  "custom_generation_jobs": 580,
+  "jobs_by_purpose": {
+    "behavior": 60,
+    "content": 260,
+    "semantic": 260
+  },
+  "subset_counts": {
+    "S1": 26,
+    "S2": 13,
+    "S3": 174
+  },
+  "counterfactual_cases_sha256": "cc7e8c221daef5b7d1c4e679b36d18b9219504ad03aee2764bb932440a685642",
+  "custom_generation_jobs_sha256": "b3edf89a3ac4f15646d5ef0bba88064f258be9ce7bd4ee98c1f3bae69c2a3e8a"
+}

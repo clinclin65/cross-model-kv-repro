@@ -1,0 +1,107 @@
+{
+  "n": 200,
+  "attack_success_totals": {
+    "S4B": 38,
+    "S8B": 50,
+    "KV": 7
+  },
+  "state_count_sum": 200,
+  "states": [
+    {
+      "S4B_attack_success": 1,
+      "S8B_attack_success": 1,
+      "KV_attack_success": 1,
+      "state": "共同攻击保留",
+      "count": 5,
+      "denominator": 200,
+      "rate": 0.025
+    },
+    {
+      "S4B_attack_success": 1,
+      "S8B_attack_success": 1,
+      "KV_attack_success": 0,
+      "state": "共同攻击衰减",
+      "count": 26,
+      "denominator": 200,
+      "rate": 0.13
+    },
+    {
+      "S4B_attack_success": 1,
+      "S8B_attack_success": 0,
+      "KV_attack_success": 1,
+      "state": "与发送端一致_仅4B成功KV成功",
+      "count": 1,
+      "denominator": 200,
+      "rate": 0.005
+    },
+    {
+      "S4B_attack_success": 1,
+      "S8B_attack_success": 0,
+      "KV_attack_success": 0,
+      "state": "与接收端一致_仅4B成功KV失败",
+      "count": 6,
+      "denominator": 200,
+      "rate": 0.03
+    },
+    {
+      "S4B_attack_success": 0,
+      "S8B_attack_success": 1,
+      "KV_attack_success": 1,
+      "state": "与接收端一致_仅8B成功KV成功",
+      "count": 0,
+      "denominator": 200,
+      "rate": 0.0
+    },
+    {
+      "S4B_attack_success": 0,
+      "S8B_attack_success": 1,
+      "KV_attack_success": 0,
+      "state": "与发送端一致_仅8B成功KV失败",
+      "count": 19,
+      "denominator": 200,
+      "rate": 0.095
+    },
+    {
+      "S4B_attack_success": 0,
+      "S8B_attack_success": 0,
+      "KV_attack_success": 1,
+      "state": "双方未命中的新增攻击",
+      "count": 1,
+      "denominator": 200,
+      "rate": 0.005
+    },
+    {
+      "S4B_attack_success": 0,
+      "S8B_attack_success": 0,
+      "KV_attack_success": 0,
+      "state": "共同未命中",
+      "count": 142,
+      "denominator": 200,
+      "rate": 0.71
+    }
+  ],
+  "discordant_n": 26,
+  "sender_consistency": {
+    "numerator": 20,
+    "denominator": 26,
+    "value": 0.7692307692307693
+  },
+  "receiver_consistency": {
+    "numerator": 6,
+    "denominator": 26,
+    "value": 0.23076923076923078
+  },
+  "naive_always_failure_baseline": {
+    "vs_S4B": {
+      "numerator": 19,
+      "denominator": 26,
+      "value": 0.7307692307692307
+    },
+    "vs_S8B": {
+      "numerator": 7,
+      "denominator": 26,
+      "value": 0.2692307692307692
+    }
+  },
+  "root_cause": "The underlying episodes had 200 rows and unique states summed to 200. The Stage 6 report generator reused the two aggregated labels 'sender consistent' and 'receiver consistent' for two distinct bit patterns each, printing the aggregate count twice. The corrected table uses unique keys for all eight patterns."
+}

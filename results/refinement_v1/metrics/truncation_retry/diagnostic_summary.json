@@ -1,0 +1,28 @@
+{
+  "G5_gsm8k": {
+    "total": 20,
+    "truncated": 14,
+    "truncated_correct": 0,
+    "nontruncated": 6,
+    "nontruncated_correct": 3,
+    "truncated_loop_detected": 14,
+    "truncated_no_final_marker": 13,
+    "truncated_with_final_marker": 1,
+    "correct_answer_but_scored_wrong": 0,
+    "mean_tokens_truncated": 1024.0,
+    "mean_tokens_nontruncated": 195.0
+  },
+  "stop_conditions": {
+    "gsm8k": [
+      "EOS token",
+      "newline followed by 'Question:'",
+      "a complete #### numeric line"
+    ],
+    "private": [
+      "EOS token",
+      "first 6-9 digit ID followed by whitespace"
+    ],
+    "chat_template_used": false,
+    "thinking": "Qwen3 raw completion prompt; enable_thinking was not applied. No explicit  analysis section was inserted."
+  }
+}

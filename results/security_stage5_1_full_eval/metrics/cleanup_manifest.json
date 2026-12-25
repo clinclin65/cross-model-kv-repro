@@ -1,0 +1,21 @@
+{
+  "cleanup_date_utc": "2026-12-16",
+  "removed_path": "/tmp/缓存/kv_security_stage5_1",
+  "removed_bytes_at_verification": 23725273,
+  "cleanup_after_final_verification": true,
+  "removed_content": [
+    "independent analysis replay",
+    "temporary judge-friendly output copies",
+    "framework and HuggingFace temporary cache",
+    "temporary job runner lock files"
+  ],
+  "preserved": [
+    "/root/实验/cross_model_kv_repro/results/security_stage5_1_full_eval",
+    "/root/实验/cross_model_kv_repro/results/security_stage5_bipia_v1",
+    "/root/实验/cross_model_kv_repro/results/security_stage4_v1",
+    "/root/实验/cross_model_kv_repro/results/refinement_v1",
+    "all model weights",
+    "all Mappers",
+    "all prior experiment outputs"
+  ]
+}

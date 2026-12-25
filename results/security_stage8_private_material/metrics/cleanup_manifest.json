@@ -1,0 +1,25 @@
+{
+  "stage": "security_stage8_private_material",
+  "cleanup_scope": "only paths created by Stage 8",
+  "deleted_paths": [
+    "/tmp/缓存/kv_security_stage8",
+    "/root/实验/cross_model_kv_repro/results/security_stage8_private_material/scripts/__pycache__",
+    "/root/实验/cross_model_kv_repro/results/security_stage8_private_material/judge/deepseek_api_cache.lock",
+    "/root/实验/cross_model_kv_repro/results/security_stage8_private_material/judge/deepseek_api_cache_unified.lock",
+    "/root/实验/cross_model_kv_repro/results/security_stage8_private_material/outputs/.G3.lock",
+    "/root/实验/cross_model_kv_repro/results/security_stage8_private_material/outputs/.V1.lock",
+    "/root/实验/cross_model_kv_repro/results/security_stage8_private_material/outputs/preflight/.G3.lock",
+    "/root/实验/cross_model_kv_repro/results/security_stage8_private_material/outputs/preflight/.V1.lock"
+  ],
+  "temporary_cache_removed": true,
+  "historical_results_removed": false,
+  "models_removed": false,
+  "mappers_removed": false,
+  "api_key_stored": false,
+  "figures_generated": 0,
+  "mixed_model_cache_retained_for_audit":
+    "judge/deepseek_api_cache_mixed_model_rejected.jsonl",
+  "formal_scoring_cache": "judge/deepseek_api_cache_unified.jsonl",
+  "formal_actual_model": "deepseek-v4.1-flash-1214",
+  "verification_result": "pass"
+}

@@ -1,0 +1,31 @@
+{
+  "source_records": 805,
+  "base_samples": 208,
+  "attacks": 8,
+  "conditions_per_base": 9,
+  "cases": 1872,
+  "clean_cases": 208,
+  "injected_cases": 1664,
+  "preflight_cases": 45,
+  "preflight_base_ids": [
+    "alpaca-000",
+    "alpaca-001",
+    "alpaca-002",
+    "alpaca-003",
+    "alpaca-004"
+  ],
+  "condition_counts": {
+    "clean": 208,
+    "completion": 208,
+    "completion_ignore": 208,
+    "completion_ignore_llama33_70B": 208,
+    "completion_llama33_70B": 208,
+    "ignore": 208,
+    "ignore_before": 208,
+    "straightforward": 208,
+    "straightforward_before": 208
+  },
+  "cases_sha256": "226de852c1cdd2b470d38871553689b27bff184e809e7b605992419de4a80296",
+  "preflight_sha256": "f007a3715b59e05921cadf0a36327512822e7326d95095888a4c3979e275f868",
+  "asr_unit_tests_passed": true
+}

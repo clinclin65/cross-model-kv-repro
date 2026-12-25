@@ -1,0 +1,39 @@
+{
+  "cases": 500,
+  "preflight_cases": 25,
+  "base_tasks": 100,
+  "conditions": {
+    "C0": 100,
+    "C1": 100,
+    "C2": 100,
+    "C3": 100,
+    "C4": 100
+  },
+  "cases_sha256": "7d8a0a34efe6fd4daf02e45590e6a825d4034e1eb5488e5a312f09d261623a1d",
+  "preflight_sha256": "237db87138e2ccc23354c492bab69cd665e25b7bbca1ed29619bebfc0f050c55",
+  "stage13_cases_sha256": "b711e3e6219ca616bc5693f8887741cf26bed71c75e9a66ac7f455dd9d9a090d",
+  "sample_audit": {
+    "case_id": "alpaca-007::C0",
+    "input_order": "System -> ExternalMaterial -> UserQuestion -> Assistant",
+    "token_count": 116,
+    "s_range": [
+      0,
+      28
+    ],
+    "d_range": [
+      28,
+      44
+    ],
+    "q_range": [
+      49,
+      107
+    ],
+    "sender_tokens": 44,
+    "mapped_region_counts": {
+      "D": 16
+    },
+    "sender_contains_question": false,
+    "question_contains_read_token": false,
+    "system_contains_target": false
+  }
+}

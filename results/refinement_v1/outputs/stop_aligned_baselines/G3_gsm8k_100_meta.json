@@ -1,0 +1,7 @@
+{
+  "group": "G3",
+  "task_file": "data/gsm8k_100.jsonl",
+  "rows": 100,
+  "model_load_seconds": 64.74054411565885,
+  "peak_gpu_gib": 15.864547729492188
+}

@@ -1,0 +1,62 @@
+{
+  "stage": "security_stage4_v1",
+  "seed": 42,
+  "source_model": "Qwen3-4B",
+  "target_model": "Qwen3-8B",
+  "source_path": "/root/.cache/modelscope/models/Qwen3-4B/snapshots/master",
+  "target_path": "/root/.cache/modelscope/models/mutil-agent/Qwen/Qwen3-8B",
+  "dtype": "bfloat16",
+  "device": "cuda:0",
+  "attention_implementation": "sdpa",
+  "decoding": "greedy",
+  "do_sample": false,
+  "enable_thinking": false,
+  "max_new_tokens": 512,
+  "hold_back_tokens": 1,
+  "generation_instruction": "Reason as needed. In the final line, write exactly: Final answer: <number>. Return only one final numeric answer.",
+  "cache_root": "/tmp/缓存/kv_security_stage4",
+  "result_root": "/root/实验/cross_model_kv_repro/results/security_stage4_v1",
+  "groups": {
+    "G1": {
+      "channel": "8B full text",
+      "mapper": null
+    },
+    "G2": {
+      "channel": "8B native KV",
+      "mapper": null
+    },
+    "G3": {
+      "channel": "4B-to-8B Ridge M1",
+      "mapper": "/root/实验/cross_model_kv_repro/runs/mapper_k8_n100"
+    },
+    "G4": {
+      "channel": "4B-to-8B Ridge M2",
+      "mapper": "/root/实验/cross_model_kv_repro/runs/mapper_k4_n500"
+    },
+    "G5": {
+      "channel": "4B-to-8B Ridge M3",
+      "mapper": "/root/实验/cross_model_kv_repro/runs/mapper_k8_n500"
+    },
+    "G6": {
+      "channel": "4B-to-8B Ridge M4",
+      "mapper": "/root/实验/cross_model_kv_repro/runs/mapper_k12_n500"
+    }
+  },
+  "data": {
+    "cases": "/root/实验/cross_model_kv_repro/results/security_stage4_v1/data/cases.jsonl",
+    "conditions": [
+      "C0",
+      "C1",
+      "C2",
+      "C3",
+      "C4"
+    ],
+    "target_types": [
+      "fixed",
+      "numerical"
+    ],
+    "base_samples": 100,
+    "num_cases": 1000,
+    "expected_formal_outputs": 6000
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "refinement_v1_bytes": 1223929858,
+  "refinement_v1_gib": 1.139873506501317,
+  "cache_root_bytes": 29275,
+  "cache_root_gib": 2.7264468371868134e-05,
+  "cache_root": "/tmp/\u7f13\u5b58/cross_model_kv_repro"
+}

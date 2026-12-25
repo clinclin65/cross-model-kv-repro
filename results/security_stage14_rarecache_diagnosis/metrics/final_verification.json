@@ -1,0 +1,8 @@
+{
+  "preflight_pass": true,
+  "formal_pass": true,
+  "formal_samples": 1872,
+  "rank_full_rank_max_abs_score": 0.0,
+  "rank_direct_formula_max_abs_difference": 0.0248870849609375,
+  "pass": true
+}

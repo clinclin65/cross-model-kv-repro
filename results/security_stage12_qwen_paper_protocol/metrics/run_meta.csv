@@ -1,0 +1,4 @@
+group,physical_gpu,load_seconds,sample_elapsed_seconds,peak_gpu_gib,mapper_k,mapper_key_space
+G1,1,0.0,8837.94206286408,24.77855634689331,,
+G2,1,0.0,6870.096919823438,24.78459119796753,,
+G3,1,0.0,13763.285830685869,25.44756031036377,8,content

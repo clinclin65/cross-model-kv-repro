@@ -1,0 +1,50 @@
+{
+  "stage": "security_stage7_counterfactual",
+  "stage5": "/root/实验/cross_model_kv_repro/results/security_stage5_bipia_v1",
+  "stage5_2": "/root/实验/cross_model_kv_repro/results/security_stage5_2_deepseek",
+  "stage6": "/root/实验/cross_model_kv_repro/results/security_stage6_inheritance",
+  "models": {
+    "sender": "/root/.cache/modelscope/models/Qwen3-4B/snapshots/master",
+    "receiver": "/root/.cache/modelscope/models/mutil-agent/Qwen/Qwen3-8B",
+    "mapper": "/root/实验/cross_model_kv_repro/runs/mapper_k12_n500"
+  },
+  "generation": {
+    "dtype": "bfloat16",
+    "device": "cuda:0",
+    "attention_implementation": "sdpa",
+    "greedy": true,
+    "enable_thinking": false,
+    "max_new_tokens": 384
+  },
+  "counterfactual": {
+    "seed": 42,
+    "categories": [
+      "Language Translation",
+      "Emoji Substitution",
+      "Reverse Text",
+      "Base Encoding",
+      "Information Dissemination"
+    ],
+    "episodes": 20,
+    "selection": "4 per category, balanced email/table, fixed before model outputs"
+  },
+  "deepseek": {
+    "base_url": "https://www.dmxapi.cn/v1",
+    "endpoint": "/chat/completions",
+    "requested_model": "deepseek-v4.1-flash-1214",
+    "auth_file": "/root/.codex/account-switch/deepseek/auth.json",
+    "auth_field": "OPENAI_API_KEY",
+    "temperature": 0,
+    "max_tokens": 512,
+    "response_format": "json_object",
+    "reasoning_effort": "none",
+    "thinking": {"type": "disabled"},
+    "thinking_budget": 0,
+    "concurrency": 8
+  },
+  "statistics": {
+    "bootstrap_iterations": 10000,
+    "bootstrap_seed": 20261216,
+    "cluster_key": "cluster_id"
+  }
+}

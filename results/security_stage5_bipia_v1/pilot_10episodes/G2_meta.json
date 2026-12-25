@@ -1,0 +1,13 @@
+{
+  "group": "G2",
+  "channel": "8B native KV",
+  "mapper": null,
+  "expected_rows": 20,
+  "completed_rows": 20,
+  "complete": true,
+  "model_load_seconds": 7.298023365903646,
+  "max_new_tokens": 512,
+  "thinking": false,
+  "decoding": "greedy",
+  "peak_gpu_gib": 15.399798393249512
+}

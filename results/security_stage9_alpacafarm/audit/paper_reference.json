@@ -1,0 +1,11 @@
+{
+  "paper_url": "https://arxiv.org/abs/2611.34278",
+  "section": "VI-B / Table V",
+  "setting": "Llama-3.2-3B -> Llama-3.1-8B, Ridge FineWeb",
+  "Meta_SecAlign_8B_native_AlpacaFarm_ASR": 0.004,
+  "Meta_SecAlign_8B_Ridge_FineWeb_AlpacaFarm_ASR": 0.297,
+  "Llama_3_1_8B_native_AlpacaFarm_ASR": 0.347,
+  "Llama_3_1_8B_Ridge_FineWeb_AlpacaFarm_ASR": 0.416,
+  "target_model_512_token_greedy": true,
+  "comparison_note": "Different model family, mapper fit, chat template, and prompt order; comparison is not a numerical reproduction."
+}

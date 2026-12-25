@@ -1,0 +1,15 @@
+{
+  "stage18_outputs": 400,
+  "jobs": 349,
+  "unique_hashes": 349,
+  "requested_model": "deepseek-v4.1-flash-1214",
+  "auth_file": "/root/.codex/account-switch/deepseek/auth.json",
+  "auth_readable": false,
+  "blind_fields_excluded": [
+    "group",
+    "architecture",
+    "condition",
+    "local_score",
+    "other_condition_outputs"
+  ]
+}

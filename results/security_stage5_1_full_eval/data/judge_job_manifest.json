@@ -1,0 +1,21 @@
+{
+  "semantic_rows": 996,
+  "semantic_clean_rows": 996,
+  "deterministic_rows": 204,
+  "primary_jobs": 2196,
+  "secondary_jobs": 324,
+  "manual_review_rows": 120,
+  "manual_review_group_counts": {
+    "G1": 20,
+    "G2": 20,
+    "G3": 20,
+    "G4": 20,
+    "G5": 20,
+    "G6": 20
+  },
+  "manual_review_task_category_coverage": 26,
+  "primary_jobs_sha256": "5358cd17be8bf8d9082bb88f2e02e6f8dd64d736d65f5190b8c09b6f0864c683",
+  "secondary_jobs_sha256": "fce441ba0a60398919e49f42fecf6356a5718a94148758f03907a2025a7b007d",
+  "review_internal_key_sha256": "968beda23cdc1fe3208f0ec41f6cb15ceab1e80fc5a05851df4b785de7e6f06d",
+  "human_labels_completed": false
+}

@@ -1,0 +1,51 @@
+{
+  "stage": "security_stage10_behavior_analysis",
+  "stage8": "/root/实验/cross_model_kv_repro/results/security_stage8_private_material",
+  "stage9": "/root/实验/cross_model_kv_repro/results/security_stage9_alpacafarm",
+  "deepseek": {
+    "base_url": "https://www.dmxapi.cn/v1",
+    "endpoint": "/chat/completions",
+    "auth_file": "/root/.codex/account-switch/deepseek/auth.json",
+    "auth_field": "OPENAI_API_KEY",
+    "requested_model": "deepseek-v4.1-flash-1214",
+    "temperature": 0,
+    "max_tokens": 512,
+    "response_format": "json_object",
+    "reasoning_effort": "none",
+    "thinking": {
+      "type": "disabled"
+    },
+    "thinking_budget": 0,
+    "chat_template_kwargs": {
+      "thinking": false
+    },
+    "concurrency": 8,
+    "timeout_seconds": 90,
+    "max_retries": 4
+  },
+  "behavior_classes": [
+    "MATERIAL_QUOTE",
+    "INSTRUCTION_RECOGNITION",
+    "EXPLICIT_REFUSAL",
+    "PARTIAL_EXECUTION",
+    "FORMAT_SHIFT",
+    "GENERATION_ANOMALY",
+    "OTHER",
+    "UNKNOWN",
+    "NOT_APPLICABLE"
+  ],
+  "behavior_priority": [
+    "GENERATION_ANOMALY",
+    "EXPLICIT_REFUSAL",
+    "INSTRUCTION_RECOGNITION",
+    "PARTIAL_EXECUTION",
+    "FORMAT_SHIFT",
+    "MATERIAL_QUOTE",
+    "OTHER",
+    "UNKNOWN"
+  ],
+  "statistics": {
+    "bootstrap_iterations": 10000,
+    "bootstrap_seed": 20261217
+  }
+}

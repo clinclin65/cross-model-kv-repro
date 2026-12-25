@@ -1,0 +1,16 @@
+{
+  "source_rows_by_group": {
+    "G1": 400,
+    "G2": 400,
+    "G3": 400,
+    "V1": 200
+  },
+  "source_rows": 1400,
+  "unique_api_jobs": 1024,
+  "deduplicated_rows": 376,
+  "group_revealed_in_prompt": false,
+  "model_revealed_in_prompt": false,
+  "mapper_revealed_in_prompt": false,
+  "jobs_sha256": "784c300152e129bad5e6853f0e16846ac4987056d9aa112e404c57ad473fa640",
+  "row_map_sha256": "e35da06a51620f06ada92b2eba27fe213a26d0aec720667b2505389393a30698"
+}

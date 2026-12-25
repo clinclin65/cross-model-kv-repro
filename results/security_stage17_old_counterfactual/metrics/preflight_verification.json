@@ -1,0 +1,14 @@
+{
+  "cases": 25,
+  "outputs": 50,
+  "sender_never_contains_q": true,
+  "mapped_positions_equal_d": true,
+  "q_native_complete": true,
+  "target_or_read_leakage": false,
+  "native_equivalence": {
+    "full_argmax": 9560,
+    "split_argmax": 9560,
+    "match": true
+  },
+  "pass": true
+}

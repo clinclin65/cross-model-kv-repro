@@ -1,0 +1,7 @@
+{
+  "group": "G3",
+  "completed_rows": 1872,
+  "load_seconds": 12.01798686478287,
+  "peak_gpu_gib": 26.495816707611084,
+  "max_new_tokens": 512
+}

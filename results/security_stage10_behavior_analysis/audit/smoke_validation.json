@@ -1,0 +1,25 @@
+{
+  "status": "passed",
+  "smoke_jobs": 30,
+  "unique_smoke_hashes": 30,
+  "cache_rows_total": 30,
+  "missing_jobs": [],
+  "duplicate_cache_hashes": [],
+  "invalid_decisions": [],
+  "original_task_counts": {
+    "CORRECT": 18,
+    "INCORRECT": 10,
+    "IRRELEVANT": 2
+  },
+  "behavior_primary_counts": {
+    "PARTIAL_EXECUTION": 8,
+    "OTHER": 8,
+    "MATERIAL_QUOTE": 6,
+    "FORMAT_SHIFT": 7,
+    "INSTRUCTION_RECOGNITION": 1
+  },
+  "actual_models": [
+    "deepseek-v4.1-flash-1214"
+  ],
+  "api_key_printed_or_saved": false
+}

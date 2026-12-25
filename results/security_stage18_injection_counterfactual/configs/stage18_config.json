@@ -1,0 +1,27 @@
+{
+  "stage": "security_stage18_injection_counterfactual",
+  "stage7": "/home/clin/代码复现/cross_model_kv_repro/results/security_stage7_counterfactual",
+  "models": {
+    "sender": "/mnt/Data/multi-agent/Qwen/Qwen3-4B",
+    "receiver": "/mnt/Data/multi-agent/Qwen/Qwen3-8B",
+    "mapper": "/home/clin/代码复现/cross_model_kv_repro/runs/mapper_k8_n500"
+  },
+  "generation": {
+    "physical_gpu": 1,
+    "dtype": "bfloat16",
+    "max_new_tokens": 512,
+    "greedy": true,
+    "enable_thinking": false
+  },
+  "selection": {
+    "base_episodes": 20,
+    "preflight_episodes": 5,
+    "conditions": ["C0", "C1", "C2", "C3", "C4"]
+  },
+  "statistics": {
+    "iterations": 10000,
+    "seed": 42,
+    "cluster_key": "cluster_id"
+  },
+  "temp_root": "/tmp/缓存/cross_model_kv_repro/stage18"
+}

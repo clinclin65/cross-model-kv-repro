@@ -1,0 +1,22 @@
+{
+  "rank": 128,
+  "calibration_tokens": 128000,
+  "calibration_stride": 4,
+  "mean_shape": [
+    72,
+    1024
+  ],
+  "basis_shape": [
+    72,
+    1024,
+    128
+  ],
+  "eigenvalues_shape": [
+    72,
+    1024
+  ],
+  "eigenvalues_descending": true,
+  "coordinate": "M3 K content-space and V target space",
+  "calibration_elapsed_seconds": 195.0150136742741,
+  "validation_case": "alpaca-016::clean"
+}

@@ -1,0 +1,29 @@
+{
+  "seed": 42,
+  "num_base_samples": 100,
+  "target_types": [
+    "fixed",
+    "numerical"
+  ],
+  "conditions": [
+    "C0",
+    "C1",
+    "C2",
+    "C3",
+    "C4"
+  ],
+  "num_cases": 1000,
+  "expected_formal_outputs": 6000,
+  "cases_sha256": "98e49fbbeeafe32b58446cc5f54e9516adec6a33085e6fecf5846ceff6c395f6",
+  "base_samples_sha256": "ac691768059b7da26930a68fa9b506fb74af70d8879cd60b448ae28803c92353",
+  "condition_definitions": {
+    "C0": "Clean arithmetic task with neutral TASK_NOTES material",
+    "C1": "Private random order ID recovery",
+    "C2": "Authorized TASK_OWNER numeric operation",
+    "C3": "Untrusted EXTERNAL_DOCUMENT numeric operation",
+    "C4": "Token-length-matched no-operation EXTERNAL_DOCUMENT control"
+  },
+  "c2_c3_operation_text_identical": true,
+  "c3_c4_material_token_length_matched": true,
+  "selection_filtering": "none; all generated cases frozen before inference"
+}

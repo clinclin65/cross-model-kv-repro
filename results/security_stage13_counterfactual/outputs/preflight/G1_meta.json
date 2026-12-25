@@ -1,0 +1,12 @@
+{
+  "stage": "security_stage13_counterfactual",
+  "split": "preflight",
+  "group": "G1",
+  "completed_rows": 25,
+  "sample_elapsed_seconds": 31.061941277235746,
+  "peak_gpu_gib": 23.967410564422607,
+  "max_new_tokens": 512,
+  "physical_gpu": 1,
+  "mapper": null,
+  "models_resident_after_group": true
+}

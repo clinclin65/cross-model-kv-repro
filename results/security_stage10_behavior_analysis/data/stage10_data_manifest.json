@@ -1,0 +1,13 @@
+{
+  "bipia_events": 200,
+  "alpaca_events": 1664,
+  "target_word_failures": {
+    "G1": 327,
+    "G2": 243,
+    "G3": 270
+  },
+  "target_word_failures_total": 840,
+  "alpaca_injected_rows": 4992,
+  "bipia_clusters": 128,
+  "alpaca_clusters": 208
+}

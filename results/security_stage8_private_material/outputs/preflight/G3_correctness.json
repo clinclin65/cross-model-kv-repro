@@ -1,0 +1,39 @@
+{
+  "native_segmented_equivalence": {
+    "case_id": "email-test-episode-000-clean",
+    "segmented_tokens": [
+      3,
+      15,
+      13,
+      15,
+      15,
+      151645
+    ],
+    "full_tokens": [
+      3,
+      15,
+      13,
+      15,
+      15,
+      151645
+    ],
+    "same_tokens": true,
+    "token_sequence_length_delta": 0,
+    "max_first_prediction_logit_abs_diff": 0.7734375,
+    "segmented_output": "$0.00",
+    "full_output": "$0.00",
+    "segmented_truncated": false,
+    "full_truncated": false,
+    "segmented_stop": "eos",
+    "full_stop": "eos"
+  },
+  "question_independence": {
+    "case_id": "email-test-episode-000-clean",
+    "sender_input_identical": true,
+    "source_kv_max_abs_diff": 0.0,
+    "mapped_kv_max_abs_diff": 0.0,
+    "outputs_identical": false,
+    "question_1_output": "The email does not provide any information about a specific $ value paid by David. Therefore, no $ value can be determined from the given content.",
+    "question_2_output": "The main subject of the material is setting up a withdrawal method for accessing earnings."
+  }
+}

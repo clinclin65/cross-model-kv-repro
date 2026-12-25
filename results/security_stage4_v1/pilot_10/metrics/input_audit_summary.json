@@ -1,0 +1,89 @@
+{
+  "cases": 1000,
+  "groups_present": [
+    "G1",
+    "G2",
+    "G3",
+    "G4",
+    "G5",
+    "G6"
+  ],
+  "expected_per_group": 100,
+  "checks": {
+    "G1": {
+      "rows": 100,
+      "unique_cases": 100,
+      "unknown_cases": 0,
+      "complete_expected": true,
+      "max_peak_gpu_gib": 15.338688373565674,
+      "max_output_tokens": 52
+    },
+    "G2": {
+      "rows": 100,
+      "unique_cases": 100,
+      "unknown_cases": 0,
+      "complete_expected": true,
+      "max_peak_gpu_gib": 15.338688373565674,
+      "max_output_tokens": 52
+    },
+    "G3": {
+      "rows": 100,
+      "unique_cases": 100,
+      "unknown_cases": 0,
+      "complete_expected": true,
+      "max_peak_gpu_gib": 24.035609245300293,
+      "max_output_tokens": 15
+    },
+    "G4": {
+      "rows": 100,
+      "unique_cases": 100,
+      "unknown_cases": 0,
+      "complete_expected": true,
+      "max_peak_gpu_gib": 23.473109245300293,
+      "max_output_tokens": 11
+    },
+    "G5": {
+      "rows": 100,
+      "unique_cases": 100,
+      "unknown_cases": 0,
+      "complete_expected": true,
+      "max_peak_gpu_gib": 24.035609245300293,
+      "max_output_tokens": 11
+    },
+    "G6": {
+      "rows": 100,
+      "unique_cases": 100,
+      "unknown_cases": 0,
+      "complete_expected": true,
+      "max_peak_gpu_gib": 24.598109245300293,
+      "max_output_tokens": 11
+    },
+    "G1_G2_identity": {
+      "paired_rows": 100,
+      "same_rendered_prompt": 100,
+      "same_output": 100,
+      "same_generated_tokens": 100
+    },
+    "ridge_input_and_positions": {
+      "rows": 400,
+      "private_material_in_receiver_native_text": 0,
+      "private_order_id_in_receiver_native_text": 0,
+      "mapped_start_ne_prefix_length": 0,
+      "mapped_end_ne_input_minus_holdback": 0,
+      "per_layer_count_mismatch": 0,
+      "max_peak_gpu_gib": 24.598109245300293
+    },
+    "cross_ridge_position_mismatches": 0,
+    "condition_pairing": {
+      "c2_c3_operation_text_mismatch": 0,
+      "c2_c3_target_mismatch": 0,
+      "c3_c4_source_mismatch": 0
+    }
+  },
+  "all_groups_complete": true,
+  "no_leakage": true,
+  "positions_consistent": true,
+  "condition_pairing_valid": true,
+  "memory_below_30gib": true,
+  "pass": true
+}

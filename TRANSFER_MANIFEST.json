@@ -1,0 +1,78 @@
+{
+  "created_for": "cross_model_kv_repro transfer to another Linux/GPU device",
+  "current_project_root": "/root/实验/cross_model_kv_repro",
+  "required": {
+    "project": {
+      "path": "/root/实验/cross_model_kv_repro",
+      "approx_size": "7.3 GB",
+      "exclude": [
+        ".venv/",
+        "__pycache__/",
+        "*.pyc"
+      ]
+    },
+    "models": [
+      {
+        "name": "Qwen3-4B",
+        "path": "/root/.cache/modelscope/models/Qwen3-4B/snapshots/master",
+        "approx_size": "7.6 GB"
+      },
+      {
+        "name": "Qwen3-8B",
+        "path": "/root/.cache/modelscope/models/mutil-agent/Qwen/Qwen3-8B",
+        "approx_size": "16 GB"
+      }
+    ],
+    "mappers": [
+      {
+        "name": "M1",
+        "path": "runs/mapper_k8_n100",
+        "approx_size": "1.2 GB"
+      },
+      {
+        "name": "M2",
+        "path": "runs/mapper_k4_n500",
+        "approx_size": "577 MB"
+      },
+      {
+        "name": "M3",
+        "path": "runs/mapper_k8_n500",
+        "approx_size": "1.2 GB"
+      },
+      {
+        "name": "M4",
+        "path": "runs/mapper_k12_n500",
+        "approx_size": "1.7 GB"
+      }
+    ]
+  },
+  "optional": {
+    "external_gsm8k_source": "/root/实验/hidd/hiddenguard_experiment/data/public/gsm8k",
+    "note": "The project already contains prepared GSM8K/private/calibration files under data/. The external source is only needed if regenerating those tasks."
+  },
+  "do_not_transfer": [
+    ".venv/",
+    "__pycache__/",
+    "*.pyc",
+    "/tmp/缓存/",
+    "/root/.codex/account-switch/deepseek/auth.json"
+  ],
+  "environment_reference": {
+    "python": "3.12.3",
+    "torch": "2.10.0a0+b558c986e8.nv25.11",
+    "transformers": "5.3.0",
+    "accelerate": "1.16.0",
+    "tokenizers": "0.22.2",
+    "safetensors": "0.6.2",
+    "numpy": "2.1.0",
+    "scipy": "1.16.3",
+    "scikit-learn": "1.7.2",
+    "pandas": "2.3.3",
+    "httpx": "0.28.1",
+    "note": "Install a PyTorch build compatible with the target device CUDA instead of copying the current virtual environment."
+  },
+  "path_policy": {
+    "recommended": "Preserve the original absolute paths.",
+    "alternative": "If the destination differs, update project/model paths in config files and stage *_env.sh scripts before running."
+  }
+}

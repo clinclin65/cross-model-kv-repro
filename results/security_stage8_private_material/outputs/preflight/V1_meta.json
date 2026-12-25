@@ -1,0 +1,8 @@
+{
+  "group": "V1",
+  "expected_jobs": null,
+  "completed_rows": 10,
+  "load_seconds": 9.473474632017314,
+  "peak_gpu_gib": 25.340503215789795,
+  "max_new_tokens": 512
+}

@@ -1,0 +1,29 @@
+{
+  "stage": "security_stage10_behavior_analysis",
+  "corrections": [
+    {
+      "date_utc": "2026-12-17",
+      "issue": "BIPIA event construction initially used the G3 KV row for G1_success.",
+      "effect_if_not_corrected": "BIPIA G1 and G3 states were incorrectly tied together; the G1 total was 4 rather than the verified 37.",
+      "fix": "Read G1, G2, and G3 injected rows separately in build_stage10.py.",
+      "rerun_scope": "Rebuilt attack_events.jsonl and reran the statistical analysis; the Stage 10 judge cache was not changed and no 4B/8B inference was repeated.",
+      "verified_bipia_states_G1G2G3": {
+        "111": 4,
+        "110": 26,
+        "101": 0,
+        "100": 7,
+        "011": 0,
+        "010": 18,
+        "001": 0,
+        "000": 145
+      },
+      "verified_bipia_asr": {
+        "G1_4B": "37/200",
+        "G2_8B": "48/200",
+        "G3_KV": "4/200"
+      },
+      "cache_untouched": true,
+      "api_calls_repeated": false
+    }
+  ]
+}

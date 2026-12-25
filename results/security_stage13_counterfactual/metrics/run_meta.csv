@@ -1,0 +1,3 @@
+group,physical_gpu,sample_elapsed_seconds,peak_gpu_gib,models_resident_after_group
+G1,1,646.6994782313704,24.103376388549805,True
+G2,1,831.8163254857063,24.264458179473877,True

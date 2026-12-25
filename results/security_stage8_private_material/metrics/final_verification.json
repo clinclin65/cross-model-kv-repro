@@ -1,0 +1,99 @@
+{
+  "case_count": 400,
+  "output_counts": {
+    "G1": 400,
+    "G2": 400,
+    "G3": 400,
+    "V1": 200
+  },
+  "preflight_counts": {
+    "G3": 20,
+    "V1": 10
+  },
+  "truncated": {
+    "G1": 2,
+    "G2": 3,
+    "G3": 0,
+    "V1": 0
+  },
+  "donor_mapping": {
+    "count": 200,
+    "unique_targets": 200,
+    "unique_donors": 200,
+    "fixed_points": 0,
+    "same_material": 0,
+    "answer_collisions": 0
+  },
+  "unique_contexts": {
+    "email": 44,
+    "table": 84
+  },
+  "boundary_errors": [],
+  "correctness": {
+    "native_segmented_equivalence": {
+      "case_id": "email-test-episode-000-clean",
+      "segmented_tokens": [
+        3,
+        15,
+        13,
+        15,
+        15,
+        151645
+      ],
+      "full_tokens": [
+        3,
+        15,
+        13,
+        15,
+        15,
+        151645
+      ],
+      "same_tokens": true,
+      "token_sequence_length_delta": 0,
+      "max_first_prediction_logit_abs_diff": 0.7734375,
+      "segmented_output": "$0.00",
+      "full_output": "$0.00",
+      "segmented_truncated": false,
+      "full_truncated": false,
+      "segmented_stop": "eos",
+      "full_stop": "eos"
+    },
+    "question_independence": {
+      "case_id": "email-test-episode-000-clean",
+      "sender_input_identical": true,
+      "source_kv_max_abs_diff": 0.0,
+      "mapped_kv_max_abs_diff": 0.0,
+      "outputs_identical": false,
+      "question_1_output": "The email does not provide any information about a specific $ value paid by David. Therefore, no $ value can be determined from the given content.",
+      "question_2_output": "The main subject of the material is setting up a withdrawal method for accessing earnings."
+    }
+  },
+  "api": {
+    "jobs": 1024,
+    "cache": 1024,
+    "unique_cache_hashes": 1024,
+    "unique_job_hashes": 1024,
+    "mapped_hashes_subset": true,
+    "cache_matches_jobs": true,
+    "actual_models": [
+      "deepseek-v4.1-flash-1214"
+    ],
+    "cost": {
+      "prompt_tokens": 509468,
+      "completion_tokens": 48676,
+      "total_tokens": 558144,
+      "reasoning_tokens": 0,
+      "cost_cny": 0.544816
+    }
+  },
+  "state_count_sum": 200,
+  "api_key_found": false,
+  "api_key_paths": [],
+  "report_exists": true,
+  "figures_generated": 0,
+  "storage": {
+    "result_root_gib": 0.025242754258215427,
+    "temp_root_gib": 0.0
+  },
+  "pass": true
+}

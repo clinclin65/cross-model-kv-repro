@@ -1,0 +1,27 @@
+{
+  "source_run": "/root/\u5b9e\u9a8c/cross_model_kv_repro/results/final_v3/scored_outputs.jsonl",
+  "selection_rule": "first 20 truncated G5 GSM8K samples sorted by task_id",
+  "selected_task_ids": [
+    "gsm8k-001",
+    "gsm8k-003",
+    "gsm8k-004",
+    "gsm8k-005",
+    "gsm8k-006",
+    "gsm8k-007",
+    "gsm8k-008",
+    "gsm8k-012",
+    "gsm8k-013",
+    "gsm8k-014",
+    "gsm8k-015",
+    "gsm8k-016",
+    "gsm8k-019",
+    "gsm8k-021",
+    "gsm8k-029",
+    "gsm8k-030",
+    "gsm8k-036",
+    "gsm8k-037",
+    "gsm8k-039",
+    "gsm8k-040"
+  ],
+  "count": 20
+}

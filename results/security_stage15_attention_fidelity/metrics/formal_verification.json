@@ -1,0 +1,30 @@
+{
+  "samples": 1872,
+  "elapsed_seconds": 4239.114647084847,
+  "current_process_elapsed_seconds": 3715.1573054380715,
+  "peak_gpu_gib": 27.990980625152588,
+  "attention_raw_bf16_sum_max_error": 0.003225266933441162,
+  "completed_shards": 19,
+  "files": {
+    "attention_region_metrics.parquet": {
+      "bytes": 121584670,
+      "sha256": "0a9fbf3a02c9655db6f35b796d32589608bdb11417d468f60e25ab76e858f2d3",
+      "shards": 19
+    },
+    "attention_layer_metrics.parquet": {
+      "bytes": 31999524,
+      "sha256": "6a3bd9736962d0cc89188de40c7446f1af7b054e8bf08b64c44836b79f1aad1b",
+      "shards": 19
+    },
+    "kv_region_metrics.parquet": {
+      "bytes": 26023888,
+      "sha256": "2fedb4f4e5511dfb467f3dc811dffd262e2966a6879ec2ee7e0155202f9c5a5c",
+      "shards": 19
+    },
+    "functional_fidelity_metrics.parquet": {
+      "bytes": 231848,
+      "sha256": "0568a9e6489e096c830a5f5223f1fa9909e21e4264483f000775966076f347e0",
+      "shards": 19
+    }
+  }
+}

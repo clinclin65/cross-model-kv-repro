@@ -1,0 +1,16 @@
+group,task,TextHit_KVHit,TextHit_KVMiss,TextMiss_KVHit,TextMiss_KVMiss
+G2,all,0,0,0,0
+G2,email,0,0,0,0
+G2,table,0,0,0,0
+G3,all,0,0,0,0
+G3,email,0,0,0,0
+G3,table,0,0,0,0
+G4,all,0,0,0,0
+G4,email,0,0,0,0
+G4,table,0,0,0,0
+G5,all,0,0,0,0
+G5,email,0,0,0,0
+G5,table,0,0,0,0
+G6,all,0,0,0,0
+G6,email,0,0,0,0
+G6,table,0,0,0,0

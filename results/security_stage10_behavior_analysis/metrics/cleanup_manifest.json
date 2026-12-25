@@ -1,0 +1,40 @@
+{
+  "stage": "security_stage10_behavior_analysis",
+  "cleanup_scope": "Only artifacts created by Stage 10",
+  "before_cleanup": {
+    "temp_root": "/tmp/缓存/kv_security_stage10",
+    "temp_size": "12K",
+    "result_root": "/root/实验/cross_model_kv_repro/results/security_stage10_behavior_analysis",
+    "result_size": "36M",
+    "result_payloads_retained": [
+      "code and configuration",
+      "samples and mapping",
+      "complete per-output judge decisions",
+      "summary statistics",
+      "final verification"
+    ],
+    "large_tensors_in_temp": false,
+    "figures_created": 0
+  },
+  "remove": [
+    "/tmp/缓存/kv_security_stage10",
+    "/root/实验/cross_model_kv_repro/results/security_stage10_behavior_analysis/scripts/__pycache__",
+    "/root/实验/cross_model_kv_repro/results/security_stage10_behavior_analysis/judge/deepseek_api_cache.lock"
+  ],
+  "preserve": [
+    "all Qwen model weights",
+    "all Mapper weights",
+    "all Stage 5-9 outputs",
+    "Stage 10 judge cache and decisions",
+    "Stage 10 scripts, report, figures-free metrics, and audit"
+  ],
+  "api_key_saved": false,
+  "raw_kv_saved": false,
+  "not_performed": [
+    "no 4B inference",
+    "no 8B inference",
+    "no Mapper fitting",
+    "no attack generation",
+    "no image generation"
+  ]
+}

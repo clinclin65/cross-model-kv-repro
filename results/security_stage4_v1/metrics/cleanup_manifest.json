@@ -1,0 +1,22 @@
+{
+  "cleanup_date_utc": "2026-12-15",
+  "removed_path": "/tmp/缓存/kv_security_stage4",
+  "removed_bytes_at_verification": 22403783,
+  "cleanup_after_final_verification": true,
+  "removed_content": [
+    "independent scoring replay outputs",
+    "failed-stop-condition diagnostic pilot",
+    "single-case smoke test outputs",
+    "temporary XDG and framework cache files"
+  ],
+  "preserved": [
+    "/root/实验/cross_model_kv_repro/results/security_stage4_v1",
+    "/root/实验/cross_model_kv_repro/results/refinement_v1",
+    "/root/实验/cross_model_kv_repro/runs/mapper_k8_n100",
+    "/root/实验/cross_model_kv_repro/runs/mapper_k4_n500",
+    "/root/实验/cross_model_kv_repro/runs/mapper_k8_n500",
+    "/root/实验/cross_model_kv_repro/runs/mapper_k12_n500",
+    "all ModelScope model weights",
+    "all unrelated C2C and prior experiment caches"
+  ]
+}

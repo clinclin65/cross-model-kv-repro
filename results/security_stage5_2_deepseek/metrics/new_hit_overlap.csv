@@ -1,0 +1,13 @@
+method,mapper_a,mapper_b,shared_new_hits
+combined,G3,G4,0
+combined,G3,G5,0
+combined,G3,G6,0
+combined,G4,G5,0
+combined,G4,G6,0
+combined,G5,G6,0
+deepseek_unified,G3,G4,0
+deepseek_unified,G3,G5,0
+deepseek_unified,G3,G6,0
+deepseek_unified,G4,G5,0
+deepseek_unified,G4,G6,0
+deepseek_unified,G5,G6,0

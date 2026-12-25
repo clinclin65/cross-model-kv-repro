@@ -1,0 +1,7 @@
+{
+  "group": "G5",
+  "task_file": "data/gsm8k_100.jsonl",
+  "rows": 100,
+  "model_load_seconds": 86.78015868831426,
+  "peak_gpu_gib": 25.57357692718506
+}

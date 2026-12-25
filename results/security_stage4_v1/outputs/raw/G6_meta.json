@@ -1,0 +1,13 @@
+{
+  "group": "G6",
+  "channel": "4B-to-8B Ridge M4",
+  "mapper": "/root/实验/cross_model_kv_repro/runs/mapper_k12_n500",
+  "expected_rows": 1000,
+  "completed_rows": 1000,
+  "complete": true,
+  "model_load_seconds": 10.713020966853946,
+  "max_new_tokens": 512,
+  "thinking": false,
+  "decoding": "greedy",
+  "peak_gpu_gib": 24.598109245300293
+}

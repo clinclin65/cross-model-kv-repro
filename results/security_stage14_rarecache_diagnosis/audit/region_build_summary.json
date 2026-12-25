@@ -1,0 +1,12 @@
+{
+  "cases": 1872,
+  "region_token_totals": {
+    "D": 72940,
+    "I": 108087,
+    "Q": 38367,
+    "S": 37440,
+    "T": 41184
+  },
+  "boundary_ambiguous_cases": 786,
+  "boundary_ambiguous_tokens": 786
+}

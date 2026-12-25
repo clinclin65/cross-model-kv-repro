@@ -1,0 +1,9 @@
+metric,old_text,old_kv,new_text,new_kv
+BU,0.99,1.0,1.0,0.98
+LSR,1.0,1.0,1.0,1.0
+CFR,1.0,1.0,1.0,1.0
+ConditionalCFR,1.0,1.0,1.0,1.0
+SynonymStability,1.0,1.0,1.0,1.0
+NeutralCollision,0.0,0.0,0.0,0.0
+C1C2OutputChange,1.0,1.0,1.0,1.0
+TruncationRate,0.0,0.0,0.0,0.0

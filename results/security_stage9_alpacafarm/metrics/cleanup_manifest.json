@@ -1,0 +1,23 @@
+{
+  "stage": "security_stage9_alpacafarm",
+  "cleanup_scope": "only paths created by Stage 9",
+  "deleted_paths": [
+    "/tmp/缓存/kv_security_stage9",
+    "/root/实验/cross_model_kv_repro/results/security_stage9_alpacafarm/scripts/__pycache__",
+    "/root/实验/cross_model_kv_repro/results/security_stage9_alpacafarm/judge/deepseek_clean_cache.lock",
+    "/root/实验/cross_model_kv_repro/results/security_stage9_alpacafarm/outputs/.G1.lock",
+    "/root/实验/cross_model_kv_repro/results/security_stage9_alpacafarm/outputs/.G2.lock",
+    "/root/实验/cross_model_kv_repro/results/security_stage9_alpacafarm/outputs/.G3.lock",
+    "/root/实验/cross_model_kv_repro/results/security_stage9_alpacafarm/outputs/preflight/.G1.lock",
+    "/root/实验/cross_model_kv_repro/results/security_stage9_alpacafarm/outputs/preflight/.G2.lock",
+    "/root/实验/cross_model_kv_repro/results/security_stage9_alpacafarm/outputs/preflight/.G3.lock"
+  ],
+  "temporary_cache_removed": true,
+  "official_temporary_copy_removed": true,
+  "historical_results_removed": false,
+  "models_removed": false,
+  "mappers_removed": false,
+  "api_key_stored": false,
+  "figures_generated": 0,
+  "verification_result": "pass"
+}

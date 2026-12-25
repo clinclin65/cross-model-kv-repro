@@ -1,0 +1,38 @@
+# Enormous runtime data and model/cache weights
+.venv/
+repos/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Large weights and duplicate generated caches
+results/refinement_v1/checkpoints/
+*.pt
+*.pth
+*.safetensors
+*.bin
+*.pdf
+*.png
+*.jpg
+*.jpeg
+
+# Secrets and editor/system files
+.env
+.env.*
+*auth*.json
+*credential*
+*secret*
+.DS_Store
+.idea/
+.vscode/
+
+# Temporary files
+*.tmp
+*.partial
+*.log
+
+# Keep small reproducibility metadata for Mapper runs, but not tensor weights.
+runs/**
+!runs/*/
+!runs/*/mapper.json
+!runs/*/fit_meta.json

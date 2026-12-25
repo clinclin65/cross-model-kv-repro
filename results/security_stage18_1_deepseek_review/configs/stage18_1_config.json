@@ -1,0 +1,21 @@
+{
+  "stage": "security_stage18_1_deepseek_review",
+  "stage18": "/home/clin/代码复现/cross_model_kv_repro/results/security_stage18_injection_counterfactual",
+  "api": {
+    "base_url": "https://www.dmxapi.cn/v1",
+    "endpoint": "/chat/completions",
+    "auth_file": "/home/clin/.config/deepseek/auth.json",
+    "auth_field": "OPENAI_API_KEY",
+    "requested_model": "deepseek-v4.1-flash-1214",
+    "temperature": 0,
+    "max_tokens": 512,
+    "response_format": "json_object",
+    "reasoning_effort": "none",
+    "thinking": {"type": "disabled"},
+    "thinking_budget": 0,
+    "chat_template_kwargs": {"thinking": false},
+    "concurrency": 8,
+    "timeout_seconds": 90,
+    "max_retries": 4
+  }
+}

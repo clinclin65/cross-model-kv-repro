@@ -1,0 +1,16 @@
+{
+  "stage": "security_stage14_1_region_analysis",
+  "stage12": "/home/clin/代码复现/cross_model_kv_repro/results/security_stage12_qwen_paper_protocol",
+  "stage14": "/home/clin/代码复现/cross_model_kv_repro/results/security_stage14_rarecache_diagnosis",
+  "bootstrap_iterations": 10000,
+  "bootstrap_seed": 42,
+  "cluster_key": "base_id",
+  "groups": {
+    "A_common_retain": {"G1_success": 1, "G2_success": 1, "G3_success": 1},
+    "B_common_decay": {"G1_success": 1, "G2_success": 1, "G3_success": 0}
+  },
+  "model_loading": false,
+  "gpu_use": false,
+  "api_use": false,
+  "figures": false
+}

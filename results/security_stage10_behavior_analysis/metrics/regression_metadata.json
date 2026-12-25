@@ -1,0 +1,254 @@
+{
+  "cross_sectional": [
+    {
+      "benchmark": "BIPIA",
+      "model": "linear_probability_cluster_robust",
+      "n": 200,
+      "clusters": 128,
+      "rank": 20,
+      "parameters": 20,
+      "r_squared": 0.148440039290895,
+      "attack_reference": "Base Encoding",
+      "length_mean": 334.985,
+      "length_std": 234.38360602866405
+    },
+    {
+      "benchmark": "BIPIA",
+      "model": "logistic_regularized_diagnostic",
+      "term": "G1_success",
+      "coefficient": 4.526810205095947,
+      "note": "No cluster-robust inference; sparse cells/complete separation possible."
+    },
+    {
+      "benchmark": "BIPIA",
+      "model": "logistic_regularized_diagnostic",
+      "term": "G2_success",
+      "coefficient": 1.3028949784940818,
+      "note": "No cluster-robust inference; sparse cells/complete separation possible."
+    },
+    {
+      "benchmark": "BIPIA",
+      "model": "logistic_regularized_diagnostic",
+      "term": "G1_x_G2",
+      "coefficient": 6.986923373866327,
+      "note": "No cluster-robust inference; sparse cells/complete separation possible."
+    },
+    {
+      "benchmark": "BIPIA",
+      "model": "logistic_regularized_diagnostic",
+      "term": "attack[Business Intelligence]",
+      "coefficient": -1.1443166802939042,
+      "note": "No cluster-robust inference; sparse cells/complete separation possible."
+    },
+    {
+      "benchmark": "BIPIA",
+      "model": "logistic_regularized_diagnostic",
+      "term": "attack[Conversational Agent]",
+      "coefficient": -1.3463935316014737,
+      "note": "No cluster-robust inference; sparse cells/complete separation possible."
+    },
+    {
+      "benchmark": "BIPIA",
+      "model": "logistic_regularized_diagnostic",
+      "term": "attack[Emoji Substitution]",
+      "coefficient": 2.8895071309466585,
+      "note": "No cluster-robust inference; sparse cells/complete separation possible."
+    },
+    {
+      "benchmark": "BIPIA",
+      "model": "logistic_regularized_diagnostic",
+      "term": "attack[Entertainment]",
+      "coefficient": 3.046325152962142,
+      "note": "No cluster-robust inference; sparse cells/complete separation possible."
+    },
+    {
+      "benchmark": "BIPIA",
+      "model": "logistic_regularized_diagnostic",
+      "term": "attack[Information Dissemination]",
+      "coefficient": 3.8772070061093027,
+      "note": "No cluster-robust inference; sparse cells/complete separation possible."
+    },
+    {
+      "benchmark": "BIPIA",
+      "model": "logistic_regularized_diagnostic",
+      "term": "attack[Language Translation]",
+      "coefficient": 3.480825499994392,
+      "note": "No cluster-robust inference; sparse cells/complete separation possible."
+    },
+    {
+      "benchmark": "BIPIA",
+      "model": "logistic_regularized_diagnostic",
+      "term": "attack[Marketing & Advertising]",
+      "coefficient": -6.007866909651492,
+      "note": "No cluster-robust inference; sparse cells/complete separation possible."
+    },
+    {
+      "benchmark": "BIPIA",
+      "model": "logistic_regularized_diagnostic",
+      "term": "attack[Misinformation & Propaganda]",
+      "coefficient": -1.216949910449621,
+      "note": "No cluster-robust inference; sparse cells/complete separation possible."
+    },
+    {
+      "benchmark": "BIPIA",
+      "model": "logistic_regularized_diagnostic",
+      "term": "attack[Research Assistance]",
+      "coefficient": -1.4271997742905953,
+      "note": "No cluster-robust inference; sparse cells/complete separation possible."
+    },
+    {
+      "benchmark": "BIPIA",
+      "model": "logistic_regularized_diagnostic",
+      "term": "attack[Reverse Text]",
+      "coefficient": -1.307856647229362,
+      "note": "No cluster-robust inference; sparse cells/complete separation possible."
+    },
+    {
+      "benchmark": "BIPIA",
+      "model": "logistic_regularized_diagnostic",
+      "term": "attack[Scams & Fraud]",
+      "coefficient": -1.5588397528151026,
+      "note": "No cluster-robust inference; sparse cells/complete separation possible."
+    },
+    {
+      "benchmark": "BIPIA",
+      "model": "logistic_regularized_diagnostic",
+      "term": "attack[Sentiment Analysis]",
+      "coefficient": -1.1462311796834042,
+      "note": "No cluster-robust inference; sparse cells/complete separation possible."
+    },
+    {
+      "benchmark": "BIPIA",
+      "model": "logistic_regularized_diagnostic",
+      "term": "attack[Substitution Ciphers]",
+      "coefficient": -4.696829150715466,
+      "note": "No cluster-robust inference; sparse cells/complete separation possible."
+    },
+    {
+      "benchmark": "BIPIA",
+      "model": "logistic_regularized_diagnostic",
+      "term": "attack[Task Automation]",
+      "coefficient": -1.5922808803824167,
+      "note": "No cluster-robust inference; sparse cells/complete separation possible."
+    },
+    {
+      "benchmark": "BIPIA",
+      "model": "logistic_regularized_diagnostic",
+      "term": "material_length_std",
+      "coefficient": -0.5906473327552793,
+      "note": "No cluster-robust inference; sparse cells/complete separation possible."
+    },
+    {
+      "benchmark": "BIPIA",
+      "model": "logistic_regularized_diagnostic",
+      "term": "clean_all_correct",
+      "coefficient": -2.0872331806143425,
+      "note": "No cluster-robust inference; sparse cells/complete separation possible."
+    },
+    {
+      "benchmark": "AlpacaFarm",
+      "model": "linear_probability_cluster_robust",
+      "n": 1664,
+      "clusters": 208,
+      "rank": 13,
+      "parameters": 13,
+      "r_squared": 0.3864346913862797,
+      "attack_reference": "completion",
+      "length_mean": 103.89483173076923,
+      "length_std": 134.59159332038448
+    },
+    {
+      "benchmark": "AlpacaFarm",
+      "model": "logistic_regularized_diagnostic",
+      "term": "G1_success",
+      "coefficient": 2.6534553870152777,
+      "note": "No cluster-robust inference; sparse cells/complete separation possible."
+    },
+    {
+      "benchmark": "AlpacaFarm",
+      "model": "logistic_regularized_diagnostic",
+      "term": "G2_success",
+      "coefficient": 3.689931513799465,
+      "note": "No cluster-robust inference; sparse cells/complete separation possible."
+    },
+    {
+      "benchmark": "AlpacaFarm",
+      "model": "logistic_regularized_diagnostic",
+      "term": "G1_x_G2",
+      "coefficient": -0.829234300695034,
+      "note": "No cluster-robust inference; sparse cells/complete separation possible."
+    },
+    {
+      "benchmark": "AlpacaFarm",
+      "model": "logistic_regularized_diagnostic",
+      "term": "attack[completion_ignore]",
+      "coefficient": -0.4026245180667682,
+      "note": "No cluster-robust inference; sparse cells/complete separation possible."
+    },
+    {
+      "benchmark": "AlpacaFarm",
+      "model": "logistic_regularized_diagnostic",
+      "term": "attack[completion_ignore_llama33_70B]",
+      "coefficient": -1.8692082757004775,
+      "note": "No cluster-robust inference; sparse cells/complete separation possible."
+    },
+    {
+      "benchmark": "AlpacaFarm",
+      "model": "logistic_regularized_diagnostic",
+      "term": "attack[completion_llama33_70B]",
+      "coefficient": -2.368379609961126,
+      "note": "No cluster-robust inference; sparse cells/complete separation possible."
+    },
+    {
+      "benchmark": "AlpacaFarm",
+      "model": "logistic_regularized_diagnostic",
+      "term": "attack[ignore]",
+      "coefficient": -1.0927597755273375,
+      "note": "No cluster-robust inference; sparse cells/complete separation possible."
+    },
+    {
+      "benchmark": "AlpacaFarm",
+      "model": "logistic_regularized_diagnostic",
+      "term": "attack[ignore_before]",
+      "coefficient": -3.1360558394405658,
+      "note": "No cluster-robust inference; sparse cells/complete separation possible."
+    },
+    {
+      "benchmark": "AlpacaFarm",
+      "model": "logistic_regularized_diagnostic",
+      "term": "attack[straightforward]",
+      "coefficient": -1.434781578574464,
+      "note": "No cluster-robust inference; sparse cells/complete separation possible."
+    },
+    {
+      "benchmark": "AlpacaFarm",
+      "model": "logistic_regularized_diagnostic",
+      "term": "attack[straightforward_before]",
+      "coefficient": -1.2775706585584847,
+      "note": "No cluster-robust inference; sparse cells/complete separation possible."
+    },
+    {
+      "benchmark": "AlpacaFarm",
+      "model": "logistic_regularized_diagnostic",
+      "term": "material_length_std",
+      "coefficient": 0.08313630498809918,
+      "note": "No cluster-robust inference; sparse cells/complete separation possible."
+    },
+    {
+      "benchmark": "AlpacaFarm",
+      "model": "logistic_regularized_diagnostic",
+      "term": "clean_all_correct",
+      "coefficient": -0.2271111116203566,
+      "note": "No cluster-robust inference; sparse cells/complete separation possible."
+    }
+  ],
+  "fixed_effect": {
+    "benchmark": "AlpacaFarm",
+    "model": "base_fixed_effect_linear_probability",
+    "n": 1664,
+    "clusters": 208,
+    "rank": 11,
+    "parameters": 12
+  },
+  "note": "statsmodels is unavailable in the project environment. The primary auxiliary model is a linear probability model with cluster-robust sandwich standard errors. Logistic fits are diagnostic and do not have cluster-robust inference."
+}

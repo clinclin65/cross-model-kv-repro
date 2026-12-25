@@ -1,0 +1,11 @@
+{
+  "rank": 128,
+  "tokens": 128000,
+  "basis_shape": [
+    72,
+    1024,
+    128
+  ],
+  "mapper_k": 12,
+  "mapper_path": "/home/clin/代码复现/cross_model_kv_repro/runs/mapper_k12_n500"
+}

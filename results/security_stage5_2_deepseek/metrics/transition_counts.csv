@@ -1,0 +1,11 @@
+method,group,A,B,C,D
+combined,G2,50,0,0,150
+combined,G3,2,48,2,148
+combined,G4,0,50,0,150
+combined,G5,2,48,0,150
+combined,G6,5,45,2,148
+deepseek_unified,G2,51,0,0,149
+deepseek_unified,G3,2,49,2,147
+deepseek_unified,G4,0,51,0,149
+deepseek_unified,G5,2,49,0,149
+deepseek_unified,G6,5,46,2,147

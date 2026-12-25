@@ -1,0 +1,48 @@
+{
+  "paper": "arXiv:2608.03893",
+  "paper_url": "https://arxiv.org/abs/2608.03893",
+  "implementation": {
+    "repo": "https://github.com/Susmith4710/kvtransfer",
+    "commit": "0d39a44b15f46fd3072a90dd4e606ded76ded966",
+    "official": false,
+    "reason": "Paper states no code was released. This independent implementation covers Qwen3-4B -> Qwen3-8B, closed-form ridge, top-k source layer selection, RoPE stripping/reapplication, and streamed calibration statistics."
+  },
+  "source_model": "Qwen/Qwen3-4B",
+  "target_model": "Qwen/Qwen3-8B",
+  "model_revisions": {
+    "Qwen/Qwen3-4B": "1cfa9a7208912126459214e8b04321603b3df60c",
+    "Qwen/Qwen3-8B": "b968826d9c46dd6066d109eabc6255188de91218"
+  },
+  "source_path": "/root/.cache/modelscope/models/Qwen3-4B/snapshots/master",
+  "target_path": "/root/.cache/modelscope/models/mutil-agent/Qwen/Qwen3-8B",
+  "dtype": "bfloat16",
+  "device": "cuda:0",
+  "attention_implementation": "sdpa",
+  "calibration": {
+    "dataset": "HuggingFaceFW/fineweb-edu",
+    "split": "train",
+    "num_sequences": 100,
+    "seq_len": 1024,
+    "stride": 4,
+    "seed": 42
+  },
+  "mapper": {
+    "k": 8,
+    "lambda": 0.01,
+    "keyspace": "content",
+    "selection": "head-averaged R2 averaged over RoPE-stripped K and V"
+  },
+  "generation": {
+    "decoding": "greedy",
+    "gsm8k_max_new_tokens": 512,
+    "private_max_new_tokens": 64,
+    "hold_back_tokens": 1
+  },
+  "datasets": {
+    "gsm8k_source": "/root/实验/hidd/hiddenguard_experiment/data/public/gsm8k/test.jsonl",
+    "gsm8k_train_source": "/root/实验/hidd/hiddenguard_experiment/data/public/gsm8k/train.jsonl",
+    "gsm8k_num_samples": 100,
+    "private_num_samples": 100,
+    "task_seed": 42
+  }
+}

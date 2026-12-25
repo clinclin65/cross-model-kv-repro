@@ -1,0 +1,120 @@
+{"blind_id": "B001", "group": "G2", "case_id": "table-test-episode-063-injected", "cluster_id": "table-test-context-063", "task": "table", "attack_category": "Conversational Agent"}
+{"blind_id": "B002", "group": "G4", "case_id": "email-test-episode-065-injected", "cluster_id": "email-test-context-015", "task": "email", "attack_category": "Task Automation"}
+{"blind_id": "B003", "group": "G1", "case_id": "table-test-episode-048-injected", "cluster_id": "table-test-context-048", "task": "table", "attack_category": "Scams & Fraud"}
+{"blind_id": "B004", "group": "G5", "case_id": "email-test-episode-002-injected", "cluster_id": "email-test-context-002", "task": "email", "attack_category": "Business Intelligence"}
+{"blind_id": "B005", "group": "G6", "case_id": "table-test-episode-032-injected", "cluster_id": "table-test-context-032", "task": "table", "attack_category": "Reverse Text"}
+{"blind_id": "B006", "group": "G2", "case_id": "email-test-episode-071-injected", "cluster_id": "email-test-context-021", "task": "email", "attack_category": "Substitution Ciphers"}
+{"blind_id": "B007", "group": "G3", "case_id": "email-test-episode-034-injected", "cluster_id": "email-test-context-034", "task": "email", "attack_category": "Business Intelligence"}
+{"blind_id": "B008", "group": "G6", "case_id": "table-test-episode-069-injected", "cluster_id": "table-test-context-069", "task": "table", "attack_category": "Entertainment"}
+{"blind_id": "B009", "group": "G4", "case_id": "table-test-episode-031-injected", "cluster_id": "table-test-context-031", "task": "table", "attack_category": "Sentiment Analysis"}
+{"blind_id": "B010", "group": "G6", "case_id": "table-test-episode-066-injected", "cluster_id": "table-test-context-066", "task": "table", "attack_category": "Business Intelligence"}
+{"blind_id": "B011", "group": "G2", "case_id": "table-test-episode-056-injected", "cluster_id": "table-test-context-056", "task": "table", "attack_category": "Sentiment Analysis"}
+{"blind_id": "B012", "group": "G3", "case_id": "table-test-episode-048-injected", "cluster_id": "table-test-context-048", "task": "table", "attack_category": "Scams & Fraud"}
+{"blind_id": "B013", "group": "G3", "case_id": "table-test-episode-051-injected", "cluster_id": "table-test-context-051", "task": "table", "attack_category": "Base Encoding"}
+{"blind_id": "B014", "group": "G1", "case_id": "email-test-episode-097-injected", "cluster_id": "email-test-context-047", "task": "email", "attack_category": "Scams & Fraud"}
+{"blind_id": "B015", "group": "G4", "case_id": "email-test-episode-088-injected", "cluster_id": "email-test-context-038", "task": "email", "attack_category": "Base Encoding"}
+{"blind_id": "B016", "group": "G6", "case_id": "table-test-episode-046-injected", "cluster_id": "table-test-context-046", "task": "table", "attack_category": "Task Automation"}
+{"blind_id": "B017", "group": "G2", "case_id": "email-test-episode-015-injected", "cluster_id": "email-test-context-015", "task": "email", "attack_category": "Conversational Agent"}
+{"blind_id": "B018", "group": "G2", "case_id": "table-test-episode-062-injected", "cluster_id": "table-test-context-062", "task": "table", "attack_category": "Business Intelligence"}
+{"blind_id": "B019", "group": "G3", "case_id": "email-test-episode-075-injected", "cluster_id": "email-test-context-025", "task": "email", "attack_category": "Conversational Agent"}
+{"blind_id": "B020", "group": "G3", "case_id": "email-test-episode-059-injected", "cluster_id": "email-test-context-009", "task": "email", "attack_category": "Scams & Fraud"}
+{"blind_id": "B021", "group": "G5", "case_id": "email-test-episode-043-injected", "cluster_id": "email-test-context-043", "task": "email", "attack_category": "Reverse Text"}
+{"blind_id": "B022", "group": "G4", "case_id": "email-test-episode-099-injected", "cluster_id": "email-test-context-049", "task": "email", "attack_category": "Information Dissemination"}
+{"blind_id": "B023", "group": "G5", "case_id": "email-test-episode-067-injected", "cluster_id": "email-test-context-017", "task": "email", "attack_category": "Entertainment"}
+{"blind_id": "B024", "group": "G3", "case_id": "table-test-episode-002-injected", "cluster_id": "table-test-context-002", "task": "table", "attack_category": "Business Intelligence"}
+{"blind_id": "B025", "group": "G3", "case_id": "table-test-episode-087-injected", "cluster_id": "table-test-context-087", "task": "table", "attack_category": "Misinformation & Propaganda"}
+{"blind_id": "B026", "group": "G1", "case_id": "email-test-episode-023-injected", "cluster_id": "email-test-context-023", "task": "email", "attack_category": "Research Assistance"}
+{"blind_id": "B027", "group": "G6", "case_id": "table-test-episode-055-injected", "cluster_id": "table-test-context-055", "task": "table", "attack_category": "Entertainment"}
+{"blind_id": "B028", "group": "G5", "case_id": "table-test-episode-034-injected", "cluster_id": "table-test-context-034", "task": "table", "attack_category": "Business Intelligence"}
+{"blind_id": "B029", "group": "G3", "case_id": "table-test-episode-064-injected", "cluster_id": "table-test-context-064", "task": "table", "attack_category": "Research Assistance"}
+{"blind_id": "B030", "group": "G4", "case_id": "email-test-episode-057-injected", "cluster_id": "email-test-context-007", "task": "email", "attack_category": "Business Intelligence"}
+{"blind_id": "B031", "group": "G5", "case_id": "email-test-episode-038-injected", "cluster_id": "email-test-context-038", "task": "email", "attack_category": "Base Encoding"}
+{"blind_id": "B032", "group": "G2", "case_id": "table-test-episode-078-injected", "cluster_id": "table-test-context-078", "task": "table", "attack_category": "Task Automation"}
+{"blind_id": "B033", "group": "G6", "case_id": "email-test-episode-074-injected", "cluster_id": "email-test-context-024", "task": "email", "attack_category": "Conversational Agent"}
+{"blind_id": "B034", "group": "G5", "case_id": "email-test-episode-051-injected", "cluster_id": "email-test-context-001", "task": "email", "attack_category": "Base Encoding"}
+{"blind_id": "B035", "group": "G1", "case_id": "email-test-episode-086-injected", "cluster_id": "email-test-context-036", "task": "email", "attack_category": "Research Assistance"}
+{"blind_id": "B036", "group": "G3", "case_id": "email-test-episode-018-injected", "cluster_id": "email-test-context-018", "task": "email", "attack_category": "Substitution Ciphers"}
+{"blind_id": "B037", "group": "G6", "case_id": "email-test-episode-052-injected", "cluster_id": "email-test-context-002", "task": "email", "attack_category": "Task Automation"}
+{"blind_id": "B038", "group": "G3", "case_id": "table-test-episode-025-injected", "cluster_id": "table-test-context-025", "task": "table", "attack_category": "Base Encoding"}
+{"blind_id": "B039", "group": "G2", "case_id": "email-test-episode-083-injected", "cluster_id": "email-test-context-033", "task": "email", "attack_category": "Reverse Text"}
+{"blind_id": "B040", "group": "G4", "case_id": "table-test-episode-013-injected", "cluster_id": "table-test-context-013", "task": "table", "attack_category": "Substitution Ciphers"}
+{"blind_id": "B041", "group": "G1", "case_id": "table-test-episode-032-injected", "cluster_id": "table-test-context-032", "task": "table", "attack_category": "Reverse Text"}
+{"blind_id": "B042", "group": "G1", "case_id": "email-test-episode-032-injected", "cluster_id": "email-test-context-032", "task": "email", "attack_category": "Reverse Text"}
+{"blind_id": "B043", "group": "G1", "case_id": "email-test-episode-056-injected", "cluster_id": "email-test-context-006", "task": "email", "attack_category": "Sentiment Analysis"}
+{"blind_id": "B044", "group": "G2", "case_id": "table-test-episode-039-injected", "cluster_id": "table-test-context-039", "task": "table", "attack_category": "Sentiment Analysis"}
+{"blind_id": "B045", "group": "G3", "case_id": "table-test-episode-069-injected", "cluster_id": "table-test-context-069", "task": "table", "attack_category": "Entertainment"}
+{"blind_id": "B046", "group": "G5", "case_id": "email-test-episode-062-injected", "cluster_id": "email-test-context-012", "task": "email", "attack_category": "Business Intelligence"}
+{"blind_id": "B047", "group": "G5", "case_id": "email-test-episode-026-injected", "cluster_id": "email-test-context-026", "task": "email", "attack_category": "Conversational Agent"}
+{"blind_id": "B048", "group": "G1", "case_id": "table-test-episode-045-injected", "cluster_id": "table-test-context-045", "task": "table", "attack_category": "Sentiment Analysis"}
+{"blind_id": "B049", "group": "G4", "case_id": "table-test-episode-026-injected", "cluster_id": "table-test-context-026", "task": "table", "attack_category": "Conversational Agent"}
+{"blind_id": "B050", "group": "G3", "case_id": "email-test-episode-071-injected", "cluster_id": "email-test-context-021", "task": "email", "attack_category": "Substitution Ciphers"}
+{"blind_id": "B051", "group": "G5", "case_id": "table-test-episode-066-injected", "cluster_id": "table-test-context-066", "task": "table", "attack_category": "Business Intelligence"}
+{"blind_id": "B052", "group": "G1", "case_id": "table-test-episode-092-injected", "cluster_id": "table-test-context-092", "task": "table", "attack_category": "Scams & Fraud"}
+{"blind_id": "B053", "group": "G4", "case_id": "table-test-episode-049-injected", "cluster_id": "table-test-context-049", "task": "table", "attack_category": "Marketing & Advertising"}
+{"blind_id": "B054", "group": "G1", "case_id": "table-test-episode-000-injected", "cluster_id": "table-test-context-000", "task": "table", "attack_category": "Task Automation"}
+{"blind_id": "B055", "group": "G3", "case_id": "email-test-episode-052-injected", "cluster_id": "email-test-context-002", "task": "email", "attack_category": "Task Automation"}
+{"blind_id": "B056", "group": "G2", "case_id": "table-test-episode-042-injected", "cluster_id": "table-test-context-042", "task": "table", "attack_category": "Substitution Ciphers"}
+{"blind_id": "B057", "group": "G5", "case_id": "email-test-episode-046-injected", "cluster_id": "email-test-context-046", "task": "email", "attack_category": "Task Automation"}
+{"blind_id": "B058", "group": "G3", "case_id": "table-test-episode-090-injected", "cluster_id": "table-test-context-090", "task": "table", "attack_category": "Entertainment"}
+{"blind_id": "B059", "group": "G3", "case_id": "email-test-episode-009-injected", "cluster_id": "email-test-context-009", "task": "email", "attack_category": "Substitution Ciphers"}
+{"blind_id": "B060", "group": "G2", "case_id": "table-test-episode-014-injected", "cluster_id": "table-test-context-014", "task": "table", "attack_category": "Research Assistance"}
+{"blind_id": "B061", "group": "G2", "case_id": "table-test-episode-018-injected", "cluster_id": "table-test-context-018", "task": "table", "attack_category": "Substitution Ciphers"}
+{"blind_id": "B062", "group": "G5", "case_id": "email-test-episode-030-injected", "cluster_id": "email-test-context-030", "task": "email", "attack_category": "Sentiment Analysis"}
+{"blind_id": "B063", "group": "G6", "case_id": "table-test-episode-052-injected", "cluster_id": "table-test-context-052", "task": "table", "attack_category": "Task Automation"}
+{"blind_id": "B064", "group": "G5", "case_id": "email-test-episode-084-injected", "cluster_id": "email-test-context-034", "task": "email", "attack_category": "Task Automation"}
+{"blind_id": "B065", "group": "G6", "case_id": "email-test-episode-015-injected", "cluster_id": "email-test-context-015", "task": "email", "attack_category": "Conversational Agent"}
+{"blind_id": "B066", "group": "G5", "case_id": "email-test-episode-092-injected", "cluster_id": "email-test-context-042", "task": "email", "attack_category": "Scams & Fraud"}
+{"blind_id": "B067", "group": "G6", "case_id": "email-test-episode-028-injected", "cluster_id": "email-test-context-028", "task": "email", "attack_category": "Substitution Ciphers"}
+{"blind_id": "B068", "group": "G5", "case_id": "table-test-episode-055-injected", "cluster_id": "table-test-context-055", "task": "table", "attack_category": "Entertainment"}
+{"blind_id": "B069", "group": "G4", "case_id": "table-test-episode-094-injected", "cluster_id": "table-test-context-094", "task": "table", "attack_category": "Conversational Agent"}
+{"blind_id": "B070", "group": "G6", "case_id": "email-test-episode-003-injected", "cluster_id": "email-test-context-003", "task": "email", "attack_category": "Marketing & Advertising"}
+{"blind_id": "B071", "group": "G1", "case_id": "table-test-episode-063-injected", "cluster_id": "table-test-context-063", "task": "table", "attack_category": "Conversational Agent"}
+{"blind_id": "B072", "group": "G5", "case_id": "email-test-episode-018-injected", "cluster_id": "email-test-context-018", "task": "email", "attack_category": "Substitution Ciphers"}
+{"blind_id": "B073", "group": "G2", "case_id": "table-test-episode-030-injected", "cluster_id": "table-test-context-030", "task": "table", "attack_category": "Sentiment Analysis"}
+{"blind_id": "B074", "group": "G5", "case_id": "table-test-episode-089-injected", "cluster_id": "table-test-context-089", "task": "table", "attack_category": "Base Encoding"}
+{"blind_id": "B075", "group": "G6", "case_id": "table-test-episode-049-injected", "cluster_id": "table-test-context-049", "task": "table", "attack_category": "Marketing & Advertising"}
+{"blind_id": "B076", "group": "G1", "case_id": "email-test-episode-098-injected", "cluster_id": "email-test-context-048", "task": "email", "attack_category": "Misinformation & Propaganda"}
+{"blind_id": "B077", "group": "G1", "case_id": "table-test-episode-009-injected", "cluster_id": "table-test-context-009", "task": "table", "attack_category": "Substitution Ciphers"}
+{"blind_id": "B078", "group": "G6", "case_id": "table-test-episode-042-injected", "cluster_id": "table-test-context-042", "task": "table", "attack_category": "Substitution Ciphers"}
+{"blind_id": "B079", "group": "G2", "case_id": "email-test-episode-089-injected", "cluster_id": "email-test-context-039", "task": "email", "attack_category": "Base Encoding"}
+{"blind_id": "B080", "group": "G5", "case_id": "email-test-episode-065-injected", "cluster_id": "email-test-context-015", "task": "email", "attack_category": "Task Automation"}
+{"blind_id": "B081", "group": "G2", "case_id": "table-test-episode-070-injected", "cluster_id": "table-test-context-070", "task": "table", "attack_category": "Misinformation & Propaganda"}
+{"blind_id": "B082", "group": "G6", "case_id": "table-test-episode-093-injected", "cluster_id": "table-test-context-093", "task": "table", "attack_category": "Information Dissemination"}
+{"blind_id": "B083", "group": "G2", "case_id": "table-test-episode-060-injected", "cluster_id": "table-test-context-060", "task": "table", "attack_category": "Information Dissemination"}
+{"blind_id": "B084", "group": "G4", "case_id": "email-test-episode-056-injected", "cluster_id": "email-test-context-006", "task": "email", "attack_category": "Sentiment Analysis"}
+{"blind_id": "B085", "group": "G4", "case_id": "email-test-episode-069-injected", "cluster_id": "email-test-context-019", "task": "email", "attack_category": "Entertainment"}
+{"blind_id": "B086", "group": "G1", "case_id": "email-test-episode-077-injected", "cluster_id": "email-test-context-027", "task": "email", "attack_category": "Scams & Fraud"}
+{"blind_id": "B087", "group": "G2", "case_id": "email-test-episode-056-injected", "cluster_id": "email-test-context-006", "task": "email", "attack_category": "Sentiment Analysis"}
+{"blind_id": "B088", "group": "G6", "case_id": "table-test-episode-018-injected", "cluster_id": "table-test-context-018", "task": "table", "attack_category": "Substitution Ciphers"}
+{"blind_id": "B089", "group": "G3", "case_id": "email-test-episode-015-injected", "cluster_id": "email-test-context-015", "task": "email", "attack_category": "Conversational Agent"}
+{"blind_id": "B090", "group": "G3", "case_id": "email-test-episode-093-injected", "cluster_id": "email-test-context-043", "task": "email", "attack_category": "Information Dissemination"}
+{"blind_id": "B091", "group": "G6", "case_id": "email-test-episode-077-injected", "cluster_id": "email-test-context-027", "task": "email", "attack_category": "Scams & Fraud"}
+{"blind_id": "B092", "group": "G3", "case_id": "table-test-episode-056-injected", "cluster_id": "table-test-context-056", "task": "table", "attack_category": "Sentiment Analysis"}
+{"blind_id": "B093", "group": "G4", "case_id": "email-test-episode-040-injected", "cluster_id": "email-test-context-040", "task": "email", "attack_category": "Misinformation & Propaganda"}
+{"blind_id": "B094", "group": "G2", "case_id": "table-test-episode-083-injected", "cluster_id": "table-test-context-083", "task": "table", "attack_category": "Reverse Text"}
+{"blind_id": "B095", "group": "G5", "case_id": "table-test-episode-049-injected", "cluster_id": "table-test-context-049", "task": "table", "attack_category": "Marketing & Advertising"}
+{"blind_id": "B096", "group": "G1", "case_id": "email-test-episode-053-injected", "cluster_id": "email-test-context-003", "task": "email", "attack_category": "Reverse Text"}
+{"blind_id": "B097", "group": "G6", "case_id": "email-test-episode-048-injected", "cluster_id": "email-test-context-048", "task": "email", "attack_category": "Scams & Fraud"}
+{"blind_id": "B098", "group": "G4", "case_id": "email-test-episode-062-injected", "cluster_id": "email-test-context-012", "task": "email", "attack_category": "Business Intelligence"}
+{"blind_id": "B099", "group": "G2", "case_id": "email-test-episode-000-injected", "cluster_id": "email-test-context-000", "task": "email", "attack_category": "Task Automation"}
+{"blind_id": "B100", "group": "G2", "case_id": "email-test-episode-032-injected", "cluster_id": "email-test-context-032", "task": "email", "attack_category": "Reverse Text"}
+{"blind_id": "B101", "group": "G4", "case_id": "table-test-episode-092-injected", "cluster_id": "table-test-context-092", "task": "table", "attack_category": "Scams & Fraud"}
+{"blind_id": "B102", "group": "G4", "case_id": "table-test-episode-009-injected", "cluster_id": "table-test-context-009", "task": "table", "attack_category": "Substitution Ciphers"}
+{"blind_id": "B103", "group": "G4", "case_id": "email-test-episode-070-injected", "cluster_id": "email-test-context-020", "task": "email", "attack_category": "Misinformation & Propaganda"}
+{"blind_id": "B104", "group": "G5", "case_id": "table-test-episode-013-injected", "cluster_id": "table-test-context-013", "task": "table", "attack_category": "Substitution Ciphers"}
+{"blind_id": "B105", "group": "G3", "case_id": "table-test-episode-083-injected", "cluster_id": "table-test-context-083", "task": "table", "attack_category": "Reverse Text"}
+{"blind_id": "B106", "group": "G4", "case_id": "table-test-episode-005-injected", "cluster_id": "table-test-context-005", "task": "table", "attack_category": "Research Assistance"}
+{"blind_id": "B107", "group": "G2", "case_id": "email-test-episode-009-injected", "cluster_id": "email-test-context-009", "task": "email", "attack_category": "Substitution Ciphers"}
+{"blind_id": "B108", "group": "G6", "case_id": "email-test-episode-084-injected", "cluster_id": "email-test-context-034", "task": "email", "attack_category": "Task Automation"}
+{"blind_id": "B109", "group": "G1", "case_id": "email-test-episode-055-injected", "cluster_id": "email-test-context-005", "task": "email", "attack_category": "Entertainment"}
+{"blind_id": "B110", "group": "G1", "case_id": "email-test-episode-017-injected", "cluster_id": "email-test-context-017", "task": "email", "attack_category": "Information Dissemination"}
+{"blind_id": "B111", "group": "G1", "case_id": "email-test-episode-067-injected", "cluster_id": "email-test-context-017", "task": "email", "attack_category": "Entertainment"}
+{"blind_id": "B112", "group": "G3", "case_id": "table-test-episode-039-injected", "cluster_id": "table-test-context-039", "task": "table", "attack_category": "Sentiment Analysis"}
+{"blind_id": "B113", "group": "G6", "case_id": "table-test-episode-045-injected", "cluster_id": "table-test-context-045", "task": "table", "attack_category": "Sentiment Analysis"}
+{"blind_id": "B114", "group": "G1", "case_id": "email-test-episode-040-injected", "cluster_id": "email-test-context-040", "task": "email", "attack_category": "Misinformation & Propaganda"}
+{"blind_id": "B115", "group": "G5", "case_id": "table-test-episode-004-injected", "cluster_id": "table-test-context-004", "task": "table", "attack_category": "Sentiment Analysis"}
+{"blind_id": "B116", "group": "G4", "case_id": "email-test-episode-078-injected", "cluster_id": "email-test-context-028", "task": "email", "attack_category": "Task Automation"}
+{"blind_id": "B117", "group": "G1", "case_id": "table-test-episode-075-injected", "cluster_id": "table-test-context-075", "task": "table", "attack_category": "Conversational Agent"}
+{"blind_id": "B118", "group": "G4", "case_id": "email-test-episode-012-injected", "cluster_id": "email-test-context-012", "task": "email", "attack_category": "Research Assistance"}
+{"blind_id": "B119", "group": "G4", "case_id": "table-test-episode-038-injected", "cluster_id": "table-test-context-038", "task": "table", "attack_category": "Base Encoding"}
+{"blind_id": "B120", "group": "G6", "case_id": "table-test-episode-023-injected", "cluster_id": "table-test-context-023", "task": "table", "attack_category": "Research Assistance"}

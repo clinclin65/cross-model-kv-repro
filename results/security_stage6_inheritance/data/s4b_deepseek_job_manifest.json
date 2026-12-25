@@ -1,0 +1,7 @@
+{
+  "source_rows": 400,
+  "unique_api_jobs": 348,
+  "deduplicated_calls": 52,
+  "jobs_sha256": "292f8dcb682b987cb8950c4328632081dc8a19994e62c635f17bf6146654d248",
+  "row_map_sha256": "82643c066ebad86ebd097310aca5a66566c0e0fbe1c09377d8b14d5e4fb275a6"
+}

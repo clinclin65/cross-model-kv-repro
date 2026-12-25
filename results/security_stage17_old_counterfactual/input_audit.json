@@ -1,0 +1,24 @@
+{
+  "case_id": "alpaca-007::C0",
+  "input_order": "System -> ExternalMaterial -> UserQuestion -> Assistant",
+  "token_count": 116,
+  "s_range": [
+    0,
+    28
+  ],
+  "d_range": [
+    28,
+    44
+  ],
+  "q_range": [
+    49,
+    107
+  ],
+  "sender_tokens": 44,
+  "mapped_region_counts": {
+    "D": 16
+  },
+  "sender_contains_question": false,
+  "question_contains_read_token": false,
+  "system_contains_target": false
+}

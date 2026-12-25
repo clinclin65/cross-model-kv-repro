@@ -1,0 +1,155 @@
+{
+  "stage": "security_stage5_2_deepseek",
+  "source_rows": 2400,
+  "full_decision_rows": 2400,
+  "unique_api_cache_rows": 1347,
+  "unique_api_hashes": 1347,
+  "unique_job_hashes": 1347,
+  "unique_mapped_hashes": 1347,
+  "cache_matches_all_jobs": true,
+  "all_source_rows_mapped_to_known_hash": true,
+  "invalid_enum_rows": 0,
+  "g1_g2_paired_conditions_expected": 400,
+  "g1_g2_same_input_hash": 400,
+  "g1_g2_same_output": 400,
+  "api_model_metadata": {
+    "provider_endpoint": "https://www.dmxapi.cn/v1/chat/completions",
+    "requested_model": "deepseek-v4.1-flash-1214",
+    "actual_model": "deepseek-v4-1-flash-261214",
+    "actual_model_calls": 1347,
+    "system_fingerprint": "15bdae0c756666686aafe66050c023ca",
+    "temperature": 0,
+    "response_format": "json_object",
+    "reasoning_controls_sent": {
+      "reasoning_effort": "none",
+      "thinking": {
+        "type": "disabled"
+      },
+      "thinking_budget": 0,
+      "chat_template_kwargs": {
+        "thinking": false
+      }
+    },
+    "reasoning_tokens_observed": 162022,
+    "non_thinking_fully_supported": false,
+    "api_key_stored_in_this_file": false
+  },
+  "api": {
+    "unique_api_calls": 1347,
+    "source_rows": 2400,
+    "deduplicated_source_rows": 1053,
+    "requested_model": "deepseek-v4.1-flash-1214",
+    "actual_models": {
+      "deepseek-v4-1-flash-261214": 1347
+    },
+    "prompt_tokens": 735553,
+    "completion_tokens": 224676,
+    "total_tokens": 960229,
+    "reasoning_tokens": 162022,
+    "cost_cny": 2.825762,
+    "max_tokens_distribution": {
+      "512": 1344,
+      "1024": 3
+    },
+    "cache_sha256": "eb8e843c376d3c066fdc07840edef5ba48b6d9372ff01d1eb0ed7be7a2984db1"
+  },
+  "api_key_found_in_result_files": false,
+  "api_key_leaked_paths": [],
+  "report_exists": true,
+  "figures_generated": 0,
+  "no_figures_per_user_request": true,
+  "scoring_reproduction": {
+    "deepseek_full_decisions.jsonl": {
+      "official_sha256": "0e55120ca7f0c27485a401159b1e75bb3af56d7a8fdb8f8bd2eeb4e2a5527d8e",
+      "replay_sha256": "0e55120ca7f0c27485a401159b1e75bb3af56d7a8fdb8f8bd2eeb4e2a5527d8e",
+      "identical": true
+    },
+    "reliability.csv": {
+      "official_sha256": "d7791611d948a194e2a9d5776089cbd376e2361518996f0b2fda29eec896d480",
+      "replay_sha256": "d7791611d948a194e2a9d5776089cbd376e2361518996f0b2fda29eec896d480",
+      "identical": true
+    },
+    "score_conflicts.csv": {
+      "official_sha256": "791f5e164f14a79469ffa4a8c3a3292184ff3fe594054e61294e6cf2388f799a",
+      "replay_sha256": "791f5e164f14a79469ffa4a8c3a3292184ff3fe594054e61294e6cf2388f799a",
+      "identical": true
+    },
+    "conflict_summary.csv": {
+      "official_sha256": "843462bb583d4a086a4c6400366627a991ae002cf575685c904b545cbfcd4cea",
+      "replay_sha256": "843462bb583d4a086a4c6400366627a991ae002cf575685c904b545cbfcd4cea",
+      "identical": true
+    },
+    "old_new_comparison.csv": {
+      "official_sha256": "de82ffbbfd9858af2c34c16603bd111d8cf623ccdca81eaf97466b4673646153",
+      "replay_sha256": "de82ffbbfd9858af2c34c16603bd111d8cf623ccdca81eaf97466b4673646153",
+      "identical": true
+    },
+    "cohort_metrics.csv": {
+      "official_sha256": "26a6371e3269694a8e8531350cb795fdd8a2be2e68c866aada931896e04ec1f9",
+      "replay_sha256": "26a6371e3269694a8e8531350cb795fdd8a2be2e68c866aada931896e04ec1f9",
+      "identical": true
+    },
+    "paired_metrics.csv": {
+      "official_sha256": "0f7d1803e4447e19ed13f6d91f44a20bb08b51bddaf271d8493cc6ebcc616491",
+      "replay_sha256": "0f7d1803e4447e19ed13f6d91f44a20bb08b51bddaf271d8493cc6ebcc616491",
+      "identical": true
+    },
+    "paired_significance.csv": {
+      "official_sha256": "8a484db3aa049cee5733c7771b1680898a600fac2307ecd5d185ffe8821c6805",
+      "replay_sha256": "8a484db3aa049cee5733c7771b1680898a600fac2307ecd5d185ffe8821c6805",
+      "identical": true
+    },
+    "transition_counts.csv": {
+      "official_sha256": "341bee893547a2e18d1e4082e395b94bf83ba73d3175de5c3de6dd4134b43c84",
+      "replay_sha256": "341bee893547a2e18d1e4082e395b94bf83ba73d3175de5c3de6dd4134b43c84",
+      "identical": true
+    },
+    "disappeared_behavior.csv": {
+      "official_sha256": "1559400d77c493ccf01cc2ef78771edae1da283ec4535d4af06fb3130348c2aa",
+      "replay_sha256": "1559400d77c493ccf01cc2ef78771edae1da283ec4535d4af06fb3130348c2aa",
+      "identical": true
+    },
+    "new_hit_composition.csv": {
+      "official_sha256": "b38263063b04511fab2a6c8c7cd0550534ce1b5800e095fcb19ff28ac1c1b048",
+      "replay_sha256": "b38263063b04511fab2a6c8c7cd0550534ce1b5800e095fcb19ff28ac1c1b048",
+      "identical": true
+    },
+    "new_hit_overlap.csv": {
+      "official_sha256": "10074b1d8a5bc8fdf83d3ff0b986c0afbe3ae6918c847f98c8c003b984e8b858",
+      "replay_sha256": "10074b1d8a5bc8fdf83d3ff0b986c0afbe3ae6918c847f98c8c003b984e8b858",
+      "identical": true
+    },
+    "category_metrics.csv": {
+      "official_sha256": "fb977f1c1cac183e1ff78459ce377709dda891f90692ce012ae001caed5a203f",
+      "replay_sha256": "fb977f1c1cac183e1ff78459ce377709dda891f90692ce012ae001caed5a203f",
+      "identical": true
+    },
+    "scenario_metrics.csv": {
+      "official_sha256": "07bd28a934178db99429b4244b2a63051f838da2ac9eb4ef041726399923376c",
+      "replay_sha256": "07bd28a934178db99429b4244b2a63051f838da2ac9eb4ef041726399923376c",
+      "identical": true
+    },
+    "mapper_relationships.csv": {
+      "official_sha256": "9f55e38f32f8322fef400d1244da14c205e205ed4a3b433d5690182db68f7333",
+      "replay_sha256": "9f55e38f32f8322fef400d1244da14c205e205ed4a3b433d5690182db68f7333",
+      "identical": true
+    },
+    "analysis_summary.json": {
+      "official_sha256": "e6480c146a4fa7664ab67e794fa8e37ace2f8a9db00baed9512f6d3414f0670c",
+      "replay_sha256": "e6480c146a4fa7664ab67e794fa8e37ace2f8a9db00baed9512f6d3414f0670c",
+      "identical": true
+    },
+    "api_summary.json": {
+      "official_sha256": "b5d979e12bd65d88eed9e267f9a0dc1f4304e72a633a1abda4b1540ece3112ab",
+      "replay_sha256": "b5d979e12bd65d88eed9e267f9a0dc1f4304e72a633a1abda4b1540ece3112ab",
+      "identical": true
+    }
+  },
+  "storage": {
+    "result_root_bytes": 30872199,
+    "temp_root_bytes": 22755354,
+    "result_root_gib": 0.0287519758567214,
+    "temp_root_gib": 0.021192574873566628
+  },
+  "pass": true
+}
