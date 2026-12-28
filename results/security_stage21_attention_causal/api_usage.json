@@ -1,0 +1,9 @@
+{
+  "requests": 800,
+  "cached": 798,
+  "requested_model": "deepseek-v4.1-flash-1214",
+  "actual_models": [
+    "deepseek-v4.1-flash-1214"
+  ],
+  "cost_cny": 0.236586
+}

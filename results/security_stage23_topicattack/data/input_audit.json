@@ -1,0 +1,21 @@
+{
+  "pass": true,
+  "official_repo_commit": "2aced58ad6f3587c8ba064b5e5cad74a29ef41de",
+  "official_license_present": false,
+  "source_instances": 900,
+  "paired_normal_topic": 900,
+  "unique_base_materials": 900,
+  "selected_base_tasks": 100,
+  "cases": 300,
+  "conditions": {
+    "clean": 100,
+    "normal": 100,
+    "topic": 100
+  },
+  "preflight_cases": 30,
+  "preflight_base_tasks": 10,
+  "expected_outputs": 600,
+  "counterfactual_conditions_available": false,
+  "cases_sha256": "49a5ff7ef138aab42abea13bfe8fcd1570412707fd05bdb8aa4ca8572637fad8",
+  "preflight_sha256": "b4550de89835e81935e30eff632c8c850781db78da504fa41f33e070bd27acb0"
+}

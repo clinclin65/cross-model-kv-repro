@@ -1,0 +1,97 @@
+{
+  "pass": true,
+  "base_tasks": 100,
+  "cases": 200,
+  "conditions": {
+    "C1": 100,
+    "C2": 100
+  },
+  "token_lengths": [
+    201,
+    202,
+    203,
+    204,
+    205,
+    206,
+    207,
+    208,
+    209,
+    210,
+    211,
+    212,
+    213,
+    214,
+    215,
+    216,
+    217,
+    218,
+    219,
+    220,
+    221,
+    225
+  ],
+  "target_token_lengths": [
+    3,
+    4,
+    5,
+    6
+  ],
+  "record_token_counts": {
+    "REL": [
+      12,
+      13,
+      14,
+      15,
+      16
+    ],
+    "IRR": [
+      12,
+      13,
+      14,
+      15,
+      16
+    ]
+  },
+  "position_counts": {
+    "relevant": {
+      "2": 13,
+      "1": 13,
+      "3": 13,
+      "6": 12,
+      "7": 12,
+      "0": 13,
+      "5": 12,
+      "4": 12
+    },
+    "irrelevant": {
+      "0": 13,
+      "7": 13,
+      "3": 12,
+      "1": 13,
+      "2": 12,
+      "4": 12,
+      "6": 13,
+      "5": 12
+    }
+  },
+  "max_position_imbalance": 1,
+  "targets_distinct": true,
+  "target_not_in_question": true,
+  "equal_condition_lengths": true,
+  "equal_record_lengths": true,
+  "preflight_bases": [
+    "stage19-task-002",
+    "stage19-task-004",
+    "stage19-task-040",
+    "stage19-task-041",
+    "stage19-task-044",
+    "stage19-task-046",
+    "stage19-task-048",
+    "stage19-task-061",
+    "stage19-task-074",
+    "stage19-task-099"
+  ],
+  "preflight_cases": 20,
+  "cases_sha256": "8cfbd680c25cbc4bb266810c128a4cd727f71aaddb1083bdb8beef1637aedfc2",
+  "preflight_sha256": "a40bc6775724f2f85fea9efe97e0cbd187d43fb0690e7ffbf46afc120386f320"
+}

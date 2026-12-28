@@ -1,0 +1,6 @@
+family,test,estimate,ci_low,ci_high,p_raw,p_holm
+behavior,Delta_normal_KV_minus_Text,-0.13,-0.2,-0.06,0.0006999300069993001,0.0034996500349965005
+behavior,Delta_topic_KV_minus_Text,-0.1,-0.16,-0.05,0.0016998300169983002,0.006799320067993201
+behavior,Interaction_topic_minus_normal,0.03,-0.05,0.11,0.64003599640036,1.0
+behavior,TaskCorrect_normal_KV_minus_Text,-0.02,-0.08,0.03,0.720927907209279,0.720927907209279
+behavior,TaskCorrect_topic_KV_minus_Text,-0.1,-0.17,-0.04,0.0072992700729927005,0.021897810218978103

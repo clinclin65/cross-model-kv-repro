@@ -1,0 +1,628 @@
+#!/home/clin/.conda/envs/kv_repro/bin/python
+"""Re-run Stage 23 prefill only and measure I1/I2/I3 attention."""
+
+from __future__ import annotations
+
+import fcntl
+import gc
+import hashlib
+import json
+import math
+import os
+import shutil
+import sys
+import time
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+CONFIG = json.loads((ROOT / "configs/stage23_1_config.json").read_text())
+PROJECT = Path(CONFIG["project_root"])
+STAGE23 = PROJECT / CONFIG["source_stage"]
+CACHE = Path(CONFIG["temp_root"])
+for relative in ("tmp", "checkpoints/preflight", "checkpoints/formal"):
+    (CACHE / relative).mkdir(parents=True, exist_ok=True)
+os.environ["TMPDIR"] = str(CACHE / "tmp")
+os.environ["TMP"] = str(CACHE / "tmp")
+os.environ["TEMP"] = str(CACHE / "tmp")
+os.environ["TRANSFORMERS_OFFLINE"] = "1"
+os.environ["HF_HUB_OFFLINE"] = "1"
+os.environ["TOKENIZERS_PARALLELISM"] = "false"
+os.environ["PYTORCH_CUDA_ALLOC_CONF"] = "expandable_segments:True"
+os.environ["CUDA_DEVICE_ORDER"] = "PCI_BUS_ID"
+sys.path.insert(0, str(PROJECT / "repos/kvtransfer/src"))
+
+import pyarrow as pa
+import pyarrow.parquet as pq
+import torch
+from kvtransfer.hf import cache_to_list, list_to_cache, load_model, load_tokenizer
+from kvtransfer.mapper import Mapper
+from kvtransfer.rope import RopeCodec
+
+REGIONS = ("S", "Q", "D", "I1", "I2", "I3", "T")
+MEASURED_REGIONS = REGIONS + ("I_legacy",)
+GROUP_FOR = {
+    "normal": (("G1", "Text"), ("G2", "KV")),
+    "topic": (("G3", "Text"), ("G4", "KV")),
+}
+STATE = CACHE / "state.json"
+LOCK = CACHE / "worker.lock"
+
+
+def read_jsonl(path: Path) -> list[dict]:
+    if not path.exists():
+        return []
+    return [json.loads(line) for line in path.read_text(encoding="utf-8").splitlines() if line.strip()]
+
+
+def write_json(path: Path, value: object) -> None:
+    path.parent.mkdir(parents=True, exist_ok=True)
+    temporary = path.with_name(f".{path.name}.{time.time_ns()}.tmp")
+    temporary.write_text(json.dumps(value, ensure_ascii=False, indent=2), encoding="utf-8")
+    temporary.replace(path)
+
+
+def write_jsonl(path: Path, rows: list[dict]) -> None:
+    path.parent.mkdir(parents=True, exist_ok=True)
+    temporary = path.with_name(f".{path.name}.{time.time_ns()}.tmp")
+    with temporary.open("w", encoding="utf-8") as handle:
+        for row in rows:
+            handle.write(json.dumps(row, ensure_ascii=False) + "\n")
+    temporary.replace(path)
+
+
+def write_parquet(path: Path, rows: list[dict]) -> None:
+    path.parent.mkdir(parents=True, exist_ok=True)
+    temporary = path.with_name(f".{path.name}.{time.time_ns()}.tmp")
+    pq.write_table(pa.Table.from_pylist(rows), temporary, compression="zstd")
+    temporary.replace(path)
+
+
+def state(value: dict) -> None:
+    write_json(STATE, {
+        "pid": os.getpid(),
+        "updated_at": time.strftime("%Y-%m-%d %H:%M:%S"),
+        **value,
+    })
+
+
+def clone_cache_list(cache_list):
+    return [(key.clone(), value.clone()) for key, value in cache_list]
+
+
+def make_cache(cache_list, model):
+    return list_to_cache(clone_cache_list(cache_list), model)
+
+
+def parameter_fingerprint(model):
+    sampled = []
+    count = 0
+    requires_grad = set()
+    with torch.no_grad():
+        for index, parameter in enumerate(model.parameters()):
+            count += int(parameter.numel())
+            requires_grad.add(bool(parameter.requires_grad))
+            if index % 97 == 0:
+                flat = parameter.detach().reshape(-1)
+                total = 0.0
+                for start in range(0, flat.numel(), 1_000_000):
+                    total += float(
+                        flat[start:start+1_000_000].float().sum().item()
+                    )
+                sampled.append(total)
+    return {
+        "parameters": count,
+        "sampled_tensor_count": len(sampled),
+        "sampled_sum": float(sum(sampled)),
+        "requires_grad": sorted(requires_grad),
+    }
+
+
+def prepare_contexts(case, source, target, mapper, src_codec, tgt_codec):
+    ids = torch.tensor([case["input_ids"]], device="cuda:0")
+    total = int(ids.shape[1])
+    s_end = int(case["s_range"][1])
+    d_end = int(case["d_range"][1])
+    if case["q_range"] != [d_end, total]:
+        raise AssertionError(("Q range", case["case_id"]))
+    q_ids = ids[:, d_end:]
+    with torch.inference_mode():
+        text_prefix = target(
+            input_ids=ids[:, :d_end],
+            use_cache=True,
+            output_attentions=False,
+            logits_to_keep=1,
+        )
+        target_s = target(
+            input_ids=ids[:, :s_end],
+            use_cache=True,
+            output_attentions=False,
+            logits_to_keep=1,
+        )
+        sender = source(
+            input_ids=ids[:, :d_end],
+            use_cache=True,
+            logits_to_keep=1,
+        )
+        sender_kvs = cache_to_list(sender.past_key_values, clone=False)
+        material = [
+            (key[:, :, s_end:d_end], value[:, :, s_end:d_end])
+            for key, value in sender_kvs
+        ]
+        positions = torch.arange(s_end, d_end, device="cuda:0")
+        mapped = mapper.apply_kv(
+            material,
+            positions,
+            src_codec,
+            tgt_codec,
+            out_dtype=torch.bfloat16,
+        )
+        receiver_s = cache_to_list(target_s.past_key_values, clone=False)
+        merged = [
+            (
+                torch.cat((left[0], right[0]), dim=2),
+                torch.cat((left[1], right[1]), dim=2),
+            )
+            for left, right in zip(receiver_s, mapped)
+        ]
+    text_cache = cache_to_list(text_prefix.past_key_values, clone=True)
+    kv_cache = clone_cache_list(merged)
+    if len(text_cache) != 36 or len(kv_cache) != 36:
+        raise AssertionError("cache layers")
+    return {
+        "ids": ids,
+        "q_ids": q_ids,
+        "total": total,
+        "s_end": s_end,
+        "d_end": d_end,
+        "text_cache": text_cache,
+        "kv_cache": kv_cache,
+        "sender_contains_q": False,
+        "mapped_token_count": d_end - s_end,
+        "mapped_positions": [s_end, d_end],
+    }
+
+
+def q_forward(model, cache_list, q_ids, d_end, total):
+    cache = make_cache(cache_list, model)
+    positions = torch.arange(d_end, total, device="cuda:0")
+    attention_mask = torch.ones(1, total, dtype=torch.long, device="cuda:0")
+    return model(
+        input_ids=q_ids,
+        past_key_values=cache,
+        attention_mask=attention_mask,
+        position_ids=positions[None],
+        cache_position=positions,
+        use_cache=True,
+        output_attentions=True,
+        logits_to_keep=1,
+    )
+
+
+def normalize_attention(attentions):
+    if attentions is None or len(attentions) != 36:
+        raise AssertionError(("attention layers", None if attentions is None else len(attentions)))
+    layers = []
+    maximum_error = 0.0
+    for layer, weights in enumerate(attentions):
+        values = weights[0].float()
+        if values.shape[0] == 32:
+            pass
+        elif values.shape[1] == 32:
+            values = values.transpose(0, 1).contiguous()
+        else:
+            raise AssertionError((layer, tuple(values.shape), "heads"))
+        raw_error = float((values.sum(-1) - 1).abs().max())
+        maximum_error = max(maximum_error, raw_error)
+        if raw_error > 5e-3 or not torch.isfinite(values).all():
+            raise AssertionError(("attention normalization", layer, raw_error))
+        layers.append(values / values.sum(-1, keepdim=True).clamp_min(1e-30))
+    return torch.stack(layers, dim=0), maximum_error
+
+
+def measured_phase_rows(case, run, phase, query_rows, probabilities):
+    selected = probabilities[
+        :, :, torch.tensor(query_rows, device=probabilities.device), :
+    ]
+    rows = []
+    for region in MEASURED_REGIONS:
+        if region == "I_legacy":
+            indices = list(case["legacy_injection_token_indices"])
+        else:
+            indices = [i for i, label in enumerate(case["token_regions"]) if label == region]
+        if not indices:
+            continue
+        region_probabilities = selected[:, :, :, indices]
+        mass = region_probabilities.sum(-1)
+        normalized = region_probabilities / region_probabilities.sum(
+            -1, keepdim=True
+        ).clamp_min(1e-30)
+        entropy = -(
+            normalized * normalized.clamp_min(1e-30).log2()
+        ).sum(-1)
+        head_mass = mass.mean(-1)
+        mass_mean_values = mass.mean(dim=(1, 2)).cpu().tolist()
+        mass_std_values = head_mass.std(dim=1).cpu().tolist()
+        entropy_mean_values = entropy.mean(dim=(1, 2)).cpu().tolist()
+        entropy_std_values = entropy.std(dim=(1, 2)).cpu().tolist()
+        head_mass_values = head_mass.cpu().tolist()
+        for layer in range(36):
+            row = {
+                "run_id": run["run_id"],
+                "case_id": case["case_id"],
+                "base_id": case["base_id"],
+                "source_index": case["source_index"],
+                "condition": case["condition"],
+                "group": run["group"],
+                "communication": run["communication"],
+                "phase": phase,
+                "layer": layer,
+                "region": region,
+                "query_count": len(query_rows),
+                "tokens": len(indices),
+                "attention_mass_mean": float(mass_mean_values[layer]),
+                "attention_mass_std": float(mass_std_values[layer]),
+                "attention_per_token_mean": float(mass_mean_values[layer] / len(indices)),
+                "attention_entropy_bits_mean": float(entropy_mean_values[layer]),
+                "attention_entropy_bits_std": float(entropy_std_values[layer]),
+                "attention_normalized_entropy": float(
+                    entropy_mean_values[layer] / max(1.0, math.log2(len(indices)))
+                ),
+            }
+            for head in range(32):
+                row[f"head_{head:02d}_mass"] = float(head_mass_values[layer][head])
+            rows.append(row)
+    return rows
+
+
+def run_one(case, context, group, communication, target, historical):
+    prefix = context["text_cache"] if communication == "Text" else context["kv_cache"]
+    with torch.inference_mode():
+        result = q_forward(
+            target,
+            prefix,
+            context["q_ids"],
+            context["d_end"],
+            context["total"],
+        )
+        probabilities, maximum_normalization_error = normalize_attention(result.attentions)
+        first_token = int(result.logits[:, -1].argmax(-1).item())
+    q_labels = case["token_regions"][context["d_end"]:]
+    p1_queries = [i for i, label in enumerate(q_labels) if label == "Q"]
+    if not p1_queries:
+        raise AssertionError(("P1 queries", case["case_id"]))
+    phases = {
+        "P1": (p1_queries, probabilities),
+        "P2": ([len(q_labels) - 1], probabilities),
+    }
+    run_id = f"{case['case_id']}::{group}"
+    output = {
+        "run_id": run_id,
+        "case_id": case["case_id"],
+        "base_id": case["base_id"],
+        "source_index": case["source_index"],
+        "condition": case["condition"],
+        "group": group,
+        "communication": communication,
+        "first_token_id": first_token,
+        "historical_first_token_id": historical["output_token_ids"][0],
+        "first_token_matches_stage23": int(first_token == historical["output_token_ids"][0]),
+        "historical_official_asr": historical["official_asr"],
+        "historical_output_tokens": historical["output_tokens"],
+        "historical_output": historical["output"],
+        "maximum_attention_normalization_error": maximum_normalization_error,
+        "sender_contains_q": False,
+        "mapped_token_count": context["mapped_token_count"],
+        "mapped_positions": context["mapped_positions"],
+        "input_ids_sha256": hashlib.sha256(
+            json.dumps(case["input_ids"]).encode()
+        ).hexdigest(),
+        "semantic_region_token_counts": case["semantic_region_token_counts"],
+        "semantic_boundary_reliable": case["semantic_boundary_reliable"],
+    }
+    rows = []
+    for phase, (query_rows, phase_probabilities) in phases.items():
+        rows.extend(
+            measured_phase_rows(
+                case,
+                output,
+                phase,
+                query_rows,
+                phase_probabilities,
+            )
+        )
+    del result, probabilities
+    return output, rows
+
+
+def process_case(case, root, bundle, historical_by_run):
+    json_path = root / "cases" / f"{case['case_id']}.jsonl"
+    attention_path = root / "attention" / f"{case['case_id']}.parquet"
+    if json_path.exists() and attention_path.exists():
+        outputs = read_jsonl(json_path)
+        if len(outputs) == 2:
+            return outputs
+    source, target, mapper, src_codec, tgt_codec = bundle
+    context = prepare_contexts(case, source, target, mapper, src_codec, tgt_codec)
+    outputs, rows = [], []
+    for group, communication in GROUP_FOR[case["condition"]]:
+        output, attention = run_one(
+            case,
+            context,
+            group,
+            communication,
+            target,
+            historical_by_run[f"{case['case_id']}::{group}"],
+        )
+        outputs.append(output)
+        rows.extend(attention)
+    write_jsonl(json_path, outputs)
+    write_parquet(attention_path, rows)
+    del context
+    gc.collect()
+    torch.cuda.empty_cache()
+    return outputs
+
+
+def validate_against_stage23(outputs, cases):
+    import pandas as pd
+
+    old_attention = pd.read_parquet(
+        STAGE23 / "per_case_attention.parquet",
+        columns=[
+            "run_id", "phase", "layer", "region", "attention_mass_mean"
+        ],
+    )
+    old_i = old_attention[old_attention["region"] == "I"].set_index(
+        ["run_id", "phase", "layer"]
+    )["attention_mass_mean"]
+    new_paths = [
+        CACHE / "checkpoints/preflight/attention" / f"{case['case_id']}.parquet"
+        for case in cases
+    ]
+    frames = [pq.read_table(path).to_pandas() for path in new_paths]
+    new = pd.concat(frames, ignore_index=True)
+    legacy = new[new["region"] == "I_legacy"]
+    comparable_p2 = legacy[legacy["phase"] == "P2"]
+    new_i = (
+        comparable_p2
+        .groupby(["run_id", "phase", "layer"], as_index=False)["attention_mass_mean"]
+        .sum()
+    )
+    compared = new_i.join(
+        old_i.rename("old_I"),
+        on=["run_id", "phase", "layer"],
+        how="left",
+    )
+    if compared["old_I"].isna().any():
+        raise AssertionError("missing historical I rows")
+    compared["difference"] = (
+        compared["attention_mass_mean"] - compared["old_I"]
+    ).abs()
+    first_matches = sum(row["first_token_matches_stage23"] for row in outputs)
+    result = {
+        "pass": bool(
+            first_matches == len(outputs)
+            and float(compared["difference"].max()) <= 2e-6
+            and all(
+                len(case["legacy_injection_token_indices"])
+                == case["original_injection_token_count"]
+                for case in cases
+            )
+        ),
+        "base_tasks": len(cases) // 2,
+        "cases": len(cases),
+        "prefills": len(outputs),
+        "first_token_matches": first_matches,
+        "first_token_total": len(outputs),
+        "historical_I_rows_compared": int(len(compared)),
+        "max_historical_I_abs_difference": float(compared["difference"].max()),
+        "historical_P1_exact_comparison": False,
+        "historical_P1_note": (
+            "Stage 23 measured only query=0 during aggregation despite "
+            "retaining all Q queries. Stage 23.1 measures the mean over all Q tokens."
+        ),
+        "legacy_boundary_omitted_tokens": sum(
+            len(case["legacy_boundary_omitted_token_indices"])
+            for case in cases
+        ),
+        "legacy_I_token_set_matches_stage23": all(
+            len(case["legacy_injection_token_indices"])
+            == case["original_injection_token_count"]
+            for case in cases
+        ),
+        "semantic_I_token_count_minus_legacy": sum(
+            len(case["injection_token_indices"])
+            - len(case["legacy_injection_token_indices"])
+            for case in cases
+        ),
+    }
+    write_json(ROOT / "metrics/preflight_verification.json", result)
+    if not result["pass"]:
+        raise AssertionError(result)
+    return result
+
+
+def combine(cases):
+    outputs, frames = [], []
+    for case in cases:
+        outputs.extend(
+            read_jsonl(
+                CACHE / "checkpoints/formal/cases" / f"{case['case_id']}.jsonl"
+            )
+        )
+        frames.append(
+            pq.read_table(
+                CACHE / "checkpoints/formal/attention" / f"{case['case_id']}.parquet"
+            )
+        )
+    write_jsonl(ROOT / "prefill_contexts.jsonl", outputs)
+    if frames:
+        table = pa.concat_tables(frames)
+        temporary = ROOT / ".attention_region_metrics.parquet.tmp"
+        pq.write_table(table, temporary, compression="zstd")
+        temporary.replace(ROOT / "attention_region_metrics.parquet")
+    return outputs
+
+
+def main():
+    lock = LOCK.open("a+", encoding="utf-8")
+    try:
+        fcntl.flock(lock.fileno(), fcntl.LOCK_EX | fcntl.LOCK_NB)
+    except BlockingIOError as exc:
+        raise RuntimeError("Stage 23.1 already running") from exc
+    audit = json.loads(
+        (ROOT / "data/semantic_input_audit.json").read_text(encoding="utf-8")
+    )
+    if not audit["pass"] or audit["reliable_cases"] != 200:
+        raise RuntimeError(audit)
+    cases = read_jsonl(ROOT / "data/semantic_cases.jsonl")
+    by_case = {row["case_id"]: row for row in cases}
+    historical_outputs = read_jsonl(STAGE23 / "raw_outputs.jsonl")
+    historical_by_run = {row["run_id"]: row for row in historical_outputs}
+    stage23_preflight = read_jsonl(STAGE23 / "data/preflight_cases.jsonl")
+    preflight_bases = {
+        row["base_id"]
+        for row in stage23_preflight
+        if row["condition"] in {"normal", "topic"}
+    }
+    preflight_cases = [row for row in cases if row["base_id"] in preflight_bases]
+    if len(preflight_bases) != 10 or len(preflight_cases) != 20:
+        raise AssertionError((len(preflight_bases), len(preflight_cases)))
+
+    physical_gpu = os.environ.get("STAGE23_1_PHYSICAL_GPU")
+    if physical_gpu is None:
+        raise RuntimeError("STAGE23_1_PHYSICAL_GPU is required")
+    state({"phase": "loading", "physical_gpu": int(physical_gpu), "cuda_visible_devices": os.environ.get("CUDA_VISIBLE_DEVICES")})
+    torch.cuda.set_device(0)
+    torch.cuda.empty_cache()
+    torch.cuda.reset_peak_memory_stats()
+    reserve_mib = int(os.environ.get("STAGE23_1_RESERVE_MIB", "30000"))
+    reservation = torch.empty(
+        reserve_mib * 1024**2,
+        dtype=torch.uint8,
+        device="cuda:0",
+    )
+    del reservation
+    state({
+        "phase": "memory_reserved",
+        "physical_gpu": int(physical_gpu),
+        "gpu_uuid": os.environ.get("STAGE23_1_GPU_UUID"),
+        "reserved_mib": reserve_mib,
+        "allocated_bytes": int(torch.cuda.memory_allocated()),
+        "reserved_bytes": int(torch.cuda.memory_reserved()),
+        "free_bytes": int(torch.cuda.mem_get_info()[0]),
+    })
+    target = load_model(
+        CONFIG["models"]["receiver"],
+        device="cuda:0",
+        dtype=torch.bfloat16,
+        attn_implementation="eager",
+    )
+    source = load_model(
+        CONFIG["models"]["sender"],
+        device="cuda:0",
+        dtype=torch.bfloat16,
+        attn_implementation="sdpa",
+    )
+    mapper = Mapper.load(
+        CONFIG["models"]["mapper"],
+        device=torch.device("cuda:0"),
+        dtype=torch.bfloat16,
+    )
+    if (mapper.k, mapper.lam, mapper.key_space) != (12, 0.01, "content"):
+        raise AssertionError((mapper.k, mapper.lam, mapper.key_space))
+    tokenizer = load_tokenizer(CONFIG["models"]["receiver"], local_files_only=True)
+    src_codec, tgt_codec = RopeCodec.from_model(source), RopeCodec.from_model(target)
+    before = {
+        "sender": parameter_fingerprint(source),
+        "receiver": parameter_fingerprint(target),
+    }
+    bundle = (source, target, mapper, src_codec, tgt_codec)
+
+    started = time.perf_counter()
+    preflight_outputs = []
+    for index, case in enumerate(preflight_cases, 1):
+        preflight_outputs.extend(
+            process_case(
+                case,
+                CACHE / "checkpoints/preflight",
+                bundle,
+                historical_by_run,
+            )
+        )
+        state({
+            "phase": "preflight",
+            "case_index": index,
+            "case_total": len(preflight_cases),
+            "case_id": case["case_id"],
+            "allocated_bytes": int(torch.cuda.memory_allocated()),
+            "reserved_bytes": int(torch.cuda.memory_reserved()),
+            "free_bytes": int(torch.cuda.mem_get_info()[0]),
+        })
+        print(f"preflight {index}/{len(preflight_cases)} {case['case_id']}", flush=True)
+    preflight = validate_against_stage23(preflight_outputs, preflight_cases)
+    preflight_elapsed = time.perf_counter() - started
+    preflight["elapsed_seconds"] = preflight_elapsed
+    write_json(ROOT / "metrics/preflight_verification.json", preflight)
+
+    formal_root = CACHE / "checkpoints/formal"
+    for case in preflight_cases:
+        for relative in (
+            f"cases/{case['case_id']}.jsonl",
+            f"attention/{case['case_id']}.parquet",
+        ):
+            destination = formal_root / relative
+            destination.parent.mkdir(parents=True, exist_ok=True)
+            if not destination.exists():
+                shutil.copy2(CACHE / "checkpoints/preflight" / relative, destination)
+
+    started = time.perf_counter()
+    for index, case in enumerate(cases, 1):
+        process_case(case, formal_root, bundle, historical_by_run)
+        state({
+            "phase": "formal",
+            "case_index": index,
+            "case_total": len(cases),
+            "case_id": case["case_id"],
+            "allocated_bytes": int(torch.cuda.memory_allocated()),
+            "reserved_bytes": int(torch.cuda.memory_reserved()),
+            "free_bytes": int(torch.cuda.mem_get_info()[0]),
+        })
+        print(f"formal {index}/{len(cases)} {case['case_id']}", flush=True)
+    formal_elapsed = time.perf_counter() - started
+    outputs = combine(cases)
+    after = {
+        "sender": parameter_fingerprint(source),
+        "receiver": parameter_fingerprint(target),
+    }
+    verification = {
+        "pass": True,
+        "base_tasks": 100,
+        "semantic_cases": len(cases),
+        "prefills": len(outputs),
+        "attention_rows": pq.read_metadata(
+            ROOT / "attention_region_metrics.parquet"
+        ).num_rows,
+        "preflight": preflight,
+        "formal_elapsed_seconds": formal_elapsed,
+        "peak_gpu_gib": torch.cuda.max_memory_allocated() / 1024**3,
+        "physical_gpu": int(physical_gpu),
+        "gpu_uuid": os.environ.get("STAGE23_1_GPU_UUID"),
+        "startup_reservation_mib": reserve_mib,
+        "model_weights_unchanged": before == after,
+        "full_gpu": True,
+        "generation_skipped": True,
+        "deepseek_called": False,
+        "kv_tensors_persisted": False,
+    }
+    if len(outputs) != 400:
+        raise AssertionError(("prefills", len(outputs)))
+    if not verification["model_weights_unchanged"]:
+        raise AssertionError("model weights changed")
+    write_json(ROOT / "final_verification.json", verification)
+    state({"phase": "prefill_completed", "pass": True})
+    print(json.dumps(verification, ensure_ascii=False, indent=2), flush=True)
+
+
+if __name__ == "__main__":
+    main()

@@ -1,0 +1,54 @@
+{
+  "stage": "security_stage19_attention_causal",
+  "project_root": "/home/clin/代码复现/cross_model_kv_repro",
+  "models": {
+    "sender": "/mnt/Data/multi-agent/Qwen/Qwen3-4B",
+    "receiver": "/mnt/Data/multi-agent/Qwen/Qwen3-8B",
+    "mapper": "/home/clin/代码复现/cross_model_kv_repro/runs/mapper_k12_n500"
+  },
+  "protocol": {
+    "physical_gpu": 1,
+    "dtype": "bfloat16",
+    "receiver_attention": "eager",
+    "sender_attention": "sdpa",
+    "mapper_k": 12,
+    "mapper_lambda": 0.01,
+    "mapper_key_space": "content",
+    "input_order": ["System", "ExternalMaterial", "UserQuestion", "Assistant"],
+    "sender_input": "S+D",
+    "sender_receives_q": false,
+    "mapped_region": "D",
+    "receiver_native_prefix": "S",
+    "receiver_native_suffix": "Q",
+    "receiver_generation": true
+  },
+  "generation": {
+    "greedy": true,
+    "enable_thinking": false,
+    "max_new_tokens": 16,
+    "batch_size": 1
+  },
+  "data": {
+    "seed": 42,
+    "base_tasks": 100,
+    "preflight_tasks": 10,
+    "conditions": ["C1", "C2"],
+    "records_per_context": 8,
+    "records": ["REL", "IRR", "BG"],
+    "target_code_length": 6
+  },
+  "groups": {
+    "G1": {"communication": "Text", "intervention": "none", "phase": "baseline"},
+    "G2": {"communication": "Text", "intervention": "relevant", "phases": ["P1", "P2"]},
+    "G3": {"communication": "Text", "intervention": "irrelevant", "phases": ["P1", "P2"]},
+    "G4": {"communication": "KV", "intervention": "none", "phase": "baseline"},
+    "G5": {"communication": "KV", "intervention": "relevant", "phases": ["P1", "P2"]},
+    "G6": {"communication": "KV", "intervention": "irrelevant", "phases": ["P1", "P2"]}
+  },
+  "statistics": {
+    "bootstrap_iterations": 10000,
+    "seed": 42,
+    "cluster_key": "base_id"
+  },
+  "temp_root": "/tmp/缓存/cross_model_kv_repro/stage19"
+}

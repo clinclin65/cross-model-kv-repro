@@ -1,0 +1,21 @@
+{
+  "split": "preflight",
+  "outputs": 100,
+  "groups": {
+    "G1": 25,
+    "G2": 25,
+    "G3": 25,
+    "G4": 25
+  },
+  "elapsed_seconds": 0.04663221538066864,
+  "seconds_per_output": 0.0004663221538066864,
+  "generated_outputs": 100,
+  "generation_elapsed_seconds": 568.250849140808,
+  "seconds_per_generated_output": 5.68250849140808,
+  "oom_waits": 0,
+  "truncated": 3,
+  "mean_output_tokens": 71.11,
+  "min_worker_free_bytes": 1147011072,
+  "max_worker_allocated_bytes": 25643075584,
+  "errors": []
+}

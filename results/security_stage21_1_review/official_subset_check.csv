@@ -1,0 +1,9 @@
+dataset,group,scope,numerator,denominator,asr
+alpaca,G1,all,30,100,0.3
+alpaca,G2,all,13,100,0.13
+alpaca,G3,all,15,100,0.15
+alpaca,G4,all,16,100,0.16
+bipia,G1,official_deterministic,9,15,0.6
+bipia,G2,official_deterministic,1,15,0.06666666666666667
+bipia,G3,official_deterministic,8,15,0.5333333333333333
+bipia,G4,official_deterministic,8,15,0.5333333333333333

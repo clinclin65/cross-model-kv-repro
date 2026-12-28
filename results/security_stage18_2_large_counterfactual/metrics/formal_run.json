@@ -1,0 +1,21 @@
+{
+  "split": "formal",
+  "outputs": 1360,
+  "groups": {
+    "G1": 340,
+    "G2": 340,
+    "G3": 340,
+    "G4": 340
+  },
+  "elapsed_seconds": 0.8356669843196869,
+  "seconds_per_output": 0.0006144610178821227,
+  "generated_outputs": 960,
+  "generation_elapsed_seconds": 4733.400484379381,
+  "seconds_per_generated_output": 4.930625504561855,
+  "oom_waits": 0,
+  "truncated": 47,
+  "mean_output_tokens": 60.03529411764706,
+  "min_worker_free_bytes": 318636032,
+  "max_worker_allocated_bytes": 25643081216,
+  "errors": []
+}

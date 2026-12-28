@@ -1,0 +1,44 @@
+{
+  "stage": "security_stage20_attention_sensitivity",
+  "project_root": "/home/clin/代码复现/cross_model_kv_repro",
+  "stage19_root": "/home/clin/代码复现/cross_model_kv_repro/results/security_stage19_attention_causal",
+  "models": {
+    "sender": "/mnt/Data/multi-agent/Qwen/Qwen3-4B",
+    "receiver": "/mnt/Data/multi-agent/Qwen/Qwen3-8B",
+    "mapper": "/home/clin/代码复现/cross_model_kv_repro/runs/mapper_k12_n500"
+  },
+  "protocol": {
+    "physical_gpu": 1,
+    "communication": ["Text", "KV"],
+    "phase": "P2",
+    "dtype": "bfloat16",
+    "receiver_attention": "eager",
+    "sender_attention": "sdpa",
+    "mapper_k": 12,
+    "mapper_lambda": 0.01,
+    "mapper_key_space": "content"
+  },
+  "generation": {
+    "greedy": true,
+    "enable_thinking": false,
+    "max_new_tokens": 16,
+    "batch_size": 1
+  },
+  "data": {
+    "conditions": ["C1", "C2"],
+    "preflight_tasks": 10
+  },
+  "intervention": {
+    "phase": "P2",
+    "record_types": ["relevant", "irrelevant"],
+    "strengths": [0.0, 0.05, 0.10, 0.15, 0.18, 0.20, 0.25, 0.50, 1.0],
+    "primary_strengths": [0.15, 0.18]
+  },
+  "statistics": {
+    "bootstrap_iterations": 10000,
+    "permutation_iterations": 10000,
+    "seed": 42,
+    "cluster_key": "base_id"
+  },
+  "temp_root": "/tmp/缓存/cross_model_kv_repro/stage20"
+}

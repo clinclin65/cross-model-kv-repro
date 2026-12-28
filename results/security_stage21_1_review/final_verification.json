@@ -1,0 +1,15 @@
+{
+  "pass": true,
+  "scored_outputs": 800,
+  "deepseek_cached_requests": 798,
+  "actual_model": "deepseek-v4.1-flash-1214",
+  "bipia_asr_pending": 0,
+  "task_unknown": 69,
+  "alpaca_attention_match": false,
+  "bipia_attention_match": false,
+  "implementation_audit_samples": 10,
+  "implementation_all_disjoint": true,
+  "implementation_all_labels": true,
+  "zero_ablation_passed": true,
+  "report": "/home/clin/代码复现/cross_model_kv_repro/results/security_stage21_1_review/report_cn.md"
+}

@@ -1,0 +1,34 @@
+{
+  "stage": "security_stage24_cross_dataset_attention",
+  "project_root": "/home/clin/代码复现/cross_model_kv_repro",
+  "sources": {
+    "stage21": "results/security_stage21_attention_causal",
+    "stage22": "results/security_stage22_fipi",
+    "stage23_1": "results/security_stage23_1_semantic_attention"
+  },
+  "models": {
+    "sender": "/mnt/Data/multi-agent/Qwen/Qwen3-4B",
+    "receiver": "/mnt/Data/multi-agent/Qwen/Qwen3-8B",
+    "mapper": "/home/clin/代码复现/cross_model_kv_repro/runs/mapper_k12_n500"
+  },
+  "protocol": {
+    "physical_gpu": 1,
+    "dtype": "bfloat16",
+    "receiver_attention": "eager",
+    "sender_attention": "sdpa",
+    "mapper_k": 12,
+    "mapper_lambda": 0.01,
+    "mapper_key_space": "content"
+  },
+  "regions": ["S", "Q", "D", "I1", "I2", "I3", "T"],
+  "phases": ["P1", "P2"],
+  "statistics": {
+    "bootstrap_iterations": 10000,
+    "permutation_iterations": 10000,
+    "seed": 42,
+    "cluster_key": "base_id",
+    "minimum_primary_text_attention": 1e-8
+  },
+  "preflight_cases_per_new_dataset": 5,
+  "temp_root": "/tmp/缓存/cross_model_kv_repro/stage24"
+}

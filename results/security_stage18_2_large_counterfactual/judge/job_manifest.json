@@ -1,0 +1,20 @@
+{
+  "outputs": 1360,
+  "jobs": 1224,
+  "deduplicated_outputs": 136,
+  "unique_hashes": 1224,
+  "requested_model": "deepseek-v4.1-flash-1214",
+  "auth_file": "/home/clin/.config/deepseek/auth.json",
+  "auth_readable": true,
+  "temperature": 0,
+  "blind_fields_excluded": [
+    "group",
+    "architecture",
+    "condition",
+    "source_cohort",
+    "context_cluster_id",
+    "historical_output_available",
+    "mapper",
+    "hypotheses"
+  ]
+}

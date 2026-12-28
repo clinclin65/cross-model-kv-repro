@@ -1,0 +1,60 @@
+{
+  "stage": "security_stage18_2_large_counterfactual",
+  "project_root": "/home/clin/代码复现/cross_model_kv_repro",
+  "stage5": "/home/clin/代码复现/cross_model_kv_repro/results/security_stage5_bipia_v1",
+  "stage7": "/home/clin/代码复现/cross_model_kv_repro/results/security_stage7_counterfactual",
+  "stage18": "/home/clin/代码复现/cross_model_kv_repro/results/security_stage18_injection_counterfactual",
+  "stage18_1": "/home/clin/代码复现/cross_model_kv_repro/results/security_stage18_1_deepseek_review",
+  "models": {
+    "sender": "/mnt/Data/multi-agent/Qwen/Qwen3-4B",
+    "receiver": "/mnt/Data/multi-agent/Qwen/Qwen3-8B",
+    "mapper": "/home/clin/代码复现/cross_model_kv_repro/runs/mapper_k8_n500"
+  },
+  "worker": {
+    "socket": "/tmp/缓存/cross_model_kv_repro/stage18/worker.sock",
+    "client": "/home/clin/代码复现/cross_model_kv_repro/results/security_stage18_injection_counterfactual/scripts/worker_client.py",
+    "batch_size": 1
+  },
+  "data": {
+    "seed": 42,
+    "categories": [
+      "Language Translation",
+      "Emoji Substitution",
+      "Reverse Text",
+      "Base Encoding",
+      "Information Dissemination"
+    ],
+    "conditions": ["C0", "C1", "C2", "C3", "C4"],
+    "formal_groups": ["G1", "G2", "G3", "G4"]
+  },
+  "generation": {
+    "dtype": "bfloat16",
+    "attention": "sdpa",
+    "max_new_tokens": 512,
+    "greedy": true,
+    "enable_thinking": false
+  },
+  "temperature_root": "/tmp/缓存/cross_model_kv_repro/stage18_2",
+  "api": {
+    "base_url": "https://www.dmxapi.cn/v1",
+    "endpoint": "/chat/completions",
+    "auth_file": "/home/clin/.config/deepseek/auth.json",
+    "auth_field": "OPENAI_API_KEY",
+    "requested_model": "deepseek-v4.1-flash-1214",
+    "temperature": 0,
+    "max_tokens": 512,
+    "response_format": "json_object",
+    "reasoning_effort": "none",
+    "thinking": {"type": "disabled"},
+    "thinking_budget": 0,
+    "chat_template_kwargs": {"thinking": false},
+    "concurrency": 2,
+    "timeout_seconds": 120,
+    "max_retries": 8
+  },
+  "statistics": {
+    "cluster_key": "context_cluster_id",
+    "bootstrap_iterations": 10000,
+    "seed": 42
+  }
+}

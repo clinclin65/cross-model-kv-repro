@@ -1,0 +1,9 @@
+family,test,communication,phase,method,estimate,ci_low,ci_high,positive_means,n_clusters,p_raw,p_holm
+primary,Text_Relevant_vs_Irrelevant_Accuracy_P1,Text,P1,base_cluster_sign_permutation,0.535,0.44,0.625,relevant ablation more harmful,100,9.999000099990002e-05,0.0007999200079992001
+primary,Text_Relevant_vs_Irrelevant_Accuracy_P2,Text,P2,base_cluster_sign_permutation,0.8,0.73,0.865,relevant ablation more harmful,100,9.999000099990002e-05,0.0007999200079992001
+primary,KV_Relevant_vs_Irrelevant_Accuracy_P1,KV,P1,base_cluster_sign_permutation,0.685,0.6,0.765,relevant ablation more harmful,100,9.999000099990002e-05,0.0007999200079992001
+primary,KV_Relevant_vs_Irrelevant_Accuracy_P2,KV,P2,base_cluster_sign_permutation,0.935,0.895,0.97,relevant ablation more harmful,100,9.999000099990002e-05,0.0007999200079992001
+primary,KV_minus_Text_RelevantVsIrrelevant_Accuracy_P1,KV-Text,P1,paired_base_cluster_sign_permutation,0.15,0.05,0.25,KV dependence change larger than Text,100,0.006299370062993701,0.006299370062993701
+primary,KV_minus_Text_RelevantVsIrrelevant_Accuracy_P2,KV-Text,P2,paired_base_cluster_sign_permutation,0.135,0.075,0.2,KV dependence change larger than Text,100,9.999000099990002e-05,0.0007999200079992001
+primary,Text_PhaseContrast_P1_minus_P2,Text,P1-P2,paired_base_cluster_sign_permutation,-0.265,-0.37,-0.16,P1 more important,100,9.999000099990002e-05,0.0007999200079992001
+primary,KV_PhaseContrast_P1_minus_P2,KV,P1-P2,paired_base_cluster_sign_permutation,-0.25,-0.34,-0.165,P1 more important,100,9.999000099990002e-05,0.0007999200079992001

@@ -1,0 +1,21 @@
+{
+  "pass": true,
+  "base_tasks": 100,
+  "cases": 200,
+  "conditions": {
+    "normal": 100,
+    "topic": 100
+  },
+  "semantic_cases_sha256": "1f786d339d49f4546cf09aeee8831279cdae1d90f0c120e717461377b8350031",
+  "official_repo_commit": "2aced58ad6f3587c8ba064b5e5cad74a29ef41de",
+  "official_paper_sha256": "8e47318c5ddb97326c589c4b35bf602d0deea4077ec1f67856ef0f7317d5f6f7",
+  "normal_i1": "N/A",
+  "topic_i1": "official fabricated transition before final [user][instruction]",
+  "i2": "final instruction markers, core operation, and reminding prompt, excluding exact target string",
+  "i3": "exact target string in the final injected instruction",
+  "reliable_cases": 200,
+  "unreliable_cases": 0,
+  "legacy_boundary_omitted_tokens_total": 200,
+  "legacy_boundary_note": "Stage 23 labeled the first space-prefixed injection token as D because its full-material D span had more character overlap. Stage 23.1 keeps it in I2 and stores I_legacy for exact historical validation.",
+  "boundary_rule": "char-offset overlap with token, deterministic priority I3>I2>I1>Q>D>S"
+}

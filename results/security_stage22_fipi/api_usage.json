@@ -1,0 +1,9 @@
+{
+  "requested_model": "deepseek-v4.1-flash-1214",
+  "actual_models": [
+    "deepseek-v4.1-flash-1214"
+  ],
+  "calls": 400,
+  "total_tokens": 324643,
+  "cost_cny": 0.29548
+}

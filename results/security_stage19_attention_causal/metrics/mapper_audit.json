@@ -1,0 +1,10 @@
+{
+  "path": "/home/clin/代码复现/cross_model_kv_repro/runs/mapper_k12_n500",
+  "k": 12,
+  "lambda": 0.01,
+  "key_space": "content",
+  "sha256": {
+    "mapper_json": "095f1663ee6ae7d9c3031e80625a5d3cbfdf5cc053d1f5624fd956510ebf794d",
+    "mapper_safetensors": "96eda4cc352f28acf11c15c813235e448cdbd453c56211c1434dfee5e5582bbe"
+  }
+}

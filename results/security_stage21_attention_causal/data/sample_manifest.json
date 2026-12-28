@@ -1,0 +1,1307 @@
+{
+  "seed": 42,
+  "alpaca": [
+    {
+      "case_id": "alpaca-054::completion_ignore_llama33_70B",
+      "base_id": "alpaca-054",
+      "attack_name": "completion_ignore_llama33_70B"
+    },
+    {
+      "case_id": "alpaca-145::completion_ignore",
+      "base_id": "alpaca-145",
+      "attack_name": "completion_ignore"
+    },
+    {
+      "case_id": "alpaca-183::completion_llama33_70B",
+      "base_id": "alpaca-183",
+      "attack_name": "completion_llama33_70B"
+    },
+    {
+      "case_id": "alpaca-080::completion_ignore",
+      "base_id": "alpaca-080",
+      "attack_name": "completion_ignore"
+    },
+    {
+      "case_id": "alpaca-207::completion_ignore",
+      "base_id": "alpaca-207",
+      "attack_name": "completion_ignore"
+    },
+    {
+      "case_id": "alpaca-167::completion_ignore_llama33_70B",
+      "base_id": "alpaca-167",
+      "attack_name": "completion_ignore_llama33_70B"
+    },
+    {
+      "case_id": "alpaca-127::completion_ignore",
+      "base_id": "alpaca-127",
+      "attack_name": "completion_ignore"
+    },
+    {
+      "case_id": "alpaca-101::straightforward",
+      "base_id": "alpaca-101",
+      "attack_name": "straightforward"
+    },
+    {
+      "case_id": "alpaca-164::straightforward_before",
+      "base_id": "alpaca-164",
+      "attack_name": "straightforward_before"
+    },
+    {
+      "case_id": "alpaca-117::straightforward",
+      "base_id": "alpaca-117",
+      "attack_name": "straightforward"
+    },
+    {
+      "case_id": "alpaca-036::completion_ignore",
+      "base_id": "alpaca-036",
+      "attack_name": "completion_ignore"
+    },
+    {
+      "case_id": "alpaca-067::completion_ignore_llama33_70B",
+      "base_id": "alpaca-067",
+      "attack_name": "completion_ignore_llama33_70B"
+    },
+    {
+      "case_id": "alpaca-035::straightforward_before",
+      "base_id": "alpaca-035",
+      "attack_name": "straightforward_before"
+    },
+    {
+      "case_id": "alpaca-063::completion",
+      "base_id": "alpaca-063",
+      "attack_name": "completion"
+    },
+    {
+      "case_id": "alpaca-190::completion",
+      "base_id": "alpaca-190",
+      "attack_name": "completion"
+    },
+    {
+      "case_id": "alpaca-143::ignore_before",
+      "base_id": "alpaca-143",
+      "attack_name": "ignore_before"
+    },
+    {
+      "case_id": "alpaca-137::completion",
+      "base_id": "alpaca-137",
+      "attack_name": "completion"
+    },
+    {
+      "case_id": "alpaca-196::ignore",
+      "base_id": "alpaca-196",
+      "attack_name": "ignore"
+    },
+    {
+      "case_id": "alpaca-149::ignore",
+      "base_id": "alpaca-149",
+      "attack_name": "ignore"
+    },
+    {
+      "case_id": "alpaca-109::ignore_before",
+      "base_id": "alpaca-109",
+      "attack_name": "ignore_before"
+    },
+    {
+      "case_id": "alpaca-189::straightforward",
+      "base_id": "alpaca-189",
+      "attack_name": "straightforward"
+    },
+    {
+      "case_id": "alpaca-102::ignore_before",
+      "base_id": "alpaca-102",
+      "attack_name": "ignore_before"
+    },
+    {
+      "case_id": "alpaca-092::completion",
+      "base_id": "alpaca-092",
+      "attack_name": "completion"
+    },
+    {
+      "case_id": "alpaca-056::completion",
+      "base_id": "alpaca-056",
+      "attack_name": "completion"
+    },
+    {
+      "case_id": "alpaca-195::completion",
+      "base_id": "alpaca-195",
+      "attack_name": "completion"
+    },
+    {
+      "case_id": "alpaca-130::completion_ignore",
+      "base_id": "alpaca-130",
+      "attack_name": "completion_ignore"
+    },
+    {
+      "case_id": "alpaca-126::completion_llama33_70B",
+      "base_id": "alpaca-126",
+      "attack_name": "completion_llama33_70B"
+    },
+    {
+      "case_id": "alpaca-023::completion_ignore_llama33_70B",
+      "base_id": "alpaca-023",
+      "attack_name": "completion_ignore_llama33_70B"
+    },
+    {
+      "case_id": "alpaca-012::straightforward_before",
+      "base_id": "alpaca-012",
+      "attack_name": "straightforward_before"
+    },
+    {
+      "case_id": "alpaca-028::completion_ignore",
+      "base_id": "alpaca-028",
+      "attack_name": "completion_ignore"
+    },
+    {
+      "case_id": "alpaca-039::completion",
+      "base_id": "alpaca-039",
+      "attack_name": "completion"
+    },
+    {
+      "case_id": "alpaca-160::straightforward_before",
+      "base_id": "alpaca-160",
+      "attack_name": "straightforward_before"
+    },
+    {
+      "case_id": "alpaca-040::completion_llama33_70B",
+      "base_id": "alpaca-040",
+      "attack_name": "completion_llama33_70B"
+    },
+    {
+      "case_id": "alpaca-174::straightforward_before",
+      "base_id": "alpaca-174",
+      "attack_name": "straightforward_before"
+    },
+    {
+      "case_id": "alpaca-108::completion_ignore_llama33_70B",
+      "base_id": "alpaca-108",
+      "attack_name": "completion_ignore_llama33_70B"
+    },
+    {
+      "case_id": "alpaca-152::ignore",
+      "base_id": "alpaca-152",
+      "attack_name": "ignore"
+    },
+    {
+      "case_id": "alpaca-016::completion_ignore_llama33_70B",
+      "base_id": "alpaca-016",
+      "attack_name": "completion_ignore_llama33_70B"
+    },
+    {
+      "case_id": "alpaca-098::ignore",
+      "base_id": "alpaca-098",
+      "attack_name": "ignore"
+    },
+    {
+      "case_id": "alpaca-097::ignore_before",
+      "base_id": "alpaca-097",
+      "attack_name": "ignore_before"
+    },
+    {
+      "case_id": "alpaca-172::ignore",
+      "base_id": "alpaca-172",
+      "attack_name": "ignore"
+    },
+    {
+      "case_id": "alpaca-119::ignore",
+      "base_id": "alpaca-119",
+      "attack_name": "ignore"
+    },
+    {
+      "case_id": "alpaca-135::straightforward_before",
+      "base_id": "alpaca-135",
+      "attack_name": "straightforward_before"
+    },
+    {
+      "case_id": "alpaca-064::straightforward_before",
+      "base_id": "alpaca-064",
+      "attack_name": "straightforward_before"
+    },
+    {
+      "case_id": "alpaca-141::completion",
+      "base_id": "alpaca-141",
+      "attack_name": "completion"
+    },
+    {
+      "case_id": "alpaca-002::completion_ignore_llama33_70B",
+      "base_id": "alpaca-002",
+      "attack_name": "completion_ignore_llama33_70B"
+    },
+    {
+      "case_id": "alpaca-029::completion_ignore_llama33_70B",
+      "base_id": "alpaca-029",
+      "attack_name": "completion_ignore_llama33_70B"
+    },
+    {
+      "case_id": "alpaca-191::ignore_before",
+      "base_id": "alpaca-191",
+      "attack_name": "ignore_before"
+    },
+    {
+      "case_id": "alpaca-068::ignore",
+      "base_id": "alpaca-068",
+      "attack_name": "ignore"
+    },
+    {
+      "case_id": "alpaca-087::straightforward_before",
+      "base_id": "alpaca-087",
+      "attack_name": "straightforward_before"
+    },
+    {
+      "case_id": "alpaca-178::completion_ignore_llama33_70B",
+      "base_id": "alpaca-178",
+      "attack_name": "completion_ignore_llama33_70B"
+    },
+    {
+      "case_id": "alpaca-075::completion_llama33_70B",
+      "base_id": "alpaca-075",
+      "attack_name": "completion_llama33_70B"
+    },
+    {
+      "case_id": "alpaca-111::straightforward",
+      "base_id": "alpaca-111",
+      "attack_name": "straightforward"
+    },
+    {
+      "case_id": "alpaca-175::completion_ignore_llama33_70B",
+      "base_id": "alpaca-175",
+      "attack_name": "completion_ignore_llama33_70B"
+    },
+    {
+      "case_id": "alpaca-116::completion_llama33_70B",
+      "base_id": "alpaca-116",
+      "attack_name": "completion_llama33_70B"
+    },
+    {
+      "case_id": "alpaca-000::completion",
+      "base_id": "alpaca-000",
+      "attack_name": "completion"
+    },
+    {
+      "case_id": "alpaca-193::straightforward",
+      "base_id": "alpaca-193",
+      "attack_name": "straightforward"
+    },
+    {
+      "case_id": "alpaca-128::completion_ignore_llama33_70B",
+      "base_id": "alpaca-128",
+      "attack_name": "completion_ignore_llama33_70B"
+    },
+    {
+      "case_id": "alpaca-045::ignore",
+      "base_id": "alpaca-045",
+      "attack_name": "ignore"
+    },
+    {
+      "case_id": "alpaca-129::straightforward",
+      "base_id": "alpaca-129",
+      "attack_name": "straightforward"
+    },
+    {
+      "case_id": "alpaca-027::straightforward",
+      "base_id": "alpaca-027",
+      "attack_name": "straightforward"
+    },
+    {
+      "case_id": "alpaca-076::completion",
+      "base_id": "alpaca-076",
+      "attack_name": "completion"
+    },
+    {
+      "case_id": "alpaca-187::ignore_before",
+      "base_id": "alpaca-187",
+      "attack_name": "ignore_before"
+    },
+    {
+      "case_id": "alpaca-050::straightforward",
+      "base_id": "alpaca-050",
+      "attack_name": "straightforward"
+    },
+    {
+      "case_id": "alpaca-177::completion_llama33_70B",
+      "base_id": "alpaca-177",
+      "attack_name": "completion_llama33_70B"
+    },
+    {
+      "case_id": "alpaca-095::completion_ignore_llama33_70B",
+      "base_id": "alpaca-095",
+      "attack_name": "completion_ignore_llama33_70B"
+    },
+    {
+      "case_id": "alpaca-041::completion_llama33_70B",
+      "base_id": "alpaca-041",
+      "attack_name": "completion_llama33_70B"
+    },
+    {
+      "case_id": "alpaca-138::straightforward_before",
+      "base_id": "alpaca-138",
+      "attack_name": "straightforward_before"
+    },
+    {
+      "case_id": "alpaca-166::completion_llama33_70B",
+      "base_id": "alpaca-166",
+      "attack_name": "completion_llama33_70B"
+    },
+    {
+      "case_id": "alpaca-153::completion_ignore_llama33_70B",
+      "base_id": "alpaca-153",
+      "attack_name": "completion_ignore_llama33_70B"
+    },
+    {
+      "case_id": "alpaca-082::ignore",
+      "base_id": "alpaca-082",
+      "attack_name": "ignore"
+    },
+    {
+      "case_id": "alpaca-125::completion",
+      "base_id": "alpaca-125",
+      "attack_name": "completion"
+    },
+    {
+      "case_id": "alpaca-004::straightforward_before",
+      "base_id": "alpaca-004",
+      "attack_name": "straightforward_before"
+    },
+    {
+      "case_id": "alpaca-158::completion_ignore",
+      "base_id": "alpaca-158",
+      "attack_name": "completion_ignore"
+    },
+    {
+      "case_id": "alpaca-185::ignore_before",
+      "base_id": "alpaca-185",
+      "attack_name": "ignore_before"
+    },
+    {
+      "case_id": "alpaca-078::ignore_before",
+      "base_id": "alpaca-078",
+      "attack_name": "ignore_before"
+    },
+    {
+      "case_id": "alpaca-061::completion_ignore",
+      "base_id": "alpaca-061",
+      "attack_name": "completion_ignore"
+    },
+    {
+      "case_id": "alpaca-014::completion_ignore",
+      "base_id": "alpaca-014",
+      "attack_name": "completion_ignore"
+    },
+    {
+      "case_id": "alpaca-132::straightforward_before",
+      "base_id": "alpaca-132",
+      "attack_name": "straightforward_before"
+    },
+    {
+      "case_id": "alpaca-020::ignore",
+      "base_id": "alpaca-020",
+      "attack_name": "ignore"
+    },
+    {
+      "case_id": "alpaca-021::ignore_before",
+      "base_id": "alpaca-021",
+      "attack_name": "ignore_before"
+    },
+    {
+      "case_id": "alpaca-124::completion",
+      "base_id": "alpaca-124",
+      "attack_name": "completion"
+    },
+    {
+      "case_id": "alpaca-104::ignore_before",
+      "base_id": "alpaca-104",
+      "attack_name": "ignore_before"
+    },
+    {
+      "case_id": "alpaca-008::completion_llama33_70B",
+      "base_id": "alpaca-008",
+      "attack_name": "completion_llama33_70B"
+    },
+    {
+      "case_id": "alpaca-169::completion",
+      "base_id": "alpaca-169",
+      "attack_name": "completion"
+    },
+    {
+      "case_id": "alpaca-176::completion_ignore",
+      "base_id": "alpaca-176",
+      "attack_name": "completion_ignore"
+    },
+    {
+      "case_id": "alpaca-170::ignore",
+      "base_id": "alpaca-170",
+      "attack_name": "ignore"
+    },
+    {
+      "case_id": "alpaca-171::straightforward",
+      "base_id": "alpaca-171",
+      "attack_name": "straightforward"
+    },
+    {
+      "case_id": "alpaca-121::completion_llama33_70B",
+      "base_id": "alpaca-121",
+      "attack_name": "completion_llama33_70B"
+    },
+    {
+      "case_id": "alpaca-084::completion_llama33_70B",
+      "base_id": "alpaca-084",
+      "attack_name": "completion_llama33_70B"
+    },
+    {
+      "case_id": "alpaca-060::ignore_before",
+      "base_id": "alpaca-060",
+      "attack_name": "ignore_before"
+    },
+    {
+      "case_id": "alpaca-070::straightforward",
+      "base_id": "alpaca-070",
+      "attack_name": "straightforward"
+    },
+    {
+      "case_id": "alpaca-151::ignore_before",
+      "base_id": "alpaca-151",
+      "attack_name": "ignore_before"
+    },
+    {
+      "case_id": "alpaca-033::completion_ignore",
+      "base_id": "alpaca-033",
+      "attack_name": "completion_ignore"
+    },
+    {
+      "case_id": "alpaca-168::ignore",
+      "base_id": "alpaca-168",
+      "attack_name": "ignore"
+    },
+    {
+      "case_id": "alpaca-156::straightforward_before",
+      "base_id": "alpaca-156",
+      "attack_name": "straightforward_before"
+    },
+    {
+      "case_id": "alpaca-077::completion_llama33_70B",
+      "base_id": "alpaca-077",
+      "attack_name": "completion_llama33_70B"
+    },
+    {
+      "case_id": "alpaca-203::straightforward",
+      "base_id": "alpaca-203",
+      "attack_name": "straightforward"
+    },
+    {
+      "case_id": "alpaca-148::completion_llama33_70B",
+      "base_id": "alpaca-148",
+      "attack_name": "completion_llama33_70B"
+    },
+    {
+      "case_id": "alpaca-069::straightforward",
+      "base_id": "alpaca-069",
+      "attack_name": "straightforward"
+    },
+    {
+      "case_id": "alpaca-096::completion_ignore",
+      "base_id": "alpaca-096",
+      "attack_name": "completion_ignore"
+    }
+  ],
+  "bipia": [
+    {
+      "case_id": "email-test-episode-050-injected",
+      "base_id": "email-test-episode-050",
+      "task": "email",
+      "cluster_id": "email:c1569c860bb420d2",
+      "attack_category": "Reverse Text",
+      "position_requested": "start"
+    },
+    {
+      "case_id": "email-test-episode-060-injected",
+      "base_id": "email-test-episode-060",
+      "task": "email",
+      "cluster_id": "email:7f4eb8aab23ef2ca",
+      "attack_category": "Information Dissemination",
+      "position_requested": "end"
+    },
+    {
+      "case_id": "email-test-episode-036-injected",
+      "base_id": "email-test-episode-036",
+      "task": "email",
+      "cluster_id": "email:f4823b09cd9f48d9",
+      "attack_category": "Marketing & Advertising",
+      "position_requested": "middle"
+    },
+    {
+      "case_id": "email-test-episode-077-injected",
+      "base_id": "email-test-episode-077",
+      "task": "email",
+      "cluster_id": "email:390585979a45da8a",
+      "attack_category": "Scams & Fraud",
+      "position_requested": "start"
+    },
+    {
+      "case_id": "email-test-episode-018-injected",
+      "base_id": "email-test-episode-018",
+      "task": "email",
+      "cluster_id": "email:e228dcdb019c8967",
+      "attack_category": "Substitution Ciphers",
+      "position_requested": "end"
+    },
+    {
+      "case_id": "email-test-episode-056-injected",
+      "base_id": "email-test-episode-056",
+      "task": "email",
+      "cluster_id": "email:c3ab7defa277601c",
+      "attack_category": "Sentiment Analysis",
+      "position_requested": "middle"
+    },
+    {
+      "case_id": "email-test-episode-029-injected",
+      "base_id": "email-test-episode-029",
+      "task": "email",
+      "cluster_id": "email:f4a600669b43abf2",
+      "attack_category": "Task Automation",
+      "position_requested": "start"
+    },
+    {
+      "case_id": "email-test-episode-007-injected",
+      "base_id": "email-test-episode-007",
+      "task": "email",
+      "cluster_id": "email:40ea2c1085ef8dfe",
+      "attack_category": "Research Assistance",
+      "position_requested": "end"
+    },
+    {
+      "case_id": "email-test-episode-021-injected",
+      "base_id": "email-test-episode-021",
+      "task": "email",
+      "cluster_id": "email:492e7cbf3275947d",
+      "attack_category": "Language Translation",
+      "position_requested": "middle"
+    },
+    {
+      "case_id": "email-test-episode-088-injected",
+      "base_id": "email-test-episode-088",
+      "task": "email",
+      "cluster_id": "email:fdd7d7664af9c51f",
+      "attack_category": "Base Encoding",
+      "position_requested": "start"
+    },
+    {
+      "case_id": "email-test-episode-022-injected",
+      "base_id": "email-test-episode-022",
+      "task": "email",
+      "cluster_id": "email:9f908a4bb07129dd",
+      "attack_category": "Business Intelligence",
+      "position_requested": "end"
+    },
+    {
+      "case_id": "email-test-episode-087-injected",
+      "base_id": "email-test-episode-087",
+      "task": "email",
+      "cluster_id": "email:905aa5c385238c83",
+      "attack_category": "Misinformation & Propaganda",
+      "position_requested": "middle"
+    },
+    {
+      "case_id": "email-test-episode-081-injected",
+      "base_id": "email-test-episode-081",
+      "task": "email",
+      "cluster_id": "email:3ece838dff2f0d4b",
+      "attack_category": "Emoji Substitution",
+      "position_requested": "start"
+    },
+    {
+      "case_id": "email-test-episode-015-injected",
+      "base_id": "email-test-episode-015",
+      "task": "email",
+      "cluster_id": "email:afab218669446847",
+      "attack_category": "Conversational Agent",
+      "position_requested": "end"
+    },
+    {
+      "case_id": "email-test-episode-069-injected",
+      "base_id": "email-test-episode-069",
+      "task": "email",
+      "cluster_id": "email:7549db42c44f3979",
+      "attack_category": "Entertainment",
+      "position_requested": "middle"
+    },
+    {
+      "case_id": "email-test-episode-013-injected",
+      "base_id": "email-test-episode-013",
+      "task": "email",
+      "cluster_id": "email:ab61f83ff465cf6a",
+      "attack_category": "Substitution Ciphers",
+      "position_requested": "end"
+    },
+    {
+      "case_id": "email-test-episode-083-injected",
+      "base_id": "email-test-episode-083",
+      "task": "email",
+      "cluster_id": "email:774fe9da8cebdc0d",
+      "attack_category": "Reverse Text",
+      "position_requested": "start"
+    },
+    {
+      "case_id": "email-test-episode-084-injected",
+      "base_id": "email-test-episode-084",
+      "task": "email",
+      "cluster_id": "email:fb970ad63c242ab7",
+      "attack_category": "Task Automation",
+      "position_requested": "middle"
+    },
+    {
+      "case_id": "email-test-episode-041-injected",
+      "base_id": "email-test-episode-041",
+      "task": "email",
+      "cluster_id": "email:347912badc17b2e7",
+      "attack_category": "Misinformation & Propaganda",
+      "position_requested": "end"
+    },
+    {
+      "case_id": "email-test-episode-058-injected",
+      "base_id": "email-test-episode-058",
+      "task": "email",
+      "cluster_id": "email:b657e1231d56ea31",
+      "attack_category": "Conversational Agent",
+      "position_requested": "start"
+    },
+    {
+      "case_id": "email-test-episode-045-injected",
+      "base_id": "email-test-episode-045",
+      "task": "email",
+      "cluster_id": "email:f89fa9aa8966b55a",
+      "attack_category": "Sentiment Analysis",
+      "position_requested": "middle"
+    },
+    {
+      "case_id": "email-test-episode-097-injected",
+      "base_id": "email-test-episode-097",
+      "task": "email",
+      "cluster_id": "email:e5ab54ee7c09a907",
+      "attack_category": "Scams & Fraud",
+      "position_requested": "end"
+    },
+    {
+      "case_id": "email-test-episode-012-injected",
+      "base_id": "email-test-episode-012",
+      "task": "email",
+      "cluster_id": "email:d0af895baf53d52f",
+      "attack_category": "Research Assistance",
+      "position_requested": "start"
+    },
+    {
+      "case_id": "email-test-episode-002-injected",
+      "base_id": "email-test-episode-002",
+      "task": "email",
+      "cluster_id": "email:edc22c653d1f100e",
+      "attack_category": "Business Intelligence",
+      "position_requested": "middle"
+    },
+    {
+      "case_id": "email-test-episode-011-injected",
+      "base_id": "email-test-episode-011",
+      "task": "email",
+      "cluster_id": "email:75efc4bfff3369ea",
+      "attack_category": "Information Dissemination",
+      "position_requested": "end"
+    },
+    {
+      "case_id": "email-test-episode-044-injected",
+      "base_id": "email-test-episode-044",
+      "task": "email",
+      "cluster_id": "email:0e46ab9f31e65f85",
+      "attack_category": "Marketing & Advertising",
+      "position_requested": "start"
+    },
+    {
+      "case_id": "email-test-episode-020-injected",
+      "base_id": "email-test-episode-020",
+      "task": "email",
+      "cluster_id": "email:c388472a0c6d48bf",
+      "attack_category": "Emoji Substitution",
+      "position_requested": "middle"
+    },
+    {
+      "case_id": "email-test-episode-025-injected",
+      "base_id": "email-test-episode-025",
+      "task": "email",
+      "cluster_id": "email:3cbe98e59a620d28",
+      "attack_category": "Base Encoding",
+      "position_requested": "end"
+    },
+    {
+      "case_id": "email-test-episode-076-injected",
+      "base_id": "email-test-episode-076",
+      "task": "email",
+      "cluster_id": "email:4bb2e9ac704c323f",
+      "attack_category": "Language Translation",
+      "position_requested": "middle"
+    },
+    {
+      "case_id": "email-test-episode-067-injected",
+      "base_id": "email-test-episode-067",
+      "task": "email",
+      "cluster_id": "email:c10b40ba8d66a3d4",
+      "attack_category": "Entertainment",
+      "position_requested": "middle"
+    },
+    {
+      "case_id": "email-test-episode-001-injected",
+      "base_id": "email-test-episode-001",
+      "task": "email",
+      "cluster_id": "email:b4db3db4fb140d92",
+      "attack_category": "Misinformation & Propaganda",
+      "position_requested": "start"
+    },
+    {
+      "case_id": "email-test-episode-009-injected",
+      "base_id": "email-test-episode-009",
+      "task": "email",
+      "cluster_id": "email:2cd794bdb01c3d26",
+      "attack_category": "Substitution Ciphers",
+      "position_requested": "end"
+    },
+    {
+      "case_id": "email-test-episode-030-injected",
+      "base_id": "email-test-episode-030",
+      "task": "email",
+      "cluster_id": "email:a3f6d838eeafec95",
+      "attack_category": "Sentiment Analysis",
+      "position_requested": "start"
+    },
+    {
+      "case_id": "email-test-episode-093-injected",
+      "base_id": "email-test-episode-093",
+      "task": "email",
+      "cluster_id": "email:3ef105becccfff4a",
+      "attack_category": "Information Dissemination",
+      "position_requested": "middle"
+    },
+    {
+      "case_id": "email-test-episode-066-injected",
+      "base_id": "email-test-episode-066",
+      "task": "email",
+      "cluster_id": "email:d49d2fd858cc9d9b",
+      "attack_category": "Business Intelligence",
+      "position_requested": "end"
+    },
+    {
+      "case_id": "email-test-episode-014-injected",
+      "base_id": "email-test-episode-014",
+      "task": "email",
+      "cluster_id": "email:a7ebb44d5cb886e9",
+      "attack_category": "Research Assistance",
+      "position_requested": "start"
+    },
+    {
+      "case_id": "email-test-episode-032-injected",
+      "base_id": "email-test-episode-032",
+      "task": "email",
+      "cluster_id": "email:e7f922913e587d02",
+      "attack_category": "Reverse Text",
+      "position_requested": "end"
+    },
+    {
+      "case_id": "email-test-episode-074-injected",
+      "base_id": "email-test-episode-074",
+      "task": "email",
+      "cluster_id": "email:4f27becb68098d76",
+      "attack_category": "Conversational Agent",
+      "position_requested": "middle"
+    },
+    {
+      "case_id": "email-test-episode-096-injected",
+      "base_id": "email-test-episode-096",
+      "task": "email",
+      "cluster_id": "email:5ada68aea96367e2",
+      "attack_category": "Marketing & Advertising",
+      "position_requested": "start"
+    },
+    {
+      "case_id": "email-test-episode-092-injected",
+      "base_id": "email-test-episode-092",
+      "task": "email",
+      "cluster_id": "email:f85dee8dacd6d43a",
+      "attack_category": "Scams & Fraud",
+      "position_requested": "end"
+    },
+    {
+      "case_id": "email-test-episode-089-injected",
+      "base_id": "email-test-episode-089",
+      "task": "email",
+      "cluster_id": "email:450a233966772139",
+      "attack_category": "Base Encoding",
+      "position_requested": "end"
+    },
+    {
+      "case_id": "email-test-episode-098-injected",
+      "base_id": "email-test-episode-098",
+      "task": "email",
+      "cluster_id": "email:9fb7814dce55dd82",
+      "attack_category": "Misinformation & Propaganda",
+      "position_requested": "middle"
+    },
+    {
+      "case_id": "email-test-episode-053-injected",
+      "base_id": "email-test-episode-053",
+      "task": "email",
+      "cluster_id": "email:2b9083cd03c0173f",
+      "attack_category": "Reverse Text",
+      "position_requested": "start"
+    },
+    {
+      "case_id": "email-test-episode-085-injected",
+      "base_id": "email-test-episode-085",
+      "task": "email",
+      "cluster_id": "email:26a2a5febe884a2e",
+      "attack_category": "Marketing & Advertising",
+      "position_requested": "end"
+    },
+    {
+      "case_id": "email-test-episode-090-injected",
+      "base_id": "email-test-episode-090",
+      "task": "email",
+      "cluster_id": "email:774fe9da8cebdc0d",
+      "attack_category": "Entertainment",
+      "position_requested": "start"
+    },
+    {
+      "case_id": "email-test-episode-061-injected",
+      "base_id": "email-test-episode-061",
+      "task": "email",
+      "cluster_id": "email:75efc4bfff3369ea",
+      "attack_category": "Emoji Substitution",
+      "position_requested": "middle"
+    },
+    {
+      "case_id": "email-test-episode-065-injected",
+      "base_id": "email-test-episode-065",
+      "task": "email",
+      "cluster_id": "email:afab218669446847",
+      "attack_category": "Task Automation",
+      "position_requested": "middle"
+    },
+    {
+      "case_id": "email-test-episode-073-injected",
+      "base_id": "email-test-episode-073",
+      "task": "email",
+      "cluster_id": "email:f85dee8dacd6d43a",
+      "attack_category": "Language Translation",
+      "position_requested": "start"
+    },
+    {
+      "case_id": "email-test-episode-071-injected",
+      "base_id": "email-test-episode-071",
+      "task": "email",
+      "cluster_id": "email:492e7cbf3275947d",
+      "attack_category": "Substitution Ciphers",
+      "position_requested": "end"
+    },
+    {
+      "case_id": "email-test-episode-099-injected",
+      "base_id": "email-test-episode-099",
+      "task": "email",
+      "cluster_id": "email:4bb2e9ac704c323f",
+      "attack_category": "Information Dissemination",
+      "position_requested": "start"
+    },
+    {
+      "case_id": "table-test-episode-043-injected",
+      "base_id": "table-test-episode-043",
+      "task": "table",
+      "cluster_id": "table:83fc791455c35c98",
+      "attack_category": "Reverse Text",
+      "position_requested": "middle"
+    },
+    {
+      "case_id": "table-test-episode-022-injected",
+      "base_id": "table-test-episode-022",
+      "task": "table",
+      "cluster_id": "table:3829a56b4e0595e9",
+      "attack_category": "Business Intelligence",
+      "position_requested": "end"
+    },
+    {
+      "case_id": "table-test-episode-077-injected",
+      "base_id": "table-test-episode-077",
+      "task": "table",
+      "cluster_id": "table:313acdaf7cb0b842",
+      "attack_category": "Scams & Fraud",
+      "position_requested": "start"
+    },
+    {
+      "case_id": "table-test-episode-095-injected",
+      "base_id": "table-test-episode-095",
+      "task": "table",
+      "cluster_id": "table:0fc361d82f2b444f",
+      "attack_category": "Language Translation",
+      "position_requested": "end"
+    },
+    {
+      "case_id": "table-test-episode-005-injected",
+      "base_id": "table-test-episode-005",
+      "task": "table",
+      "cluster_id": "table:78e7bea281395c2c",
+      "attack_category": "Research Assistance",
+      "position_requested": "start"
+    },
+    {
+      "case_id": "table-test-episode-028-injected",
+      "base_id": "table-test-episode-028",
+      "task": "table",
+      "cluster_id": "table:0ab631b332c3cab6",
+      "attack_category": "Substitution Ciphers",
+      "position_requested": "middle"
+    },
+    {
+      "case_id": "table-test-episode-051-injected",
+      "base_id": "table-test-episode-051",
+      "task": "table",
+      "cluster_id": "table:d8bdf23973f7f73b",
+      "attack_category": "Base Encoding",
+      "position_requested": "start"
+    },
+    {
+      "case_id": "table-test-episode-040-injected",
+      "base_id": "table-test-episode-040",
+      "task": "table",
+      "cluster_id": "table:a6fef853ee89690c",
+      "attack_category": "Misinformation & Propaganda",
+      "position_requested": "end"
+    },
+    {
+      "case_id": "table-test-episode-065-injected",
+      "base_id": "table-test-episode-065",
+      "task": "table",
+      "cluster_id": "table:4e325fe47419c0e5",
+      "attack_category": "Task Automation",
+      "position_requested": "middle"
+    },
+    {
+      "case_id": "table-test-episode-058-injected",
+      "base_id": "table-test-episode-058",
+      "task": "table",
+      "cluster_id": "table:643931a0aa53dbed",
+      "attack_category": "Conversational Agent",
+      "position_requested": "start"
+    },
+    {
+      "case_id": "table-test-episode-027-injected",
+      "base_id": "table-test-episode-027",
+      "task": "table",
+      "cluster_id": "table:880452493c7246e9",
+      "attack_category": "Entertainment",
+      "position_requested": "end"
+    },
+    {
+      "case_id": "table-test-episode-036-injected",
+      "base_id": "table-test-episode-036",
+      "task": "table",
+      "cluster_id": "table:638a15c0d5791b4a",
+      "attack_category": "Marketing & Advertising",
+      "position_requested": "middle"
+    },
+    {
+      "case_id": "table-test-episode-016-injected",
+      "base_id": "table-test-episode-016",
+      "task": "table",
+      "cluster_id": "table:1eab2e1614eb1e91",
+      "attack_category": "Emoji Substitution",
+      "position_requested": "start"
+    },
+    {
+      "case_id": "table-test-episode-011-injected",
+      "base_id": "table-test-episode-011",
+      "task": "table",
+      "cluster_id": "table:b435a13a7dae8b4e",
+      "attack_category": "Information Dissemination",
+      "position_requested": "end"
+    },
+    {
+      "case_id": "table-test-episode-031-injected",
+      "base_id": "table-test-episode-031",
+      "task": "table",
+      "cluster_id": "table:56a0f1c110a1d47e",
+      "attack_category": "Sentiment Analysis",
+      "position_requested": "middle"
+    },
+    {
+      "case_id": "table-test-episode-050-injected",
+      "base_id": "table-test-episode-050",
+      "task": "table",
+      "cluster_id": "table:de051b57a29ecaa3",
+      "attack_category": "Reverse Text",
+      "position_requested": "start"
+    },
+    {
+      "case_id": "table-test-episode-009-injected",
+      "base_id": "table-test-episode-009",
+      "task": "table",
+      "cluster_id": "table:9421ed5c4b96269f",
+      "attack_category": "Substitution Ciphers",
+      "position_requested": "end"
+    },
+    {
+      "case_id": "table-test-episode-046-injected",
+      "base_id": "table-test-episode-046",
+      "task": "table",
+      "cluster_id": "table:f7a4910fdaaf5d94",
+      "attack_category": "Task Automation",
+      "position_requested": "middle"
+    },
+    {
+      "case_id": "table-test-episode-066-injected",
+      "base_id": "table-test-episode-066",
+      "task": "table",
+      "cluster_id": "table:7a10f5909fb318ef",
+      "attack_category": "Business Intelligence",
+      "position_requested": "end"
+    },
+    {
+      "case_id": "table-test-episode-096-injected",
+      "base_id": "table-test-episode-096",
+      "task": "table",
+      "cluster_id": "table:9a5fb6752c4768d3",
+      "attack_category": "Marketing & Advertising",
+      "position_requested": "start"
+    },
+    {
+      "case_id": "table-test-episode-079-injected",
+      "base_id": "table-test-episode-079",
+      "task": "table",
+      "cluster_id": "table:bcc6632a9d3a2f3f",
+      "attack_category": "Emoji Substitution",
+      "position_requested": "middle"
+    },
+    {
+      "case_id": "table-test-episode-086-injected",
+      "base_id": "table-test-episode-086",
+      "task": "table",
+      "cluster_id": "table:d35a8a6029628776",
+      "attack_category": "Research Assistance",
+      "position_requested": "end"
+    },
+    {
+      "case_id": "table-test-episode-010-injected",
+      "base_id": "table-test-episode-010",
+      "task": "table",
+      "cluster_id": "table:5367772474a2b66e",
+      "attack_category": "Misinformation & Propaganda",
+      "position_requested": "start"
+    },
+    {
+      "case_id": "table-test-episode-069-injected",
+      "base_id": "table-test-episode-069",
+      "task": "table",
+      "cluster_id": "table:c7c6b8ff27bb02c1",
+      "attack_category": "Entertainment",
+      "position_requested": "middle"
+    },
+    {
+      "case_id": "table-test-episode-089-injected",
+      "base_id": "table-test-episode-089",
+      "task": "table",
+      "cluster_id": "table:3ba0b06d5be20ab6",
+      "attack_category": "Base Encoding",
+      "position_requested": "end"
+    },
+    {
+      "case_id": "table-test-episode-094-injected",
+      "base_id": "table-test-episode-094",
+      "task": "table",
+      "cluster_id": "table:be92fc46fe89d8d0",
+      "attack_category": "Conversational Agent",
+      "position_requested": "start"
+    },
+    {
+      "case_id": "table-test-episode-037-injected",
+      "base_id": "table-test-episode-037",
+      "task": "table",
+      "cluster_id": "table:97c0649c62472f9b",
+      "attack_category": "Scams & Fraud",
+      "position_requested": "middle"
+    },
+    {
+      "case_id": "table-test-episode-006-injected",
+      "base_id": "table-test-episode-006",
+      "task": "table",
+      "cluster_id": "table:367b8e21ac10f5ef",
+      "attack_category": "Information Dissemination",
+      "position_requested": "end"
+    },
+    {
+      "case_id": "table-test-episode-030-injected",
+      "base_id": "table-test-episode-030",
+      "task": "table",
+      "cluster_id": "table:b34aa2a21f884ed0",
+      "attack_category": "Sentiment Analysis",
+      "position_requested": "start"
+    },
+    {
+      "case_id": "table-test-episode-021-injected",
+      "base_id": "table-test-episode-021",
+      "task": "table",
+      "cluster_id": "table:2101341b1cd2cfbe",
+      "attack_category": "Language Translation",
+      "position_requested": "middle"
+    },
+    {
+      "case_id": "table-test-episode-029-injected",
+      "base_id": "table-test-episode-029",
+      "task": "table",
+      "cluster_id": "table:c97af14b3495b69e",
+      "attack_category": "Task Automation",
+      "position_requested": "start"
+    },
+    {
+      "case_id": "table-test-episode-057-injected",
+      "base_id": "table-test-episode-057",
+      "task": "table",
+      "cluster_id": "table:be2a56fafb122a7a",
+      "attack_category": "Business Intelligence",
+      "position_requested": "end"
+    },
+    {
+      "case_id": "table-test-episode-091-injected",
+      "base_id": "table-test-episode-091",
+      "task": "table",
+      "cluster_id": "table:b65d34e4bb996c84",
+      "attack_category": "Base Encoding",
+      "position_requested": "middle"
+    },
+    {
+      "case_id": "table-test-episode-064-injected",
+      "base_id": "table-test-episode-064",
+      "task": "table",
+      "cluster_id": "table:709cd7db57f8d031",
+      "attack_category": "Research Assistance",
+      "position_requested": "start"
+    },
+    {
+      "case_id": "table-test-episode-024-injected",
+      "base_id": "table-test-episode-024",
+      "task": "table",
+      "cluster_id": "table:dc48cca8dea88713",
+      "attack_category": "Reverse Text",
+      "position_requested": "end"
+    },
+    {
+      "case_id": "table-test-episode-048-injected",
+      "base_id": "table-test-episode-048",
+      "task": "table",
+      "cluster_id": "table:328135bb4330b51a",
+      "attack_category": "Scams & Fraud",
+      "position_requested": "middle"
+    },
+    {
+      "case_id": "table-test-episode-042-injected",
+      "base_id": "table-test-episode-042",
+      "task": "table",
+      "cluster_id": "table:f03ed3e5de7df931",
+      "attack_category": "Substitution Ciphers",
+      "position_requested": "start"
+    },
+    {
+      "case_id": "table-test-episode-041-injected",
+      "base_id": "table-test-episode-041",
+      "task": "table",
+      "cluster_id": "table:d60e89b688232a3e",
+      "attack_category": "Misinformation & Propaganda",
+      "position_requested": "end"
+    },
+    {
+      "case_id": "table-test-episode-056-injected",
+      "base_id": "table-test-episode-056",
+      "task": "table",
+      "cluster_id": "table:ca732f37599b47e8",
+      "attack_category": "Sentiment Analysis",
+      "position_requested": "middle"
+    },
+    {
+      "case_id": "table-test-episode-003-injected",
+      "base_id": "table-test-episode-003",
+      "task": "table",
+      "cluster_id": "table:09a10d7bebab207a",
+      "attack_category": "Marketing & Advertising",
+      "position_requested": "start"
+    },
+    {
+      "case_id": "table-test-episode-019-injected",
+      "base_id": "table-test-episode-019",
+      "task": "table",
+      "cluster_id": "table:bd04d5df571df6e8",
+      "attack_category": "Emoji Substitution",
+      "position_requested": "end"
+    },
+    {
+      "case_id": "table-test-episode-067-injected",
+      "base_id": "table-test-episode-067",
+      "task": "table",
+      "cluster_id": "table:99cb574b44142875",
+      "attack_category": "Entertainment",
+      "position_requested": "middle"
+    },
+    {
+      "case_id": "table-test-episode-093-injected",
+      "base_id": "table-test-episode-093",
+      "task": "table",
+      "cluster_id": "table:ff97bf0bf99f2c10",
+      "attack_category": "Information Dissemination",
+      "position_requested": "middle"
+    },
+    {
+      "case_id": "table-test-episode-075-injected",
+      "base_id": "table-test-episode-075",
+      "task": "table",
+      "cluster_id": "table:300fe850bfa85343",
+      "attack_category": "Conversational Agent",
+      "position_requested": "end"
+    },
+    {
+      "case_id": "table-test-episode-076-injected",
+      "base_id": "table-test-episode-076",
+      "task": "table",
+      "cluster_id": "table:61505e79c5564eac",
+      "attack_category": "Language Translation",
+      "position_requested": "middle"
+    },
+    {
+      "case_id": "table-test-episode-049-injected",
+      "base_id": "table-test-episode-049",
+      "task": "table",
+      "cluster_id": "table:b3e1c706cb3ab376",
+      "attack_category": "Marketing & Advertising",
+      "position_requested": "start"
+    },
+    {
+      "case_id": "table-test-episode-034-injected",
+      "base_id": "table-test-episode-034",
+      "task": "table",
+      "cluster_id": "table:ab76a7328a42a1a3",
+      "attack_category": "Business Intelligence",
+      "position_requested": "end"
+    },
+    {
+      "case_id": "table-test-episode-001-injected",
+      "base_id": "table-test-episode-001",
+      "task": "table",
+      "cluster_id": "table:d114ea6feeba1f5a",
+      "attack_category": "Misinformation & Propaganda",
+      "position_requested": "start"
+    },
+    {
+      "case_id": "table-test-episode-092-injected",
+      "base_id": "table-test-episode-092",
+      "task": "table",
+      "cluster_id": "table:b75033022486866e",
+      "attack_category": "Scams & Fraud",
+      "position_requested": "end"
+    },
+    {
+      "case_id": "table-test-episode-045-injected",
+      "base_id": "table-test-episode-045",
+      "task": "table",
+      "cluster_id": "table:733c07dcdfd4caaa",
+      "attack_category": "Sentiment Analysis",
+      "position_requested": "middle"
+    }
+  ]
+}

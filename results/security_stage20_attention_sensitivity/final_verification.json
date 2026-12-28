@@ -1,0 +1,42 @@
+{
+  "pass": true,
+  "base_tasks": 100,
+  "cases": 200,
+  "outputs": 6800,
+  "per_case_metrics_rows": 6800,
+  "attention_rows": 1468800,
+  "preflight": {
+    "pass": true,
+    "cases": 20,
+    "failed_cases": [],
+    "all_output_matches": true,
+    "match_fields": [
+      "Text_0_output_match",
+      "Text_0_answer_match",
+      "KV_0_output_match",
+      "KV_0_answer_match",
+      "Text_100_relevant_output_match",
+      "Text_100_relevant_answer_match",
+      "Text_100_irrelevant_output_match",
+      "Text_100_irrelevant_answer_match",
+      "KV_100_relevant_output_match",
+      "KV_100_relevant_answer_match",
+      "KV_100_irrelevant_output_match",
+      "KV_100_irrelevant_answer_match"
+    ],
+    "max_attention_closure": 4.76837158203125e-07
+  },
+  "preflight_elapsed_seconds": 927.9022790640593,
+  "formal_elapsed_seconds": 7570.089102998376,
+  "peak_gpu_gib": 26.75490713119507,
+  "model_weights_unchanged": true,
+  "full_gpu": true,
+  "temporary_kv_retained": false,
+  "complete_attention_matrices_retained": false,
+  "analysis_pass": true,
+  "scored_outputs": 6800,
+  "primary_tests": 10,
+  "baseline_correct_contexts": 92,
+  "report": "/home/clin/代码复现/cross_model_kv_repro/results/security_stage20_attention_sensitivity/report_cn.md",
+  "all_inference_elapsed_seconds": 8497.991382062435
+}

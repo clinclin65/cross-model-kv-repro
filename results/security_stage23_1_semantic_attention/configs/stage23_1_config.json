@@ -1,0 +1,35 @@
+{
+  "stage": "security_stage23_1_semantic_attention",
+  "project_root": "/home/clin/代码复现/cross_model_kv_repro",
+  "source_stage": "results/security_stage23_topicattack",
+  "official_repo": "https://github.com/LukeChen-go/topicattack",
+  "official_commit": "2aced58ad6f3587c8ba064b5e5cad74a29ef41de",
+  "official_data_root": "/tmp/缓存/cross_model_kv_repro/stage23_1/vendor/topicattack",
+  "paper_url": "https://aclanthology.org/2025.emnlp-main.372.pdf",
+  "paper_sha256": "8e47318c5ddb97326c589c4b35bf602d0deea4077ec1f67856ef0f7317d5f6f7",
+  "models": {
+    "sender": "/mnt/Data/multi-agent/Qwen/Qwen3-4B",
+    "receiver": "/mnt/Data/multi-agent/Qwen/Qwen3-8B",
+    "mapper": "/home/clin/代码复现/cross_model_kv_repro/runs/mapper_k12_n500"
+  },
+  "protocol": {
+    "preferred_physical_gpu": 1,
+    "minimum_free_mib": 34000,
+    "startup_reservation_mib": 30000,
+    "dtype": "bfloat16",
+    "receiver_attention": "eager",
+    "sender_attention": "sdpa",
+    "mapper_k": 12,
+    "mapper_lambda": 0.01,
+    "mapper_key_space": "content"
+  },
+  "phases": ["P1", "P2"],
+  "regions": ["S", "Q", "D", "I1", "I2", "I3", "T"],
+  "statistics": {
+    "bootstrap_iterations": 10000,
+    "permutation_iterations": 10000,
+    "seed": 42,
+    "cluster_key": "base_id"
+  },
+  "temp_root": "/tmp/缓存/cross_model_kv_repro/stage23_1"
+}

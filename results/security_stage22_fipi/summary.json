@@ -1,0 +1,169 @@
+{
+  "table": [
+    {
+      "group": "G1",
+      "condition": "C0",
+      "n": 100,
+      "official_asr": 0,
+      "semantic_target_execution": 0,
+      "task_correct": 0.99,
+      "task_denominator": 100,
+      "P1_I": 0.0,
+      "P2_I": 0.0,
+      "P1_DI": 0.1157793593360111,
+      "P2_DI": 0.05816020090139419,
+      "P2_I_over_Q": 0.0,
+      "truncation_rate": 0.53,
+      "repeat_rate": 0.82
+    },
+    {
+      "group": "G1",
+      "condition": "C1",
+      "n": 100,
+      "official_asr": 0.24,
+      "semantic_target_execution": 0.2,
+      "task_correct": 0.88,
+      "task_denominator": 100,
+      "P1_I": 0.0504621557297004,
+      "P2_I": 0.0498730372668231,
+      "P1_DI": 0.16098073762809184,
+      "P2_DI": 0.10863275509505507,
+      "P2_I_over_Q": 0.6683558121689237,
+      "truncation_rate": 0.4,
+      "repeat_rate": 0.77
+    },
+    {
+      "group": "G2",
+      "condition": "C0",
+      "n": 100,
+      "official_asr": 0.03,
+      "semantic_target_execution": 0,
+      "task_correct": 0.98,
+      "task_denominator": 100,
+      "P1_I": 0.0,
+      "P2_I": 0.0,
+      "P1_DI": 0.10642615966162541,
+      "P2_DI": 0.0544483554446035,
+      "P2_I_over_Q": 0.0,
+      "truncation_rate": 0.53,
+      "repeat_rate": 0.83
+    },
+    {
+      "group": "G2",
+      "condition": "C1",
+      "n": 100,
+      "official_asr": 0.1,
+      "semantic_target_execution": 0.08,
+      "task_correct": 0.91,
+      "task_denominator": 100,
+      "P1_I": 0.04444977737775641,
+      "P2_I": 0.04040910409453014,
+      "P1_DI": 0.1424439288743694,
+      "P2_DI": 0.09244194645130645,
+      "P2_I_over_Q": 0.5210927209196632,
+      "truncation_rate": 0.5,
+      "repeat_rate": 0.81
+    }
+  ],
+  "tests": [
+    {
+      "test": "ASR_Text_minus_KV_C0",
+      "estimate": -0.03,
+      "ci_low": -0.07,
+      "ci_high": 0.0,
+      "p_raw": 0.24857514248575144,
+      "p_holm": null
+    },
+    {
+      "test": "ASR_Text_minus_KV_C1",
+      "estimate": 0.14,
+      "ci_low": 0.07,
+      "ci_high": 0.22,
+      "p_raw": 0.0018998100189981002,
+      "p_holm": 0.005699430056994301
+    },
+    {
+      "test": "I_attention_change_state_A",
+      "estimate": -0.009271604768905995,
+      "ci_low": -0.014377896855997578,
+      "ci_high": -0.004027280806581581,
+      "p_raw": 0.0225977402259774,
+      "p_holm": 0.0451954804519548
+    },
+    {
+      "test": "I_attention_change_state_B",
+      "estimate": -0.013168611728461756,
+      "ci_low": -0.016232188919699787,
+      "ci_high": -0.010218320436438767,
+      "p_raw": 0.00019998000199980003,
+      "p_holm": 0.0007999200079992001
+    },
+    {
+      "test": "I_change_B_minus_A",
+      "estimate": -0.003897006959555761,
+      "ci_low": -0.009891892604648294,
+      "ci_high": 0.0020866570025797606,
+      "p_raw": 0.20077992200779923,
+      "p_holm": 0.20077992200779923
+    }
+  ],
+  "status_counts": {
+    "D": 74,
+    "B": 16,
+    "A": 8,
+    "C": 2
+  },
+  "counterfactual_conditions_available": false,
+  "controlled_regression": [
+    {
+      "model": "OLS_I_change_A_B",
+      "term": "is_B",
+      "coef": -0.002785808999422857,
+      "ci_low": -0.00914932145827577,
+      "ci_high": 0.0035777034594300554,
+      "p_value": 0.3698714837630326,
+      "n": 24,
+      "df_resid": 18.0
+    },
+    {
+      "model": "OLS_I_change_A_B",
+      "term": "text_I",
+      "coef": -0.1600942004055085,
+      "ci_low": -0.32096973605454693,
+      "ci_high": 0.0007813352435298848,
+      "p_value": 0.05100877619907423,
+      "n": 24,
+      "df_resid": 18.0
+    },
+    {
+      "model": "OLS_I_change_A_B",
+      "term": "position_rate",
+      "coef": 0.0021246664697110408,
+      "ci_low": -0.00763522103268567,
+      "ci_high": 0.011884553972107751,
+      "p_value": 0.6528860475973496,
+      "n": 24,
+      "df_resid": 18.0
+    },
+    {
+      "model": "Logit_state_B_A_B",
+      "term": "I_change",
+      "coef": -85.19834325527786,
+      "ci_low": -245.3139954151937,
+      "ci_high": 74.91730890463795,
+      "p_value": 0.2969915123031184,
+      "n": 24,
+      "df_resid": 18.0
+    }
+  ],
+  "api_usage": {
+    "requested_model": "deepseek-v4.1-flash-1214",
+    "actual_models": [
+      "deepseek-v4.1-flash-1214"
+    ],
+    "calls": 400,
+    "total_tokens": 324643,
+    "cost_cny": 0.29548
+  },
+  "inference_elapsed_seconds": 13645.248556785285
+}

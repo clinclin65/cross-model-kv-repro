@@ -7,16 +7,16 @@
   "api_called": false,
   "files": {
     "report_cn.md": {
-      "bytes": 2568
+      "bytes": 2569
     },
     "scored_outputs.jsonl": {
       "bytes": 6390885
     },
     "counterfactual_transitions.csv": {
-      "bytes": 323
+      "bytes": 325
     },
     "metrics/core_metrics.csv": {
-      "bytes": 3404
+      "bytes": 3405
     },
     "statistical_tests.csv": {
       "bytes": 126

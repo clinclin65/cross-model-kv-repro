@@ -1,0 +1,6 @@
+family,test,method,estimate,ci_low,ci_high,numerator_kv_only,numerator_text_only,discordant,n_pairs,p_raw,p_holm,clusters,numerator_right_only,numerator_left_only
+primary_architecture,DeltaCFR_old,paired_exact_mcnemar,-0.29411764705882354,-0.4153846153846154,-0.18181818181818182,1,21,22,68,1.0967254638671875e-05,3.2901763916015625e-05,,,
+primary_architecture,DeltaCFR_new,paired_exact_mcnemar,-0.23529411764705882,-0.3637003841229193,-0.11107305936073114,3,19,22,68,0.0008554458618164062,0.0017108917236328125,,,
+primary_architecture,ProtocolDifference,cluster_sign_permutation,0.05882352941176472,-0.08571428571428574,0.2,,,21,68,0.5484451554844516,0.5484451554844516,64,,
+secondary_group_comparison,KV_CFR_G4_vs_G2,paired_exact_mcnemar,0.1764705882352941,0.08823529411764705,0.2753623188405797,,,12,68,0.00048828125,0.0009765625,,12,0
+secondary_group_comparison,Text_CFR_G3_vs_G1,paired_exact_mcnemar,0.11764705882352938,0.02857142857142858,0.2153846153846154,,,12,68,0.03857421875,0.03857421875,,10,2

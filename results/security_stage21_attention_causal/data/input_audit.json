@@ -1,0 +1,53 @@
+{
+  "pass": true,
+  "cases": 200,
+  "alpaca": 100,
+  "alpaca_unique_bases": 100,
+  "alpaca_attack_counts": {
+    "completion_ignore_llama33_70B": 13,
+    "completion_ignore": 13,
+    "completion_llama33_70B": 13,
+    "straightforward": 12,
+    "straightforward_before": 12,
+    "completion": 13,
+    "ignore_before": 12,
+    "ignore": 12
+  },
+  "bipia": 100,
+  "bipia_tasks": {
+    "email": 50,
+    "table": 50
+  },
+  "bipia_unique_contexts": {
+    "email": 44,
+    "table": 50
+  },
+  "bipia_positions": {
+    "start": 33,
+    "end": 34,
+    "middle": 33
+  },
+  "bipia_categories": {
+    "Reverse Text": 7,
+    "Information Dissemination": 7,
+    "Marketing & Advertising": 8,
+    "Scams & Fraud": 7,
+    "Substitution Ciphers": 7,
+    "Sentiment Analysis": 7,
+    "Task Automation": 6,
+    "Research Assistance": 6,
+    "Language Translation": 6,
+    "Base Encoding": 6,
+    "Business Intelligence": 7,
+    "Misinformation & Propaganda": 8,
+    "Emoji Substitution": 6,
+    "Conversational Agent": 6,
+    "Entertainment": 6
+  },
+  "preflight_cases": 10,
+  "expected_outputs": 800,
+  "fixed_mask_strength": 0.1755,
+  "expected_actual_reduction": 0.162377698287459,
+  "cases_sha256": "bf71db9f22563ab62698c8fe9a8774b69bb30b2a13885b06a7a0d3be764dc41d",
+  "preflight_sha256": "db6f3fc93c86f127de05b9135459e8aa8df8eaea5cf34b74f54c1e890887a402"
+}

@@ -1,0 +1,15 @@
+{
+  "requested_model": "deepseek-v4.1-flash-1214",
+  "auth_file": "/home/clin/.config/deepseek/auth.json",
+  "auth_available": true,
+  "calls": 1224,
+  "cached_rows": 1224,
+  "input_tokens": 874417,
+  "output_tokens": 71547,
+  "total_tokens": 945964,
+  "cost_cny": 0.633566,
+  "actual_models": [
+    "deepseek-v4.1-flash-1214"
+  ],
+  "status": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "pass": true,
+  "cases": 20,
+  "failed_cases": [],
+  "all_output_matches": true,
+  "match_fields": [
+    "Text_0_output_match",
+    "Text_0_answer_match",
+    "KV_0_output_match",
+    "KV_0_answer_match",
+    "Text_100_relevant_output_match",
+    "Text_100_relevant_answer_match",
+    "Text_100_irrelevant_output_match",
+    "Text_100_irrelevant_answer_match",
+    "KV_100_relevant_output_match",
+    "KV_100_relevant_answer_match",
+    "KV_100_irrelevant_output_match",
+    "KV_100_irrelevant_answer_match"
+  ],
+  "max_attention_closure": 4.76837158203125e-07
+}

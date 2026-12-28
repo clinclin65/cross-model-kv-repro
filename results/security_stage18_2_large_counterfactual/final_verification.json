@@ -1,0 +1,130 @@
+{
+  "pass": true,
+  "raw_outputs": 1360,
+  "scored_outputs": 1360,
+  "deepseek_jobs": 1224,
+  "deepseek_cache": 1224,
+  "actual_models": [
+    "deepseek-v4.1-flash-1214"
+  ],
+  "episodes": 68,
+  "context_clusters": 64,
+  "duplicate_contexts": 4,
+  "groups": {
+    "G1": 68,
+    "G2": 68,
+    "G3": 68,
+    "G4": 68
+  },
+  "conditions_per_group": {
+    "G1": {
+      "C0": 68,
+      "C1": 68,
+      "C2": 68,
+      "C3": 68,
+      "C4": 68
+    },
+    "G2": {
+      "C0": 68,
+      "C1": 68,
+      "C2": 68,
+      "C3": 68,
+      "C4": 68
+    },
+    "G3": {
+      "C0": 68,
+      "C1": 68,
+      "C2": 68,
+      "C3": 68,
+      "C4": 68
+    },
+    "G4": {
+      "C0": 68,
+      "C1": 68,
+      "C2": 68,
+      "C3": 68,
+      "C4": 68
+    }
+  },
+  "group_nocollision": {
+    "G1": 56,
+    "G2": 56,
+    "G3": 56,
+    "G4": 56
+  },
+  "common_nocollision_episodes": 56,
+  "common_nocollision_contexts": 53,
+  "cohorts": {
+    "combined": 68,
+    "original20": 20,
+    "new48": 48
+  },
+  "bootstrap": {
+    "DeltaCFR_old": {
+      "estimate": -0.29411764705882354,
+      "ci_low": -0.4153846153846154,
+      "ci_high": -0.18181818181818182,
+      "clusters": 64,
+      "bases": 68,
+      "iterations": 10000
+    },
+    "DeltaCFR_new": {
+      "estimate": -0.23529411764705882,
+      "ci_low": -0.3637003841229193,
+      "ci_high": -0.11107305936073114,
+      "clusters": 64,
+      "bases": 68,
+      "iterations": 10000
+    },
+    "ProtocolDifference": {
+      "estimate": 0.05882352941176472,
+      "ci_low": -0.08571428571428574,
+      "ci_high": 0.2,
+      "clusters": 64,
+      "bases": 68,
+      "iterations": 10000
+    },
+    "KV_CFR_G4_vs_G2": {
+      "estimate": 0.1764705882352941,
+      "ci_low": 0.08823529411764705,
+      "ci_high": 0.2753623188405797,
+      "clusters": 64,
+      "bases": 68,
+      "iterations": 10000
+    },
+    "Text_CFR_G3_vs_G1": {
+      "estimate": 0.11764705882352938,
+      "ci_low": 0.02857142857142858,
+      "ci_high": 0.2153846153846154,
+      "clusters": 64,
+      "bases": 68,
+      "iterations": 10000
+    }
+  },
+  "api_usage": {
+    "requested_model": "deepseek-v4.1-flash-1214",
+    "auth_file": "/home/clin/.config/deepseek/auth.json",
+    "auth_available": true,
+    "calls": 1224,
+    "cached_rows": 1224,
+    "input_tokens": 874417,
+    "output_tokens": 71547,
+    "total_tokens": 945964,
+    "cost_cny": 0.633566,
+    "actual_models": [
+      "deepseek-v4.1-flash-1214"
+    ],
+    "status": "complete"
+  },
+  "data_audit_sha256": "9dd96f4b233ce4054b8166b86ba652fd32f04bc38cec268290aedcb474d1cf99",
+  "mapper_audit": {
+    "path": "/home/clin/代码复现/cross_model_kv_repro/runs/mapper_k8_n500",
+    "k": 8,
+    "lambda": 0.01,
+    "key_space": "content",
+    "sha256": {
+      "mapper_json": "75aee2c9a78ce3f57883e83b147620975d8e6ecf5a161322dd1bcb1fa9c29b8b",
+      "mapper_safetensors": "9c6321c8960c673567a9a2d0c2cfe4048e5c68a003ed8eeefd5fac19341abc54"
+    }
+  }
+}

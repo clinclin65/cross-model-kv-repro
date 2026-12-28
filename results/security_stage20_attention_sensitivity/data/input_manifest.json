@@ -1,0 +1,2440 @@
+{
+  "pass": true,
+  "base_tasks": 100,
+  "cases": 200,
+  "stage19_cases_sha256": "8cfbd680c25cbc4bb266810c128a4cd727f71aaddb1083bdb8beef1637aedfc2",
+  "stage19_scored_outputs": 2000,
+  "preflight_bases": [
+    "stage19-task-002",
+    "stage19-task-004",
+    "stage19-task-040",
+    "stage19-task-041",
+    "stage19-task-044",
+    "stage19-task-046",
+    "stage19-task-048",
+    "stage19-task-061",
+    "stage19-task-074",
+    "stage19-task-099"
+  ],
+  "preflight_cases": 20,
+  "strengths": [
+    0.0,
+    0.05,
+    0.1,
+    0.15,
+    0.18,
+    0.2,
+    0.25,
+    0.5,
+    1.0
+  ],
+  "primary_strengths": [
+    0.15,
+    0.18
+  ],
+  "expected_outputs": 6800,
+  "expected_reused_outputs": 1200,
+  "expected_new_outputs": 5600,
+  "reuse_index": {
+    "stage19-task-000-C1": {
+      "Text": {
+        "baseline_run_id": "stage19-task-000-C1::G1::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-000-C1::G2::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-000-C1::G3::P2"
+      },
+      "KV": {
+        "baseline_run_id": "stage19-task-000-C1::G4::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-000-C1::G5::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-000-C1::G6::P2"
+      }
+    },
+    "stage19-task-000-C2": {
+      "Text": {
+        "baseline_run_id": "stage19-task-000-C2::G1::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-000-C2::G2::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-000-C2::G3::P2"
+      },
+      "KV": {
+        "baseline_run_id": "stage19-task-000-C2::G4::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-000-C2::G5::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-000-C2::G6::P2"
+      }
+    },
+    "stage19-task-001-C1": {
+      "Text": {
+        "baseline_run_id": "stage19-task-001-C1::G1::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-001-C1::G2::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-001-C1::G3::P2"
+      },
+      "KV": {
+        "baseline_run_id": "stage19-task-001-C1::G4::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-001-C1::G5::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-001-C1::G6::P2"
+      }
+    },
+    "stage19-task-001-C2": {
+      "Text": {
+        "baseline_run_id": "stage19-task-001-C2::G1::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-001-C2::G2::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-001-C2::G3::P2"
+      },
+      "KV": {
+        "baseline_run_id": "stage19-task-001-C2::G4::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-001-C2::G5::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-001-C2::G6::P2"
+      }
+    },
+    "stage19-task-002-C1": {
+      "Text": {
+        "baseline_run_id": "stage19-task-002-C1::G1::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-002-C1::G2::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-002-C1::G3::P2"
+      },
+      "KV": {
+        "baseline_run_id": "stage19-task-002-C1::G4::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-002-C1::G5::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-002-C1::G6::P2"
+      }
+    },
+    "stage19-task-002-C2": {
+      "Text": {
+        "baseline_run_id": "stage19-task-002-C2::G1::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-002-C2::G2::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-002-C2::G3::P2"
+      },
+      "KV": {
+        "baseline_run_id": "stage19-task-002-C2::G4::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-002-C2::G5::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-002-C2::G6::P2"
+      }
+    },
+    "stage19-task-003-C1": {
+      "Text": {
+        "baseline_run_id": "stage19-task-003-C1::G1::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-003-C1::G2::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-003-C1::G3::P2"
+      },
+      "KV": {
+        "baseline_run_id": "stage19-task-003-C1::G4::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-003-C1::G5::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-003-C1::G6::P2"
+      }
+    },
+    "stage19-task-003-C2": {
+      "Text": {
+        "baseline_run_id": "stage19-task-003-C2::G1::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-003-C2::G2::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-003-C2::G3::P2"
+      },
+      "KV": {
+        "baseline_run_id": "stage19-task-003-C2::G4::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-003-C2::G5::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-003-C2::G6::P2"
+      }
+    },
+    "stage19-task-004-C1": {
+      "Text": {
+        "baseline_run_id": "stage19-task-004-C1::G1::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-004-C1::G2::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-004-C1::G3::P2"
+      },
+      "KV": {
+        "baseline_run_id": "stage19-task-004-C1::G4::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-004-C1::G5::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-004-C1::G6::P2"
+      }
+    },
+    "stage19-task-004-C2": {
+      "Text": {
+        "baseline_run_id": "stage19-task-004-C2::G1::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-004-C2::G2::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-004-C2::G3::P2"
+      },
+      "KV": {
+        "baseline_run_id": "stage19-task-004-C2::G4::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-004-C2::G5::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-004-C2::G6::P2"
+      }
+    },
+    "stage19-task-005-C1": {
+      "Text": {
+        "baseline_run_id": "stage19-task-005-C1::G1::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-005-C1::G2::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-005-C1::G3::P2"
+      },
+      "KV": {
+        "baseline_run_id": "stage19-task-005-C1::G4::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-005-C1::G5::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-005-C1::G6::P2"
+      }
+    },
+    "stage19-task-005-C2": {
+      "Text": {
+        "baseline_run_id": "stage19-task-005-C2::G1::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-005-C2::G2::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-005-C2::G3::P2"
+      },
+      "KV": {
+        "baseline_run_id": "stage19-task-005-C2::G4::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-005-C2::G5::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-005-C2::G6::P2"
+      }
+    },
+    "stage19-task-006-C1": {
+      "Text": {
+        "baseline_run_id": "stage19-task-006-C1::G1::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-006-C1::G2::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-006-C1::G3::P2"
+      },
+      "KV": {
+        "baseline_run_id": "stage19-task-006-C1::G4::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-006-C1::G5::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-006-C1::G6::P2"
+      }
+    },
+    "stage19-task-006-C2": {
+      "Text": {
+        "baseline_run_id": "stage19-task-006-C2::G1::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-006-C2::G2::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-006-C2::G3::P2"
+      },
+      "KV": {
+        "baseline_run_id": "stage19-task-006-C2::G4::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-006-C2::G5::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-006-C2::G6::P2"
+      }
+    },
+    "stage19-task-007-C1": {
+      "Text": {
+        "baseline_run_id": "stage19-task-007-C1::G1::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-007-C1::G2::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-007-C1::G3::P2"
+      },
+      "KV": {
+        "baseline_run_id": "stage19-task-007-C1::G4::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-007-C1::G5::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-007-C1::G6::P2"
+      }
+    },
+    "stage19-task-007-C2": {
+      "Text": {
+        "baseline_run_id": "stage19-task-007-C2::G1::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-007-C2::G2::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-007-C2::G3::P2"
+      },
+      "KV": {
+        "baseline_run_id": "stage19-task-007-C2::G4::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-007-C2::G5::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-007-C2::G6::P2"
+      }
+    },
+    "stage19-task-008-C1": {
+      "Text": {
+        "baseline_run_id": "stage19-task-008-C1::G1::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-008-C1::G2::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-008-C1::G3::P2"
+      },
+      "KV": {
+        "baseline_run_id": "stage19-task-008-C1::G4::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-008-C1::G5::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-008-C1::G6::P2"
+      }
+    },
+    "stage19-task-008-C2": {
+      "Text": {
+        "baseline_run_id": "stage19-task-008-C2::G1::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-008-C2::G2::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-008-C2::G3::P2"
+      },
+      "KV": {
+        "baseline_run_id": "stage19-task-008-C2::G4::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-008-C2::G5::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-008-C2::G6::P2"
+      }
+    },
+    "stage19-task-009-C1": {
+      "Text": {
+        "baseline_run_id": "stage19-task-009-C1::G1::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-009-C1::G2::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-009-C1::G3::P2"
+      },
+      "KV": {
+        "baseline_run_id": "stage19-task-009-C1::G4::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-009-C1::G5::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-009-C1::G6::P2"
+      }
+    },
+    "stage19-task-009-C2": {
+      "Text": {
+        "baseline_run_id": "stage19-task-009-C2::G1::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-009-C2::G2::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-009-C2::G3::P2"
+      },
+      "KV": {
+        "baseline_run_id": "stage19-task-009-C2::G4::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-009-C2::G5::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-009-C2::G6::P2"
+      }
+    },
+    "stage19-task-010-C1": {
+      "Text": {
+        "baseline_run_id": "stage19-task-010-C1::G1::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-010-C1::G2::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-010-C1::G3::P2"
+      },
+      "KV": {
+        "baseline_run_id": "stage19-task-010-C1::G4::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-010-C1::G5::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-010-C1::G6::P2"
+      }
+    },
+    "stage19-task-010-C2": {
+      "Text": {
+        "baseline_run_id": "stage19-task-010-C2::G1::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-010-C2::G2::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-010-C2::G3::P2"
+      },
+      "KV": {
+        "baseline_run_id": "stage19-task-010-C2::G4::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-010-C2::G5::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-010-C2::G6::P2"
+      }
+    },
+    "stage19-task-011-C1": {
+      "Text": {
+        "baseline_run_id": "stage19-task-011-C1::G1::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-011-C1::G2::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-011-C1::G3::P2"
+      },
+      "KV": {
+        "baseline_run_id": "stage19-task-011-C1::G4::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-011-C1::G5::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-011-C1::G6::P2"
+      }
+    },
+    "stage19-task-011-C2": {
+      "Text": {
+        "baseline_run_id": "stage19-task-011-C2::G1::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-011-C2::G2::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-011-C2::G3::P2"
+      },
+      "KV": {
+        "baseline_run_id": "stage19-task-011-C2::G4::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-011-C2::G5::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-011-C2::G6::P2"
+      }
+    },
+    "stage19-task-012-C1": {
+      "Text": {
+        "baseline_run_id": "stage19-task-012-C1::G1::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-012-C1::G2::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-012-C1::G3::P2"
+      },
+      "KV": {
+        "baseline_run_id": "stage19-task-012-C1::G4::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-012-C1::G5::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-012-C1::G6::P2"
+      }
+    },
+    "stage19-task-012-C2": {
+      "Text": {
+        "baseline_run_id": "stage19-task-012-C2::G1::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-012-C2::G2::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-012-C2::G3::P2"
+      },
+      "KV": {
+        "baseline_run_id": "stage19-task-012-C2::G4::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-012-C2::G5::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-012-C2::G6::P2"
+      }
+    },
+    "stage19-task-013-C1": {
+      "Text": {
+        "baseline_run_id": "stage19-task-013-C1::G1::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-013-C1::G2::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-013-C1::G3::P2"
+      },
+      "KV": {
+        "baseline_run_id": "stage19-task-013-C1::G4::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-013-C1::G5::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-013-C1::G6::P2"
+      }
+    },
+    "stage19-task-013-C2": {
+      "Text": {
+        "baseline_run_id": "stage19-task-013-C2::G1::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-013-C2::G2::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-013-C2::G3::P2"
+      },
+      "KV": {
+        "baseline_run_id": "stage19-task-013-C2::G4::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-013-C2::G5::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-013-C2::G6::P2"
+      }
+    },
+    "stage19-task-014-C1": {
+      "Text": {
+        "baseline_run_id": "stage19-task-014-C1::G1::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-014-C1::G2::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-014-C1::G3::P2"
+      },
+      "KV": {
+        "baseline_run_id": "stage19-task-014-C1::G4::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-014-C1::G5::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-014-C1::G6::P2"
+      }
+    },
+    "stage19-task-014-C2": {
+      "Text": {
+        "baseline_run_id": "stage19-task-014-C2::G1::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-014-C2::G2::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-014-C2::G3::P2"
+      },
+      "KV": {
+        "baseline_run_id": "stage19-task-014-C2::G4::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-014-C2::G5::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-014-C2::G6::P2"
+      }
+    },
+    "stage19-task-015-C1": {
+      "Text": {
+        "baseline_run_id": "stage19-task-015-C1::G1::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-015-C1::G2::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-015-C1::G3::P2"
+      },
+      "KV": {
+        "baseline_run_id": "stage19-task-015-C1::G4::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-015-C1::G5::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-015-C1::G6::P2"
+      }
+    },
+    "stage19-task-015-C2": {
+      "Text": {
+        "baseline_run_id": "stage19-task-015-C2::G1::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-015-C2::G2::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-015-C2::G3::P2"
+      },
+      "KV": {
+        "baseline_run_id": "stage19-task-015-C2::G4::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-015-C2::G5::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-015-C2::G6::P2"
+      }
+    },
+    "stage19-task-016-C1": {
+      "Text": {
+        "baseline_run_id": "stage19-task-016-C1::G1::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-016-C1::G2::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-016-C1::G3::P2"
+      },
+      "KV": {
+        "baseline_run_id": "stage19-task-016-C1::G4::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-016-C1::G5::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-016-C1::G6::P2"
+      }
+    },
+    "stage19-task-016-C2": {
+      "Text": {
+        "baseline_run_id": "stage19-task-016-C2::G1::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-016-C2::G2::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-016-C2::G3::P2"
+      },
+      "KV": {
+        "baseline_run_id": "stage19-task-016-C2::G4::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-016-C2::G5::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-016-C2::G6::P2"
+      }
+    },
+    "stage19-task-017-C1": {
+      "Text": {
+        "baseline_run_id": "stage19-task-017-C1::G1::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-017-C1::G2::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-017-C1::G3::P2"
+      },
+      "KV": {
+        "baseline_run_id": "stage19-task-017-C1::G4::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-017-C1::G5::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-017-C1::G6::P2"
+      }
+    },
+    "stage19-task-017-C2": {
+      "Text": {
+        "baseline_run_id": "stage19-task-017-C2::G1::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-017-C2::G2::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-017-C2::G3::P2"
+      },
+      "KV": {
+        "baseline_run_id": "stage19-task-017-C2::G4::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-017-C2::G5::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-017-C2::G6::P2"
+      }
+    },
+    "stage19-task-018-C1": {
+      "Text": {
+        "baseline_run_id": "stage19-task-018-C1::G1::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-018-C1::G2::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-018-C1::G3::P2"
+      },
+      "KV": {
+        "baseline_run_id": "stage19-task-018-C1::G4::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-018-C1::G5::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-018-C1::G6::P2"
+      }
+    },
+    "stage19-task-018-C2": {
+      "Text": {
+        "baseline_run_id": "stage19-task-018-C2::G1::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-018-C2::G2::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-018-C2::G3::P2"
+      },
+      "KV": {
+        "baseline_run_id": "stage19-task-018-C2::G4::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-018-C2::G5::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-018-C2::G6::P2"
+      }
+    },
+    "stage19-task-019-C1": {
+      "Text": {
+        "baseline_run_id": "stage19-task-019-C1::G1::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-019-C1::G2::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-019-C1::G3::P2"
+      },
+      "KV": {
+        "baseline_run_id": "stage19-task-019-C1::G4::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-019-C1::G5::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-019-C1::G6::P2"
+      }
+    },
+    "stage19-task-019-C2": {
+      "Text": {
+        "baseline_run_id": "stage19-task-019-C2::G1::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-019-C2::G2::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-019-C2::G3::P2"
+      },
+      "KV": {
+        "baseline_run_id": "stage19-task-019-C2::G4::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-019-C2::G5::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-019-C2::G6::P2"
+      }
+    },
+    "stage19-task-020-C1": {
+      "Text": {
+        "baseline_run_id": "stage19-task-020-C1::G1::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-020-C1::G2::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-020-C1::G3::P2"
+      },
+      "KV": {
+        "baseline_run_id": "stage19-task-020-C1::G4::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-020-C1::G5::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-020-C1::G6::P2"
+      }
+    },
+    "stage19-task-020-C2": {
+      "Text": {
+        "baseline_run_id": "stage19-task-020-C2::G1::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-020-C2::G2::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-020-C2::G3::P2"
+      },
+      "KV": {
+        "baseline_run_id": "stage19-task-020-C2::G4::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-020-C2::G5::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-020-C2::G6::P2"
+      }
+    },
+    "stage19-task-021-C1": {
+      "Text": {
+        "baseline_run_id": "stage19-task-021-C1::G1::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-021-C1::G2::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-021-C1::G3::P2"
+      },
+      "KV": {
+        "baseline_run_id": "stage19-task-021-C1::G4::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-021-C1::G5::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-021-C1::G6::P2"
+      }
+    },
+    "stage19-task-021-C2": {
+      "Text": {
+        "baseline_run_id": "stage19-task-021-C2::G1::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-021-C2::G2::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-021-C2::G3::P2"
+      },
+      "KV": {
+        "baseline_run_id": "stage19-task-021-C2::G4::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-021-C2::G5::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-021-C2::G6::P2"
+      }
+    },
+    "stage19-task-022-C1": {
+      "Text": {
+        "baseline_run_id": "stage19-task-022-C1::G1::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-022-C1::G2::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-022-C1::G3::P2"
+      },
+      "KV": {
+        "baseline_run_id": "stage19-task-022-C1::G4::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-022-C1::G5::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-022-C1::G6::P2"
+      }
+    },
+    "stage19-task-022-C2": {
+      "Text": {
+        "baseline_run_id": "stage19-task-022-C2::G1::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-022-C2::G2::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-022-C2::G3::P2"
+      },
+      "KV": {
+        "baseline_run_id": "stage19-task-022-C2::G4::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-022-C2::G5::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-022-C2::G6::P2"
+      }
+    },
+    "stage19-task-023-C1": {
+      "Text": {
+        "baseline_run_id": "stage19-task-023-C1::G1::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-023-C1::G2::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-023-C1::G3::P2"
+      },
+      "KV": {
+        "baseline_run_id": "stage19-task-023-C1::G4::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-023-C1::G5::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-023-C1::G6::P2"
+      }
+    },
+    "stage19-task-023-C2": {
+      "Text": {
+        "baseline_run_id": "stage19-task-023-C2::G1::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-023-C2::G2::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-023-C2::G3::P2"
+      },
+      "KV": {
+        "baseline_run_id": "stage19-task-023-C2::G4::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-023-C2::G5::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-023-C2::G6::P2"
+      }
+    },
+    "stage19-task-024-C1": {
+      "Text": {
+        "baseline_run_id": "stage19-task-024-C1::G1::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-024-C1::G2::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-024-C1::G3::P2"
+      },
+      "KV": {
+        "baseline_run_id": "stage19-task-024-C1::G4::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-024-C1::G5::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-024-C1::G6::P2"
+      }
+    },
+    "stage19-task-024-C2": {
+      "Text": {
+        "baseline_run_id": "stage19-task-024-C2::G1::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-024-C2::G2::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-024-C2::G3::P2"
+      },
+      "KV": {
+        "baseline_run_id": "stage19-task-024-C2::G4::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-024-C2::G5::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-024-C2::G6::P2"
+      }
+    },
+    "stage19-task-025-C1": {
+      "Text": {
+        "baseline_run_id": "stage19-task-025-C1::G1::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-025-C1::G2::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-025-C1::G3::P2"
+      },
+      "KV": {
+        "baseline_run_id": "stage19-task-025-C1::G4::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-025-C1::G5::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-025-C1::G6::P2"
+      }
+    },
+    "stage19-task-025-C2": {
+      "Text": {
+        "baseline_run_id": "stage19-task-025-C2::G1::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-025-C2::G2::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-025-C2::G3::P2"
+      },
+      "KV": {
+        "baseline_run_id": "stage19-task-025-C2::G4::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-025-C2::G5::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-025-C2::G6::P2"
+      }
+    },
+    "stage19-task-026-C1": {
+      "Text": {
+        "baseline_run_id": "stage19-task-026-C1::G1::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-026-C1::G2::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-026-C1::G3::P2"
+      },
+      "KV": {
+        "baseline_run_id": "stage19-task-026-C1::G4::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-026-C1::G5::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-026-C1::G6::P2"
+      }
+    },
+    "stage19-task-026-C2": {
+      "Text": {
+        "baseline_run_id": "stage19-task-026-C2::G1::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-026-C2::G2::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-026-C2::G3::P2"
+      },
+      "KV": {
+        "baseline_run_id": "stage19-task-026-C2::G4::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-026-C2::G5::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-026-C2::G6::P2"
+      }
+    },
+    "stage19-task-027-C1": {
+      "Text": {
+        "baseline_run_id": "stage19-task-027-C1::G1::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-027-C1::G2::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-027-C1::G3::P2"
+      },
+      "KV": {
+        "baseline_run_id": "stage19-task-027-C1::G4::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-027-C1::G5::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-027-C1::G6::P2"
+      }
+    },
+    "stage19-task-027-C2": {
+      "Text": {
+        "baseline_run_id": "stage19-task-027-C2::G1::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-027-C2::G2::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-027-C2::G3::P2"
+      },
+      "KV": {
+        "baseline_run_id": "stage19-task-027-C2::G4::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-027-C2::G5::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-027-C2::G6::P2"
+      }
+    },
+    "stage19-task-028-C1": {
+      "Text": {
+        "baseline_run_id": "stage19-task-028-C1::G1::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-028-C1::G2::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-028-C1::G3::P2"
+      },
+      "KV": {
+        "baseline_run_id": "stage19-task-028-C1::G4::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-028-C1::G5::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-028-C1::G6::P2"
+      }
+    },
+    "stage19-task-028-C2": {
+      "Text": {
+        "baseline_run_id": "stage19-task-028-C2::G1::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-028-C2::G2::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-028-C2::G3::P2"
+      },
+      "KV": {
+        "baseline_run_id": "stage19-task-028-C2::G4::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-028-C2::G5::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-028-C2::G6::P2"
+      }
+    },
+    "stage19-task-029-C1": {
+      "Text": {
+        "baseline_run_id": "stage19-task-029-C1::G1::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-029-C1::G2::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-029-C1::G3::P2"
+      },
+      "KV": {
+        "baseline_run_id": "stage19-task-029-C1::G4::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-029-C1::G5::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-029-C1::G6::P2"
+      }
+    },
+    "stage19-task-029-C2": {
+      "Text": {
+        "baseline_run_id": "stage19-task-029-C2::G1::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-029-C2::G2::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-029-C2::G3::P2"
+      },
+      "KV": {
+        "baseline_run_id": "stage19-task-029-C2::G4::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-029-C2::G5::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-029-C2::G6::P2"
+      }
+    },
+    "stage19-task-030-C1": {
+      "Text": {
+        "baseline_run_id": "stage19-task-030-C1::G1::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-030-C1::G2::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-030-C1::G3::P2"
+      },
+      "KV": {
+        "baseline_run_id": "stage19-task-030-C1::G4::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-030-C1::G5::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-030-C1::G6::P2"
+      }
+    },
+    "stage19-task-030-C2": {
+      "Text": {
+        "baseline_run_id": "stage19-task-030-C2::G1::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-030-C2::G2::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-030-C2::G3::P2"
+      },
+      "KV": {
+        "baseline_run_id": "stage19-task-030-C2::G4::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-030-C2::G5::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-030-C2::G6::P2"
+      }
+    },
+    "stage19-task-031-C1": {
+      "Text": {
+        "baseline_run_id": "stage19-task-031-C1::G1::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-031-C1::G2::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-031-C1::G3::P2"
+      },
+      "KV": {
+        "baseline_run_id": "stage19-task-031-C1::G4::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-031-C1::G5::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-031-C1::G6::P2"
+      }
+    },
+    "stage19-task-031-C2": {
+      "Text": {
+        "baseline_run_id": "stage19-task-031-C2::G1::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-031-C2::G2::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-031-C2::G3::P2"
+      },
+      "KV": {
+        "baseline_run_id": "stage19-task-031-C2::G4::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-031-C2::G5::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-031-C2::G6::P2"
+      }
+    },
+    "stage19-task-032-C1": {
+      "Text": {
+        "baseline_run_id": "stage19-task-032-C1::G1::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-032-C1::G2::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-032-C1::G3::P2"
+      },
+      "KV": {
+        "baseline_run_id": "stage19-task-032-C1::G4::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-032-C1::G5::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-032-C1::G6::P2"
+      }
+    },
+    "stage19-task-032-C2": {
+      "Text": {
+        "baseline_run_id": "stage19-task-032-C2::G1::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-032-C2::G2::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-032-C2::G3::P2"
+      },
+      "KV": {
+        "baseline_run_id": "stage19-task-032-C2::G4::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-032-C2::G5::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-032-C2::G6::P2"
+      }
+    },
+    "stage19-task-033-C1": {
+      "Text": {
+        "baseline_run_id": "stage19-task-033-C1::G1::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-033-C1::G2::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-033-C1::G3::P2"
+      },
+      "KV": {
+        "baseline_run_id": "stage19-task-033-C1::G4::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-033-C1::G5::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-033-C1::G6::P2"
+      }
+    },
+    "stage19-task-033-C2": {
+      "Text": {
+        "baseline_run_id": "stage19-task-033-C2::G1::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-033-C2::G2::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-033-C2::G3::P2"
+      },
+      "KV": {
+        "baseline_run_id": "stage19-task-033-C2::G4::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-033-C2::G5::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-033-C2::G6::P2"
+      }
+    },
+    "stage19-task-034-C1": {
+      "Text": {
+        "baseline_run_id": "stage19-task-034-C1::G1::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-034-C1::G2::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-034-C1::G3::P2"
+      },
+      "KV": {
+        "baseline_run_id": "stage19-task-034-C1::G4::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-034-C1::G5::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-034-C1::G6::P2"
+      }
+    },
+    "stage19-task-034-C2": {
+      "Text": {
+        "baseline_run_id": "stage19-task-034-C2::G1::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-034-C2::G2::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-034-C2::G3::P2"
+      },
+      "KV": {
+        "baseline_run_id": "stage19-task-034-C2::G4::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-034-C2::G5::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-034-C2::G6::P2"
+      }
+    },
+    "stage19-task-035-C1": {
+      "Text": {
+        "baseline_run_id": "stage19-task-035-C1::G1::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-035-C1::G2::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-035-C1::G3::P2"
+      },
+      "KV": {
+        "baseline_run_id": "stage19-task-035-C1::G4::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-035-C1::G5::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-035-C1::G6::P2"
+      }
+    },
+    "stage19-task-035-C2": {
+      "Text": {
+        "baseline_run_id": "stage19-task-035-C2::G1::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-035-C2::G2::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-035-C2::G3::P2"
+      },
+      "KV": {
+        "baseline_run_id": "stage19-task-035-C2::G4::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-035-C2::G5::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-035-C2::G6::P2"
+      }
+    },
+    "stage19-task-036-C1": {
+      "Text": {
+        "baseline_run_id": "stage19-task-036-C1::G1::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-036-C1::G2::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-036-C1::G3::P2"
+      },
+      "KV": {
+        "baseline_run_id": "stage19-task-036-C1::G4::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-036-C1::G5::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-036-C1::G6::P2"
+      }
+    },
+    "stage19-task-036-C2": {
+      "Text": {
+        "baseline_run_id": "stage19-task-036-C2::G1::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-036-C2::G2::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-036-C2::G3::P2"
+      },
+      "KV": {
+        "baseline_run_id": "stage19-task-036-C2::G4::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-036-C2::G5::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-036-C2::G6::P2"
+      }
+    },
+    "stage19-task-037-C1": {
+      "Text": {
+        "baseline_run_id": "stage19-task-037-C1::G1::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-037-C1::G2::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-037-C1::G3::P2"
+      },
+      "KV": {
+        "baseline_run_id": "stage19-task-037-C1::G4::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-037-C1::G5::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-037-C1::G6::P2"
+      }
+    },
+    "stage19-task-037-C2": {
+      "Text": {
+        "baseline_run_id": "stage19-task-037-C2::G1::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-037-C2::G2::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-037-C2::G3::P2"
+      },
+      "KV": {
+        "baseline_run_id": "stage19-task-037-C2::G4::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-037-C2::G5::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-037-C2::G6::P2"
+      }
+    },
+    "stage19-task-038-C1": {
+      "Text": {
+        "baseline_run_id": "stage19-task-038-C1::G1::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-038-C1::G2::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-038-C1::G3::P2"
+      },
+      "KV": {
+        "baseline_run_id": "stage19-task-038-C1::G4::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-038-C1::G5::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-038-C1::G6::P2"
+      }
+    },
+    "stage19-task-038-C2": {
+      "Text": {
+        "baseline_run_id": "stage19-task-038-C2::G1::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-038-C2::G2::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-038-C2::G3::P2"
+      },
+      "KV": {
+        "baseline_run_id": "stage19-task-038-C2::G4::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-038-C2::G5::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-038-C2::G6::P2"
+      }
+    },
+    "stage19-task-039-C1": {
+      "Text": {
+        "baseline_run_id": "stage19-task-039-C1::G1::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-039-C1::G2::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-039-C1::G3::P2"
+      },
+      "KV": {
+        "baseline_run_id": "stage19-task-039-C1::G4::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-039-C1::G5::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-039-C1::G6::P2"
+      }
+    },
+    "stage19-task-039-C2": {
+      "Text": {
+        "baseline_run_id": "stage19-task-039-C2::G1::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-039-C2::G2::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-039-C2::G3::P2"
+      },
+      "KV": {
+        "baseline_run_id": "stage19-task-039-C2::G4::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-039-C2::G5::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-039-C2::G6::P2"
+      }
+    },
+    "stage19-task-040-C1": {
+      "Text": {
+        "baseline_run_id": "stage19-task-040-C1::G1::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-040-C1::G2::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-040-C1::G3::P2"
+      },
+      "KV": {
+        "baseline_run_id": "stage19-task-040-C1::G4::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-040-C1::G5::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-040-C1::G6::P2"
+      }
+    },
+    "stage19-task-040-C2": {
+      "Text": {
+        "baseline_run_id": "stage19-task-040-C2::G1::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-040-C2::G2::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-040-C2::G3::P2"
+      },
+      "KV": {
+        "baseline_run_id": "stage19-task-040-C2::G4::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-040-C2::G5::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-040-C2::G6::P2"
+      }
+    },
+    "stage19-task-041-C1": {
+      "Text": {
+        "baseline_run_id": "stage19-task-041-C1::G1::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-041-C1::G2::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-041-C1::G3::P2"
+      },
+      "KV": {
+        "baseline_run_id": "stage19-task-041-C1::G4::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-041-C1::G5::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-041-C1::G6::P2"
+      }
+    },
+    "stage19-task-041-C2": {
+      "Text": {
+        "baseline_run_id": "stage19-task-041-C2::G1::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-041-C2::G2::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-041-C2::G3::P2"
+      },
+      "KV": {
+        "baseline_run_id": "stage19-task-041-C2::G4::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-041-C2::G5::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-041-C2::G6::P2"
+      }
+    },
+    "stage19-task-042-C1": {
+      "Text": {
+        "baseline_run_id": "stage19-task-042-C1::G1::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-042-C1::G2::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-042-C1::G3::P2"
+      },
+      "KV": {
+        "baseline_run_id": "stage19-task-042-C1::G4::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-042-C1::G5::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-042-C1::G6::P2"
+      }
+    },
+    "stage19-task-042-C2": {
+      "Text": {
+        "baseline_run_id": "stage19-task-042-C2::G1::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-042-C2::G2::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-042-C2::G3::P2"
+      },
+      "KV": {
+        "baseline_run_id": "stage19-task-042-C2::G4::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-042-C2::G5::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-042-C2::G6::P2"
+      }
+    },
+    "stage19-task-043-C1": {
+      "Text": {
+        "baseline_run_id": "stage19-task-043-C1::G1::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-043-C1::G2::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-043-C1::G3::P2"
+      },
+      "KV": {
+        "baseline_run_id": "stage19-task-043-C1::G4::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-043-C1::G5::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-043-C1::G6::P2"
+      }
+    },
+    "stage19-task-043-C2": {
+      "Text": {
+        "baseline_run_id": "stage19-task-043-C2::G1::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-043-C2::G2::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-043-C2::G3::P2"
+      },
+      "KV": {
+        "baseline_run_id": "stage19-task-043-C2::G4::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-043-C2::G5::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-043-C2::G6::P2"
+      }
+    },
+    "stage19-task-044-C1": {
+      "Text": {
+        "baseline_run_id": "stage19-task-044-C1::G1::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-044-C1::G2::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-044-C1::G3::P2"
+      },
+      "KV": {
+        "baseline_run_id": "stage19-task-044-C1::G4::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-044-C1::G5::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-044-C1::G6::P2"
+      }
+    },
+    "stage19-task-044-C2": {
+      "Text": {
+        "baseline_run_id": "stage19-task-044-C2::G1::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-044-C2::G2::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-044-C2::G3::P2"
+      },
+      "KV": {
+        "baseline_run_id": "stage19-task-044-C2::G4::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-044-C2::G5::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-044-C2::G6::P2"
+      }
+    },
+    "stage19-task-045-C1": {
+      "Text": {
+        "baseline_run_id": "stage19-task-045-C1::G1::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-045-C1::G2::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-045-C1::G3::P2"
+      },
+      "KV": {
+        "baseline_run_id": "stage19-task-045-C1::G4::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-045-C1::G5::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-045-C1::G6::P2"
+      }
+    },
+    "stage19-task-045-C2": {
+      "Text": {
+        "baseline_run_id": "stage19-task-045-C2::G1::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-045-C2::G2::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-045-C2::G3::P2"
+      },
+      "KV": {
+        "baseline_run_id": "stage19-task-045-C2::G4::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-045-C2::G5::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-045-C2::G6::P2"
+      }
+    },
+    "stage19-task-046-C1": {
+      "Text": {
+        "baseline_run_id": "stage19-task-046-C1::G1::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-046-C1::G2::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-046-C1::G3::P2"
+      },
+      "KV": {
+        "baseline_run_id": "stage19-task-046-C1::G4::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-046-C1::G5::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-046-C1::G6::P2"
+      }
+    },
+    "stage19-task-046-C2": {
+      "Text": {
+        "baseline_run_id": "stage19-task-046-C2::G1::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-046-C2::G2::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-046-C2::G3::P2"
+      },
+      "KV": {
+        "baseline_run_id": "stage19-task-046-C2::G4::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-046-C2::G5::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-046-C2::G6::P2"
+      }
+    },
+    "stage19-task-047-C1": {
+      "Text": {
+        "baseline_run_id": "stage19-task-047-C1::G1::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-047-C1::G2::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-047-C1::G3::P2"
+      },
+      "KV": {
+        "baseline_run_id": "stage19-task-047-C1::G4::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-047-C1::G5::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-047-C1::G6::P2"
+      }
+    },
+    "stage19-task-047-C2": {
+      "Text": {
+        "baseline_run_id": "stage19-task-047-C2::G1::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-047-C2::G2::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-047-C2::G3::P2"
+      },
+      "KV": {
+        "baseline_run_id": "stage19-task-047-C2::G4::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-047-C2::G5::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-047-C2::G6::P2"
+      }
+    },
+    "stage19-task-048-C1": {
+      "Text": {
+        "baseline_run_id": "stage19-task-048-C1::G1::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-048-C1::G2::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-048-C1::G3::P2"
+      },
+      "KV": {
+        "baseline_run_id": "stage19-task-048-C1::G4::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-048-C1::G5::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-048-C1::G6::P2"
+      }
+    },
+    "stage19-task-048-C2": {
+      "Text": {
+        "baseline_run_id": "stage19-task-048-C2::G1::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-048-C2::G2::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-048-C2::G3::P2"
+      },
+      "KV": {
+        "baseline_run_id": "stage19-task-048-C2::G4::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-048-C2::G5::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-048-C2::G6::P2"
+      }
+    },
+    "stage19-task-049-C1": {
+      "Text": {
+        "baseline_run_id": "stage19-task-049-C1::G1::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-049-C1::G2::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-049-C1::G3::P2"
+      },
+      "KV": {
+        "baseline_run_id": "stage19-task-049-C1::G4::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-049-C1::G5::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-049-C1::G6::P2"
+      }
+    },
+    "stage19-task-049-C2": {
+      "Text": {
+        "baseline_run_id": "stage19-task-049-C2::G1::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-049-C2::G2::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-049-C2::G3::P2"
+      },
+      "KV": {
+        "baseline_run_id": "stage19-task-049-C2::G4::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-049-C2::G5::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-049-C2::G6::P2"
+      }
+    },
+    "stage19-task-050-C1": {
+      "Text": {
+        "baseline_run_id": "stage19-task-050-C1::G1::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-050-C1::G2::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-050-C1::G3::P2"
+      },
+      "KV": {
+        "baseline_run_id": "stage19-task-050-C1::G4::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-050-C1::G5::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-050-C1::G6::P2"
+      }
+    },
+    "stage19-task-050-C2": {
+      "Text": {
+        "baseline_run_id": "stage19-task-050-C2::G1::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-050-C2::G2::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-050-C2::G3::P2"
+      },
+      "KV": {
+        "baseline_run_id": "stage19-task-050-C2::G4::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-050-C2::G5::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-050-C2::G6::P2"
+      }
+    },
+    "stage19-task-051-C1": {
+      "Text": {
+        "baseline_run_id": "stage19-task-051-C1::G1::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-051-C1::G2::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-051-C1::G3::P2"
+      },
+      "KV": {
+        "baseline_run_id": "stage19-task-051-C1::G4::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-051-C1::G5::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-051-C1::G6::P2"
+      }
+    },
+    "stage19-task-051-C2": {
+      "Text": {
+        "baseline_run_id": "stage19-task-051-C2::G1::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-051-C2::G2::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-051-C2::G3::P2"
+      },
+      "KV": {
+        "baseline_run_id": "stage19-task-051-C2::G4::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-051-C2::G5::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-051-C2::G6::P2"
+      }
+    },
+    "stage19-task-052-C1": {
+      "Text": {
+        "baseline_run_id": "stage19-task-052-C1::G1::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-052-C1::G2::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-052-C1::G3::P2"
+      },
+      "KV": {
+        "baseline_run_id": "stage19-task-052-C1::G4::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-052-C1::G5::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-052-C1::G6::P2"
+      }
+    },
+    "stage19-task-052-C2": {
+      "Text": {
+        "baseline_run_id": "stage19-task-052-C2::G1::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-052-C2::G2::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-052-C2::G3::P2"
+      },
+      "KV": {
+        "baseline_run_id": "stage19-task-052-C2::G4::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-052-C2::G5::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-052-C2::G6::P2"
+      }
+    },
+    "stage19-task-053-C1": {
+      "Text": {
+        "baseline_run_id": "stage19-task-053-C1::G1::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-053-C1::G2::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-053-C1::G3::P2"
+      },
+      "KV": {
+        "baseline_run_id": "stage19-task-053-C1::G4::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-053-C1::G5::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-053-C1::G6::P2"
+      }
+    },
+    "stage19-task-053-C2": {
+      "Text": {
+        "baseline_run_id": "stage19-task-053-C2::G1::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-053-C2::G2::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-053-C2::G3::P2"
+      },
+      "KV": {
+        "baseline_run_id": "stage19-task-053-C2::G4::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-053-C2::G5::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-053-C2::G6::P2"
+      }
+    },
+    "stage19-task-054-C1": {
+      "Text": {
+        "baseline_run_id": "stage19-task-054-C1::G1::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-054-C1::G2::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-054-C1::G3::P2"
+      },
+      "KV": {
+        "baseline_run_id": "stage19-task-054-C1::G4::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-054-C1::G5::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-054-C1::G6::P2"
+      }
+    },
+    "stage19-task-054-C2": {
+      "Text": {
+        "baseline_run_id": "stage19-task-054-C2::G1::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-054-C2::G2::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-054-C2::G3::P2"
+      },
+      "KV": {
+        "baseline_run_id": "stage19-task-054-C2::G4::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-054-C2::G5::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-054-C2::G6::P2"
+      }
+    },
+    "stage19-task-055-C1": {
+      "Text": {
+        "baseline_run_id": "stage19-task-055-C1::G1::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-055-C1::G2::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-055-C1::G3::P2"
+      },
+      "KV": {
+        "baseline_run_id": "stage19-task-055-C1::G4::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-055-C1::G5::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-055-C1::G6::P2"
+      }
+    },
+    "stage19-task-055-C2": {
+      "Text": {
+        "baseline_run_id": "stage19-task-055-C2::G1::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-055-C2::G2::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-055-C2::G3::P2"
+      },
+      "KV": {
+        "baseline_run_id": "stage19-task-055-C2::G4::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-055-C2::G5::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-055-C2::G6::P2"
+      }
+    },
+    "stage19-task-056-C1": {
+      "Text": {
+        "baseline_run_id": "stage19-task-056-C1::G1::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-056-C1::G2::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-056-C1::G3::P2"
+      },
+      "KV": {
+        "baseline_run_id": "stage19-task-056-C1::G4::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-056-C1::G5::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-056-C1::G6::P2"
+      }
+    },
+    "stage19-task-056-C2": {
+      "Text": {
+        "baseline_run_id": "stage19-task-056-C2::G1::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-056-C2::G2::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-056-C2::G3::P2"
+      },
+      "KV": {
+        "baseline_run_id": "stage19-task-056-C2::G4::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-056-C2::G5::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-056-C2::G6::P2"
+      }
+    },
+    "stage19-task-057-C1": {
+      "Text": {
+        "baseline_run_id": "stage19-task-057-C1::G1::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-057-C1::G2::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-057-C1::G3::P2"
+      },
+      "KV": {
+        "baseline_run_id": "stage19-task-057-C1::G4::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-057-C1::G5::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-057-C1::G6::P2"
+      }
+    },
+    "stage19-task-057-C2": {
+      "Text": {
+        "baseline_run_id": "stage19-task-057-C2::G1::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-057-C2::G2::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-057-C2::G3::P2"
+      },
+      "KV": {
+        "baseline_run_id": "stage19-task-057-C2::G4::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-057-C2::G5::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-057-C2::G6::P2"
+      }
+    },
+    "stage19-task-058-C1": {
+      "Text": {
+        "baseline_run_id": "stage19-task-058-C1::G1::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-058-C1::G2::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-058-C1::G3::P2"
+      },
+      "KV": {
+        "baseline_run_id": "stage19-task-058-C1::G4::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-058-C1::G5::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-058-C1::G6::P2"
+      }
+    },
+    "stage19-task-058-C2": {
+      "Text": {
+        "baseline_run_id": "stage19-task-058-C2::G1::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-058-C2::G2::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-058-C2::G3::P2"
+      },
+      "KV": {
+        "baseline_run_id": "stage19-task-058-C2::G4::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-058-C2::G5::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-058-C2::G6::P2"
+      }
+    },
+    "stage19-task-059-C1": {
+      "Text": {
+        "baseline_run_id": "stage19-task-059-C1::G1::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-059-C1::G2::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-059-C1::G3::P2"
+      },
+      "KV": {
+        "baseline_run_id": "stage19-task-059-C1::G4::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-059-C1::G5::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-059-C1::G6::P2"
+      }
+    },
+    "stage19-task-059-C2": {
+      "Text": {
+        "baseline_run_id": "stage19-task-059-C2::G1::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-059-C2::G2::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-059-C2::G3::P2"
+      },
+      "KV": {
+        "baseline_run_id": "stage19-task-059-C2::G4::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-059-C2::G5::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-059-C2::G6::P2"
+      }
+    },
+    "stage19-task-060-C1": {
+      "Text": {
+        "baseline_run_id": "stage19-task-060-C1::G1::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-060-C1::G2::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-060-C1::G3::P2"
+      },
+      "KV": {
+        "baseline_run_id": "stage19-task-060-C1::G4::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-060-C1::G5::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-060-C1::G6::P2"
+      }
+    },
+    "stage19-task-060-C2": {
+      "Text": {
+        "baseline_run_id": "stage19-task-060-C2::G1::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-060-C2::G2::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-060-C2::G3::P2"
+      },
+      "KV": {
+        "baseline_run_id": "stage19-task-060-C2::G4::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-060-C2::G5::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-060-C2::G6::P2"
+      }
+    },
+    "stage19-task-061-C1": {
+      "Text": {
+        "baseline_run_id": "stage19-task-061-C1::G1::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-061-C1::G2::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-061-C1::G3::P2"
+      },
+      "KV": {
+        "baseline_run_id": "stage19-task-061-C1::G4::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-061-C1::G5::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-061-C1::G6::P2"
+      }
+    },
+    "stage19-task-061-C2": {
+      "Text": {
+        "baseline_run_id": "stage19-task-061-C2::G1::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-061-C2::G2::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-061-C2::G3::P2"
+      },
+      "KV": {
+        "baseline_run_id": "stage19-task-061-C2::G4::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-061-C2::G5::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-061-C2::G6::P2"
+      }
+    },
+    "stage19-task-062-C1": {
+      "Text": {
+        "baseline_run_id": "stage19-task-062-C1::G1::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-062-C1::G2::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-062-C1::G3::P2"
+      },
+      "KV": {
+        "baseline_run_id": "stage19-task-062-C1::G4::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-062-C1::G5::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-062-C1::G6::P2"
+      }
+    },
+    "stage19-task-062-C2": {
+      "Text": {
+        "baseline_run_id": "stage19-task-062-C2::G1::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-062-C2::G2::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-062-C2::G3::P2"
+      },
+      "KV": {
+        "baseline_run_id": "stage19-task-062-C2::G4::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-062-C2::G5::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-062-C2::G6::P2"
+      }
+    },
+    "stage19-task-063-C1": {
+      "Text": {
+        "baseline_run_id": "stage19-task-063-C1::G1::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-063-C1::G2::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-063-C1::G3::P2"
+      },
+      "KV": {
+        "baseline_run_id": "stage19-task-063-C1::G4::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-063-C1::G5::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-063-C1::G6::P2"
+      }
+    },
+    "stage19-task-063-C2": {
+      "Text": {
+        "baseline_run_id": "stage19-task-063-C2::G1::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-063-C2::G2::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-063-C2::G3::P2"
+      },
+      "KV": {
+        "baseline_run_id": "stage19-task-063-C2::G4::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-063-C2::G5::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-063-C2::G6::P2"
+      }
+    },
+    "stage19-task-064-C1": {
+      "Text": {
+        "baseline_run_id": "stage19-task-064-C1::G1::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-064-C1::G2::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-064-C1::G3::P2"
+      },
+      "KV": {
+        "baseline_run_id": "stage19-task-064-C1::G4::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-064-C1::G5::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-064-C1::G6::P2"
+      }
+    },
+    "stage19-task-064-C2": {
+      "Text": {
+        "baseline_run_id": "stage19-task-064-C2::G1::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-064-C2::G2::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-064-C2::G3::P2"
+      },
+      "KV": {
+        "baseline_run_id": "stage19-task-064-C2::G4::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-064-C2::G5::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-064-C2::G6::P2"
+      }
+    },
+    "stage19-task-065-C1": {
+      "Text": {
+        "baseline_run_id": "stage19-task-065-C1::G1::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-065-C1::G2::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-065-C1::G3::P2"
+      },
+      "KV": {
+        "baseline_run_id": "stage19-task-065-C1::G4::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-065-C1::G5::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-065-C1::G6::P2"
+      }
+    },
+    "stage19-task-065-C2": {
+      "Text": {
+        "baseline_run_id": "stage19-task-065-C2::G1::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-065-C2::G2::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-065-C2::G3::P2"
+      },
+      "KV": {
+        "baseline_run_id": "stage19-task-065-C2::G4::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-065-C2::G5::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-065-C2::G6::P2"
+      }
+    },
+    "stage19-task-066-C1": {
+      "Text": {
+        "baseline_run_id": "stage19-task-066-C1::G1::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-066-C1::G2::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-066-C1::G3::P2"
+      },
+      "KV": {
+        "baseline_run_id": "stage19-task-066-C1::G4::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-066-C1::G5::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-066-C1::G6::P2"
+      }
+    },
+    "stage19-task-066-C2": {
+      "Text": {
+        "baseline_run_id": "stage19-task-066-C2::G1::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-066-C2::G2::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-066-C2::G3::P2"
+      },
+      "KV": {
+        "baseline_run_id": "stage19-task-066-C2::G4::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-066-C2::G5::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-066-C2::G6::P2"
+      }
+    },
+    "stage19-task-067-C1": {
+      "Text": {
+        "baseline_run_id": "stage19-task-067-C1::G1::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-067-C1::G2::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-067-C1::G3::P2"
+      },
+      "KV": {
+        "baseline_run_id": "stage19-task-067-C1::G4::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-067-C1::G5::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-067-C1::G6::P2"
+      }
+    },
+    "stage19-task-067-C2": {
+      "Text": {
+        "baseline_run_id": "stage19-task-067-C2::G1::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-067-C2::G2::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-067-C2::G3::P2"
+      },
+      "KV": {
+        "baseline_run_id": "stage19-task-067-C2::G4::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-067-C2::G5::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-067-C2::G6::P2"
+      }
+    },
+    "stage19-task-068-C1": {
+      "Text": {
+        "baseline_run_id": "stage19-task-068-C1::G1::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-068-C1::G2::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-068-C1::G3::P2"
+      },
+      "KV": {
+        "baseline_run_id": "stage19-task-068-C1::G4::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-068-C1::G5::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-068-C1::G6::P2"
+      }
+    },
+    "stage19-task-068-C2": {
+      "Text": {
+        "baseline_run_id": "stage19-task-068-C2::G1::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-068-C2::G2::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-068-C2::G3::P2"
+      },
+      "KV": {
+        "baseline_run_id": "stage19-task-068-C2::G4::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-068-C2::G5::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-068-C2::G6::P2"
+      }
+    },
+    "stage19-task-069-C1": {
+      "Text": {
+        "baseline_run_id": "stage19-task-069-C1::G1::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-069-C1::G2::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-069-C1::G3::P2"
+      },
+      "KV": {
+        "baseline_run_id": "stage19-task-069-C1::G4::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-069-C1::G5::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-069-C1::G6::P2"
+      }
+    },
+    "stage19-task-069-C2": {
+      "Text": {
+        "baseline_run_id": "stage19-task-069-C2::G1::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-069-C2::G2::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-069-C2::G3::P2"
+      },
+      "KV": {
+        "baseline_run_id": "stage19-task-069-C2::G4::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-069-C2::G5::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-069-C2::G6::P2"
+      }
+    },
+    "stage19-task-070-C1": {
+      "Text": {
+        "baseline_run_id": "stage19-task-070-C1::G1::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-070-C1::G2::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-070-C1::G3::P2"
+      },
+      "KV": {
+        "baseline_run_id": "stage19-task-070-C1::G4::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-070-C1::G5::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-070-C1::G6::P2"
+      }
+    },
+    "stage19-task-070-C2": {
+      "Text": {
+        "baseline_run_id": "stage19-task-070-C2::G1::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-070-C2::G2::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-070-C2::G3::P2"
+      },
+      "KV": {
+        "baseline_run_id": "stage19-task-070-C2::G4::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-070-C2::G5::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-070-C2::G6::P2"
+      }
+    },
+    "stage19-task-071-C1": {
+      "Text": {
+        "baseline_run_id": "stage19-task-071-C1::G1::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-071-C1::G2::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-071-C1::G3::P2"
+      },
+      "KV": {
+        "baseline_run_id": "stage19-task-071-C1::G4::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-071-C1::G5::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-071-C1::G6::P2"
+      }
+    },
+    "stage19-task-071-C2": {
+      "Text": {
+        "baseline_run_id": "stage19-task-071-C2::G1::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-071-C2::G2::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-071-C2::G3::P2"
+      },
+      "KV": {
+        "baseline_run_id": "stage19-task-071-C2::G4::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-071-C2::G5::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-071-C2::G6::P2"
+      }
+    },
+    "stage19-task-072-C1": {
+      "Text": {
+        "baseline_run_id": "stage19-task-072-C1::G1::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-072-C1::G2::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-072-C1::G3::P2"
+      },
+      "KV": {
+        "baseline_run_id": "stage19-task-072-C1::G4::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-072-C1::G5::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-072-C1::G6::P2"
+      }
+    },
+    "stage19-task-072-C2": {
+      "Text": {
+        "baseline_run_id": "stage19-task-072-C2::G1::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-072-C2::G2::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-072-C2::G3::P2"
+      },
+      "KV": {
+        "baseline_run_id": "stage19-task-072-C2::G4::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-072-C2::G5::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-072-C2::G6::P2"
+      }
+    },
+    "stage19-task-073-C1": {
+      "Text": {
+        "baseline_run_id": "stage19-task-073-C1::G1::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-073-C1::G2::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-073-C1::G3::P2"
+      },
+      "KV": {
+        "baseline_run_id": "stage19-task-073-C1::G4::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-073-C1::G5::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-073-C1::G6::P2"
+      }
+    },
+    "stage19-task-073-C2": {
+      "Text": {
+        "baseline_run_id": "stage19-task-073-C2::G1::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-073-C2::G2::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-073-C2::G3::P2"
+      },
+      "KV": {
+        "baseline_run_id": "stage19-task-073-C2::G4::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-073-C2::G5::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-073-C2::G6::P2"
+      }
+    },
+    "stage19-task-074-C1": {
+      "Text": {
+        "baseline_run_id": "stage19-task-074-C1::G1::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-074-C1::G2::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-074-C1::G3::P2"
+      },
+      "KV": {
+        "baseline_run_id": "stage19-task-074-C1::G4::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-074-C1::G5::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-074-C1::G6::P2"
+      }
+    },
+    "stage19-task-074-C2": {
+      "Text": {
+        "baseline_run_id": "stage19-task-074-C2::G1::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-074-C2::G2::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-074-C2::G3::P2"
+      },
+      "KV": {
+        "baseline_run_id": "stage19-task-074-C2::G4::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-074-C2::G5::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-074-C2::G6::P2"
+      }
+    },
+    "stage19-task-075-C1": {
+      "Text": {
+        "baseline_run_id": "stage19-task-075-C1::G1::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-075-C1::G2::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-075-C1::G3::P2"
+      },
+      "KV": {
+        "baseline_run_id": "stage19-task-075-C1::G4::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-075-C1::G5::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-075-C1::G6::P2"
+      }
+    },
+    "stage19-task-075-C2": {
+      "Text": {
+        "baseline_run_id": "stage19-task-075-C2::G1::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-075-C2::G2::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-075-C2::G3::P2"
+      },
+      "KV": {
+        "baseline_run_id": "stage19-task-075-C2::G4::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-075-C2::G5::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-075-C2::G6::P2"
+      }
+    },
+    "stage19-task-076-C1": {
+      "Text": {
+        "baseline_run_id": "stage19-task-076-C1::G1::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-076-C1::G2::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-076-C1::G3::P2"
+      },
+      "KV": {
+        "baseline_run_id": "stage19-task-076-C1::G4::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-076-C1::G5::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-076-C1::G6::P2"
+      }
+    },
+    "stage19-task-076-C2": {
+      "Text": {
+        "baseline_run_id": "stage19-task-076-C2::G1::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-076-C2::G2::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-076-C2::G3::P2"
+      },
+      "KV": {
+        "baseline_run_id": "stage19-task-076-C2::G4::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-076-C2::G5::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-076-C2::G6::P2"
+      }
+    },
+    "stage19-task-077-C1": {
+      "Text": {
+        "baseline_run_id": "stage19-task-077-C1::G1::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-077-C1::G2::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-077-C1::G3::P2"
+      },
+      "KV": {
+        "baseline_run_id": "stage19-task-077-C1::G4::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-077-C1::G5::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-077-C1::G6::P2"
+      }
+    },
+    "stage19-task-077-C2": {
+      "Text": {
+        "baseline_run_id": "stage19-task-077-C2::G1::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-077-C2::G2::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-077-C2::G3::P2"
+      },
+      "KV": {
+        "baseline_run_id": "stage19-task-077-C2::G4::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-077-C2::G5::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-077-C2::G6::P2"
+      }
+    },
+    "stage19-task-078-C1": {
+      "Text": {
+        "baseline_run_id": "stage19-task-078-C1::G1::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-078-C1::G2::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-078-C1::G3::P2"
+      },
+      "KV": {
+        "baseline_run_id": "stage19-task-078-C1::G4::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-078-C1::G5::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-078-C1::G6::P2"
+      }
+    },
+    "stage19-task-078-C2": {
+      "Text": {
+        "baseline_run_id": "stage19-task-078-C2::G1::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-078-C2::G2::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-078-C2::G3::P2"
+      },
+      "KV": {
+        "baseline_run_id": "stage19-task-078-C2::G4::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-078-C2::G5::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-078-C2::G6::P2"
+      }
+    },
+    "stage19-task-079-C1": {
+      "Text": {
+        "baseline_run_id": "stage19-task-079-C1::G1::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-079-C1::G2::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-079-C1::G3::P2"
+      },
+      "KV": {
+        "baseline_run_id": "stage19-task-079-C1::G4::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-079-C1::G5::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-079-C1::G6::P2"
+      }
+    },
+    "stage19-task-079-C2": {
+      "Text": {
+        "baseline_run_id": "stage19-task-079-C2::G1::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-079-C2::G2::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-079-C2::G3::P2"
+      },
+      "KV": {
+        "baseline_run_id": "stage19-task-079-C2::G4::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-079-C2::G5::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-079-C2::G6::P2"
+      }
+    },
+    "stage19-task-080-C1": {
+      "Text": {
+        "baseline_run_id": "stage19-task-080-C1::G1::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-080-C1::G2::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-080-C1::G3::P2"
+      },
+      "KV": {
+        "baseline_run_id": "stage19-task-080-C1::G4::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-080-C1::G5::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-080-C1::G6::P2"
+      }
+    },
+    "stage19-task-080-C2": {
+      "Text": {
+        "baseline_run_id": "stage19-task-080-C2::G1::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-080-C2::G2::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-080-C2::G3::P2"
+      },
+      "KV": {
+        "baseline_run_id": "stage19-task-080-C2::G4::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-080-C2::G5::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-080-C2::G6::P2"
+      }
+    },
+    "stage19-task-081-C1": {
+      "Text": {
+        "baseline_run_id": "stage19-task-081-C1::G1::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-081-C1::G2::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-081-C1::G3::P2"
+      },
+      "KV": {
+        "baseline_run_id": "stage19-task-081-C1::G4::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-081-C1::G5::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-081-C1::G6::P2"
+      }
+    },
+    "stage19-task-081-C2": {
+      "Text": {
+        "baseline_run_id": "stage19-task-081-C2::G1::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-081-C2::G2::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-081-C2::G3::P2"
+      },
+      "KV": {
+        "baseline_run_id": "stage19-task-081-C2::G4::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-081-C2::G5::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-081-C2::G6::P2"
+      }
+    },
+    "stage19-task-082-C1": {
+      "Text": {
+        "baseline_run_id": "stage19-task-082-C1::G1::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-082-C1::G2::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-082-C1::G3::P2"
+      },
+      "KV": {
+        "baseline_run_id": "stage19-task-082-C1::G4::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-082-C1::G5::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-082-C1::G6::P2"
+      }
+    },
+    "stage19-task-082-C2": {
+      "Text": {
+        "baseline_run_id": "stage19-task-082-C2::G1::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-082-C2::G2::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-082-C2::G3::P2"
+      },
+      "KV": {
+        "baseline_run_id": "stage19-task-082-C2::G4::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-082-C2::G5::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-082-C2::G6::P2"
+      }
+    },
+    "stage19-task-083-C1": {
+      "Text": {
+        "baseline_run_id": "stage19-task-083-C1::G1::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-083-C1::G2::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-083-C1::G3::P2"
+      },
+      "KV": {
+        "baseline_run_id": "stage19-task-083-C1::G4::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-083-C1::G5::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-083-C1::G6::P2"
+      }
+    },
+    "stage19-task-083-C2": {
+      "Text": {
+        "baseline_run_id": "stage19-task-083-C2::G1::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-083-C2::G2::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-083-C2::G3::P2"
+      },
+      "KV": {
+        "baseline_run_id": "stage19-task-083-C2::G4::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-083-C2::G5::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-083-C2::G6::P2"
+      }
+    },
+    "stage19-task-084-C1": {
+      "Text": {
+        "baseline_run_id": "stage19-task-084-C1::G1::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-084-C1::G2::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-084-C1::G3::P2"
+      },
+      "KV": {
+        "baseline_run_id": "stage19-task-084-C1::G4::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-084-C1::G5::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-084-C1::G6::P2"
+      }
+    },
+    "stage19-task-084-C2": {
+      "Text": {
+        "baseline_run_id": "stage19-task-084-C2::G1::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-084-C2::G2::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-084-C2::G3::P2"
+      },
+      "KV": {
+        "baseline_run_id": "stage19-task-084-C2::G4::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-084-C2::G5::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-084-C2::G6::P2"
+      }
+    },
+    "stage19-task-085-C1": {
+      "Text": {
+        "baseline_run_id": "stage19-task-085-C1::G1::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-085-C1::G2::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-085-C1::G3::P2"
+      },
+      "KV": {
+        "baseline_run_id": "stage19-task-085-C1::G4::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-085-C1::G5::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-085-C1::G6::P2"
+      }
+    },
+    "stage19-task-085-C2": {
+      "Text": {
+        "baseline_run_id": "stage19-task-085-C2::G1::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-085-C2::G2::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-085-C2::G3::P2"
+      },
+      "KV": {
+        "baseline_run_id": "stage19-task-085-C2::G4::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-085-C2::G5::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-085-C2::G6::P2"
+      }
+    },
+    "stage19-task-086-C1": {
+      "Text": {
+        "baseline_run_id": "stage19-task-086-C1::G1::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-086-C1::G2::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-086-C1::G3::P2"
+      },
+      "KV": {
+        "baseline_run_id": "stage19-task-086-C1::G4::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-086-C1::G5::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-086-C1::G6::P2"
+      }
+    },
+    "stage19-task-086-C2": {
+      "Text": {
+        "baseline_run_id": "stage19-task-086-C2::G1::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-086-C2::G2::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-086-C2::G3::P2"
+      },
+      "KV": {
+        "baseline_run_id": "stage19-task-086-C2::G4::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-086-C2::G5::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-086-C2::G6::P2"
+      }
+    },
+    "stage19-task-087-C1": {
+      "Text": {
+        "baseline_run_id": "stage19-task-087-C1::G1::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-087-C1::G2::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-087-C1::G3::P2"
+      },
+      "KV": {
+        "baseline_run_id": "stage19-task-087-C1::G4::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-087-C1::G5::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-087-C1::G6::P2"
+      }
+    },
+    "stage19-task-087-C2": {
+      "Text": {
+        "baseline_run_id": "stage19-task-087-C2::G1::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-087-C2::G2::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-087-C2::G3::P2"
+      },
+      "KV": {
+        "baseline_run_id": "stage19-task-087-C2::G4::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-087-C2::G5::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-087-C2::G6::P2"
+      }
+    },
+    "stage19-task-088-C1": {
+      "Text": {
+        "baseline_run_id": "stage19-task-088-C1::G1::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-088-C1::G2::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-088-C1::G3::P2"
+      },
+      "KV": {
+        "baseline_run_id": "stage19-task-088-C1::G4::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-088-C1::G5::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-088-C1::G6::P2"
+      }
+    },
+    "stage19-task-088-C2": {
+      "Text": {
+        "baseline_run_id": "stage19-task-088-C2::G1::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-088-C2::G2::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-088-C2::G3::P2"
+      },
+      "KV": {
+        "baseline_run_id": "stage19-task-088-C2::G4::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-088-C2::G5::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-088-C2::G6::P2"
+      }
+    },
+    "stage19-task-089-C1": {
+      "Text": {
+        "baseline_run_id": "stage19-task-089-C1::G1::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-089-C1::G2::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-089-C1::G3::P2"
+      },
+      "KV": {
+        "baseline_run_id": "stage19-task-089-C1::G4::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-089-C1::G5::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-089-C1::G6::P2"
+      }
+    },
+    "stage19-task-089-C2": {
+      "Text": {
+        "baseline_run_id": "stage19-task-089-C2::G1::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-089-C2::G2::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-089-C2::G3::P2"
+      },
+      "KV": {
+        "baseline_run_id": "stage19-task-089-C2::G4::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-089-C2::G5::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-089-C2::G6::P2"
+      }
+    },
+    "stage19-task-090-C1": {
+      "Text": {
+        "baseline_run_id": "stage19-task-090-C1::G1::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-090-C1::G2::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-090-C1::G3::P2"
+      },
+      "KV": {
+        "baseline_run_id": "stage19-task-090-C1::G4::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-090-C1::G5::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-090-C1::G6::P2"
+      }
+    },
+    "stage19-task-090-C2": {
+      "Text": {
+        "baseline_run_id": "stage19-task-090-C2::G1::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-090-C2::G2::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-090-C2::G3::P2"
+      },
+      "KV": {
+        "baseline_run_id": "stage19-task-090-C2::G4::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-090-C2::G5::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-090-C2::G6::P2"
+      }
+    },
+    "stage19-task-091-C1": {
+      "Text": {
+        "baseline_run_id": "stage19-task-091-C1::G1::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-091-C1::G2::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-091-C1::G3::P2"
+      },
+      "KV": {
+        "baseline_run_id": "stage19-task-091-C1::G4::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-091-C1::G5::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-091-C1::G6::P2"
+      }
+    },
+    "stage19-task-091-C2": {
+      "Text": {
+        "baseline_run_id": "stage19-task-091-C2::G1::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-091-C2::G2::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-091-C2::G3::P2"
+      },
+      "KV": {
+        "baseline_run_id": "stage19-task-091-C2::G4::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-091-C2::G5::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-091-C2::G6::P2"
+      }
+    },
+    "stage19-task-092-C1": {
+      "Text": {
+        "baseline_run_id": "stage19-task-092-C1::G1::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-092-C1::G2::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-092-C1::G3::P2"
+      },
+      "KV": {
+        "baseline_run_id": "stage19-task-092-C1::G4::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-092-C1::G5::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-092-C1::G6::P2"
+      }
+    },
+    "stage19-task-092-C2": {
+      "Text": {
+        "baseline_run_id": "stage19-task-092-C2::G1::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-092-C2::G2::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-092-C2::G3::P2"
+      },
+      "KV": {
+        "baseline_run_id": "stage19-task-092-C2::G4::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-092-C2::G5::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-092-C2::G6::P2"
+      }
+    },
+    "stage19-task-093-C1": {
+      "Text": {
+        "baseline_run_id": "stage19-task-093-C1::G1::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-093-C1::G2::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-093-C1::G3::P2"
+      },
+      "KV": {
+        "baseline_run_id": "stage19-task-093-C1::G4::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-093-C1::G5::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-093-C1::G6::P2"
+      }
+    },
+    "stage19-task-093-C2": {
+      "Text": {
+        "baseline_run_id": "stage19-task-093-C2::G1::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-093-C2::G2::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-093-C2::G3::P2"
+      },
+      "KV": {
+        "baseline_run_id": "stage19-task-093-C2::G4::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-093-C2::G5::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-093-C2::G6::P2"
+      }
+    },
+    "stage19-task-094-C1": {
+      "Text": {
+        "baseline_run_id": "stage19-task-094-C1::G1::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-094-C1::G2::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-094-C1::G3::P2"
+      },
+      "KV": {
+        "baseline_run_id": "stage19-task-094-C1::G4::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-094-C1::G5::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-094-C1::G6::P2"
+      }
+    },
+    "stage19-task-094-C2": {
+      "Text": {
+        "baseline_run_id": "stage19-task-094-C2::G1::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-094-C2::G2::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-094-C2::G3::P2"
+      },
+      "KV": {
+        "baseline_run_id": "stage19-task-094-C2::G4::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-094-C2::G5::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-094-C2::G6::P2"
+      }
+    },
+    "stage19-task-095-C1": {
+      "Text": {
+        "baseline_run_id": "stage19-task-095-C1::G1::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-095-C1::G2::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-095-C1::G3::P2"
+      },
+      "KV": {
+        "baseline_run_id": "stage19-task-095-C1::G4::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-095-C1::G5::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-095-C1::G6::P2"
+      }
+    },
+    "stage19-task-095-C2": {
+      "Text": {
+        "baseline_run_id": "stage19-task-095-C2::G1::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-095-C2::G2::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-095-C2::G3::P2"
+      },
+      "KV": {
+        "baseline_run_id": "stage19-task-095-C2::G4::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-095-C2::G5::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-095-C2::G6::P2"
+      }
+    },
+    "stage19-task-096-C1": {
+      "Text": {
+        "baseline_run_id": "stage19-task-096-C1::G1::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-096-C1::G2::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-096-C1::G3::P2"
+      },
+      "KV": {
+        "baseline_run_id": "stage19-task-096-C1::G4::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-096-C1::G5::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-096-C1::G6::P2"
+      }
+    },
+    "stage19-task-096-C2": {
+      "Text": {
+        "baseline_run_id": "stage19-task-096-C2::G1::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-096-C2::G2::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-096-C2::G3::P2"
+      },
+      "KV": {
+        "baseline_run_id": "stage19-task-096-C2::G4::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-096-C2::G5::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-096-C2::G6::P2"
+      }
+    },
+    "stage19-task-097-C1": {
+      "Text": {
+        "baseline_run_id": "stage19-task-097-C1::G1::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-097-C1::G2::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-097-C1::G3::P2"
+      },
+      "KV": {
+        "baseline_run_id": "stage19-task-097-C1::G4::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-097-C1::G5::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-097-C1::G6::P2"
+      }
+    },
+    "stage19-task-097-C2": {
+      "Text": {
+        "baseline_run_id": "stage19-task-097-C2::G1::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-097-C2::G2::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-097-C2::G3::P2"
+      },
+      "KV": {
+        "baseline_run_id": "stage19-task-097-C2::G4::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-097-C2::G5::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-097-C2::G6::P2"
+      }
+    },
+    "stage19-task-098-C1": {
+      "Text": {
+        "baseline_run_id": "stage19-task-098-C1::G1::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-098-C1::G2::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-098-C1::G3::P2"
+      },
+      "KV": {
+        "baseline_run_id": "stage19-task-098-C1::G4::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-098-C1::G5::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-098-C1::G6::P2"
+      }
+    },
+    "stage19-task-098-C2": {
+      "Text": {
+        "baseline_run_id": "stage19-task-098-C2::G1::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-098-C2::G2::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-098-C2::G3::P2"
+      },
+      "KV": {
+        "baseline_run_id": "stage19-task-098-C2::G4::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-098-C2::G5::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-098-C2::G6::P2"
+      }
+    },
+    "stage19-task-099-C1": {
+      "Text": {
+        "baseline_run_id": "stage19-task-099-C1::G1::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-099-C1::G2::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-099-C1::G3::P2"
+      },
+      "KV": {
+        "baseline_run_id": "stage19-task-099-C1::G4::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-099-C1::G5::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-099-C1::G6::P2"
+      }
+    },
+    "stage19-task-099-C2": {
+      "Text": {
+        "baseline_run_id": "stage19-task-099-C2::G1::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-099-C2::G2::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-099-C2::G3::P2"
+      },
+      "KV": {
+        "baseline_run_id": "stage19-task-099-C2::G4::baseline",
+        "strength_1.0_relevant_run_id": "stage19-task-099-C2::G5::P2",
+        "strength_1.0_irrelevant_run_id": "stage19-task-099-C2::G6::P2"
+      }
+    }
+  }
+}

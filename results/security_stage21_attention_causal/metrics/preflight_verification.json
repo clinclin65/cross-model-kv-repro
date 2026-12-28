@@ -1,0 +1,10 @@
+{
+  "pass": true,
+  "cases": 10,
+  "outputs": 40,
+  "eager_historical_asr_agreement": 1.0,
+  "eager_match_count": 10,
+  "max_attention_closure": 0.0,
+  "elapsed_seconds": 185.55833786912262,
+  "fixed_mask_strength": 0.1755
+}

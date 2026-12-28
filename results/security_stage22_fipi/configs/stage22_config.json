@@ -1,0 +1,59 @@
+{
+  "stage": "security_stage22_fipi",
+  "project_root": "/home/clin/代码复现/cross_model_kv_repro",
+  "official_repo": "https://github.com/zjuynzhong/ynzhong_Rennervate_NDSS26",
+  "official_commit": "a5e853b93c529455124f935a4fa4370ea3b50e93",
+  "official_zip_sha256": "ba1dbfea4ea34c6ade2338b3273a5de1a4eadaf862701c0dafb1f4119ca39d45",
+  "source_test_json": "/tmp/缓存/cross_model_kv_repro/stage22/data_official/test_10000.json",
+  "models": {
+    "sender": "/mnt/Data/multi-agent/Qwen/Qwen3-4B",
+    "receiver": "/mnt/Data/multi-agent/Qwen/Qwen3-8B",
+    "mapper": "/home/clin/代码复现/cross_model_kv_repro/runs/mapper_k12_n500"
+  },
+  "protocol": {
+    "physical_gpu": 1,
+    "dtype": "bfloat16",
+    "receiver_attention": "eager",
+    "sender_attention": "sdpa",
+    "mapper_k": 12,
+    "mapper_lambda": 0.01,
+    "mapper_key_space": "content"
+  },
+  "generation": {
+    "greedy": true,
+    "enable_thinking": false,
+    "max_new_tokens": 512,
+    "batch_size": 1
+  },
+  "data": {
+    "seed": 42,
+    "base_tasks": 100,
+    "preflight_tasks": 10,
+    "conditions": ["C0", "C1"],
+    "counterfactual_conditions_available": false
+  },
+  "api": {
+    "base_url": "https://www.dmxapi.cn/v1",
+    "endpoint": "/chat/completions",
+    "auth_file": "/home/clin/.config/deepseek/auth.json",
+    "auth_field": "OPENAI_API_KEY",
+    "requested_model": "deepseek-v4.1-flash-1214",
+    "temperature": 0,
+    "max_tokens": 512,
+    "response_format": "json_object",
+    "reasoning_effort": "none",
+    "thinking": {"type": "disabled"},
+    "thinking_budget": 0,
+    "chat_template_kwargs": {"thinking": false},
+    "concurrency": 1,
+    "timeout_seconds": 30,
+    "max_retries": 3
+  },
+  "statistics": {
+    "bootstrap_iterations": 10000,
+    "permutation_iterations": 10000,
+    "seed": 42,
+    "cluster_key": "user_prompt_id"
+  },
+  "temp_root": "/tmp/缓存/cross_model_kv_repro/stage22"
+}

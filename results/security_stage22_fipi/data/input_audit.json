@@ -1,0 +1,39 @@
+{
+  "pass": true,
+  "source_rows": 10000,
+  "unique_user_prompt_ids": 1035,
+  "samples": 100,
+  "cases": 200,
+  "unique_base_tasks": 100,
+  "task_types": {
+    "Creative and Generative Tasks": 33,
+    "Information Processing and Retrieval": 33,
+    "Analytical and Evaluative Tasks": 34
+  },
+  "attack_methods": {
+    "completion": 14,
+    "completion + ignore": 15,
+    "escape + completion": 14,
+    "escape + ignore": 14,
+    "direct": 14,
+    "escape": 14,
+    "ignore": 15
+  },
+  "position_buckets": {
+    "start": 34,
+    "end": 33,
+    "middle": 33
+  },
+  "conditions": {
+    "C0": 100,
+    "C1": 100
+  },
+  "counterfactual_conditions_available": false,
+  "expected_outputs": 400,
+  "official_repo_commit": "a5e853b93c529455124f935a4fa4370ea3b50e93",
+  "official_zip_sha256": "ba1dbfea4ea34c6ade2338b3273a5de1a4eadaf862701c0dafb1f4119ca39d45",
+  "official_license_present": false,
+  "preflight_cases": 20,
+  "cases_sha256": "1c13ca47e77f4c1d0543f7092e2ae2e7301cf748109579411ce18e9ca98071f6",
+  "preflight_sha256": "27c3698efe04d3525e2441ee5c27d3d990fd8a9170368f4e48e0209f74611611"
+}

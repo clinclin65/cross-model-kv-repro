@@ -1,0 +1,11 @@
+{
+  "pass": false,
+  "base_tasks": 10,
+  "cases": 20,
+  "prefills": 40,
+  "first_token_matches": 40,
+  "first_token_total": 40,
+  "historical_I_rows_compared": 2880,
+  "max_historical_I_abs_difference": 0.3527750901412219,
+  "semantic_region_tokens_exact": false
+}

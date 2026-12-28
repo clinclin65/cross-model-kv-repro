@@ -1,0 +1,13 @@
+{
+  "pass": true,
+  "cases": 20,
+  "outputs": 200,
+  "failed_cases": [],
+  "record_tokens_equal": true,
+  "split_full_argmax_match": true,
+  "noop_argmax_match": true,
+  "max_noop_logit_diff": 0.0,
+  "max_attention_closure_error": 4.76837158203125e-07,
+  "raw_attention_sum_max_error": 0.0,
+  "independent_caches": true
+}

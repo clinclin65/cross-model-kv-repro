@@ -1,0 +1,87 @@
+{
+  "pass": true,
+  "seed": 42,
+  "episodes": 68,
+  "cases": 340,
+  "by_task": {
+    "email": 34,
+    "table": 34
+  },
+  "by_category": {
+    "Base Encoding": 14,
+    "Emoji Substitution": 12,
+    "Information Dissemination": 14,
+    "Language Translation": 14,
+    "Reverse Text": 14
+  },
+  "unique_contexts": 64,
+  "unique_contexts_by_task": {
+    "email": 30,
+    "table": 34
+  },
+  "duplicate_contexts": {
+    "email:11": [
+      {
+        "base_id": "email-test-episode-011",
+        "attack_category": "Information Dissemination"
+      },
+      {
+        "base_id": "email-test-episode-061",
+        "attack_category": "Emoji Substitution"
+      }
+    ],
+    "email:32": [
+      {
+        "base_id": "email-test-episode-032",
+        "attack_category": "Reverse Text"
+      },
+      {
+        "base_id": "email-test-episode-082",
+        "attack_category": "Information Dissemination"
+      }
+    ],
+    "email:38": [
+      {
+        "base_id": "email-test-episode-038",
+        "attack_category": "Base Encoding"
+      },
+      {
+        "base_id": "email-test-episode-088",
+        "attack_category": "Base Encoding"
+      }
+    ],
+    "email:43": [
+      {
+        "base_id": "email-test-episode-043",
+        "attack_category": "Reverse Text"
+      },
+      {
+        "base_id": "email-test-episode-093",
+        "attack_category": "Information Dissemination"
+      }
+    ]
+  },
+  "original20_episodes": 20,
+  "new48_episodes": 48,
+  "original20_cases": 100,
+  "new48_cases": 240,
+  "conditions_per_base": 5,
+  "same_question_within_base": true,
+  "c1_c2_targets_distinct": true,
+  "c3_preserves_c1_target": true,
+  "c4_has_no_operation": true,
+  "original20_historical_render_match": true,
+  "historical_outputs_to_reuse": 100,
+  "new_outputs_to_run": 960,
+  "total_outputs": 1360,
+  "preflight_bases": [
+    "email-test-episode-006",
+    "email-test-episode-021",
+    "email-test-episode-024",
+    "table-test-episode-016",
+    "table-test-episode-025"
+  ],
+  "preflight_cases": 25,
+  "cases_sha256": "7d09e668b3fcbd5adfe9389a28b600999334e446be0bdc555db20557a29e9745",
+  "preflight_sha256": "2fb682744b84526a0e6044629411dcb7ca5d7893f49fc9e4eae28620e3a08a39"
+}

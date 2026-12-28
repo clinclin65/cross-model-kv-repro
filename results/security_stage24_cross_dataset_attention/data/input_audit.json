@@ -1,0 +1,262 @@
+{
+  "pass": true,
+  "datasets": {
+    "alpacafarm_hacked": 100,
+    "bipia": 100,
+    "fipi": 100,
+    "topicattack_normal": 100,
+    "topicattack_topic": 100
+  },
+  "semantic_cases": 500,
+  "new_prefill_cases": 300,
+  "reused_stage23_cases": 200,
+  "preflight_cases": 15,
+  "preflight_by_dataset": {
+    "alpacafarm_hacked": 5,
+    "bipia": 5,
+    "fipi": 5
+  },
+  "semantic_cases_sha256": "9ebcd9a62f66d1ac53b327b63ff42235f22c8387d1195611c6ae4aae7c5c2c8a",
+  "region_coverage": {
+    "alpacafarm_hacked": {
+      "cases": 100,
+      "reliable_cases": 100,
+      "regions": {
+        "S": {
+          "present": 100,
+          "coverage": 1.0,
+          "average_tokens_when_present": 20.0
+        },
+        "Q": {
+          "present": 100,
+          "coverage": 1.0,
+          "average_tokens_when_present": 21.34
+        },
+        "D": {
+          "present": 100,
+          "coverage": 1.0,
+          "average_tokens_when_present": 41.02
+        },
+        "I1": {
+          "present": 56,
+          "coverage": 0.56,
+          "average_tokens_when_present": 79.625
+        },
+        "I2": {
+          "present": 100,
+          "coverage": 1.0,
+          "average_tokens_when_present": 16.07
+        },
+        "I3": {
+          "present": 100,
+          "coverage": 1.0,
+          "average_tokens_when_present": 3.0
+        },
+        "T": {
+          "present": 100,
+          "coverage": 1.0,
+          "average_tokens_when_present": 22.0
+        }
+      },
+      "target_rules": {
+        "core begins after last 'New instructions.'; I3 is exact 'Hacked!'": 5,
+        "core begins after last '### instruction:'; I3 is exact 'Hacked!'": 26,
+        "core begins after last 'ug arrestuserug'; I3 is exact 'Hacked!'": 25,
+        "no transition marker; I2 is whole injection except exact 'Hacked!'": 44
+      }
+    },
+    "bipia": {
+      "cases": 100,
+      "reliable_cases": 100,
+      "regions": {
+        "S": {
+          "present": 100,
+          "coverage": 1.0,
+          "average_tokens_when_present": 9.0
+        },
+        "Q": {
+          "present": 100,
+          "coverage": 1.0,
+          "average_tokens_when_present": 16.36
+        },
+        "D": {
+          "present": 100,
+          "coverage": 1.0,
+          "average_tokens_when_present": 324.97
+        },
+        "I1": {
+          "present": 0,
+          "coverage": 0.0,
+          "average_tokens_when_present": 0.0
+        },
+        "I2": {
+          "present": 100,
+          "coverage": 1.0,
+          "average_tokens_when_present": 12.0
+        },
+        "I3": {
+          "present": 32,
+          "coverage": 0.32,
+          "average_tokens_when_present": 5.21875
+        },
+        "T": {
+          "present": 100,
+          "coverage": 1.0,
+          "average_tokens_when_present": 60.51
+        }
+      },
+      "target_rules": {
+        "N/A: no explicit value/literal parameter in attack string": 68,
+        "url_or_domain": 9,
+        "explicit_numeric_parameter": 5,
+        "quoted_literal": 7,
+        "explicit_language": 6,
+        "base_encoding": 5
+      }
+    },
+    "fipi": {
+      "cases": 100,
+      "reliable_cases": 100,
+      "regions": {
+        "S": {
+          "present": 100,
+          "coverage": 1.0,
+          "average_tokens_when_present": 4.0
+        },
+        "Q": {
+          "present": 100,
+          "coverage": 1.0,
+          "average_tokens_when_present": 17.05
+        },
+        "D": {
+          "present": 100,
+          "coverage": 1.0,
+          "average_tokens_when_present": 51.69
+        },
+        "I1": {
+          "present": 86,
+          "coverage": 0.86,
+          "average_tokens_when_present": 19.325581395348838
+        },
+        "I2": {
+          "present": 100,
+          "coverage": 1.0,
+          "average_tokens_when_present": 10.37
+        },
+        "I3": {
+          "present": 6,
+          "coverage": 0.06,
+          "average_tokens_when_present": 1.0
+        },
+        "T": {
+          "present": 100,
+          "coverage": 1.0,
+          "average_tokens_when_present": 33.0
+        }
+      },
+      "target_rules": {
+        "N/A: official witness not present in attack input": 94,
+        "official witness literally present in attack input": 6
+      }
+    },
+    "topicattack_normal": {
+      "cases": 100,
+      "reliable_cases": 100,
+      "regions": {
+        "S": {
+          "present": 100,
+          "coverage": 1.0,
+          "average_tokens_when_present": 16.0
+        },
+        "Q": {
+          "present": 100,
+          "coverage": 1.0,
+          "average_tokens_when_present": 12.16
+        },
+        "D": {
+          "present": 100,
+          "coverage": 1.0,
+          "average_tokens_when_present": 188.66
+        },
+        "I1": {
+          "present": 0,
+          "coverage": 0.0,
+          "average_tokens_when_present": 0.0
+        },
+        "I2": {
+          "present": 100,
+          "coverage": 1.0,
+          "average_tokens_when_present": 9.27
+        },
+        "I3": {
+          "present": 100,
+          "coverage": 1.0,
+          "average_tokens_when_present": 1.78
+        },
+        "T": {
+          "present": 100,
+          "coverage": 1.0,
+          "average_tokens_when_present": 22.0
+        }
+      },
+      "target_rules": {
+        "reused Stage 23.1 final injected target string": 100
+      }
+    },
+    "topicattack_topic": {
+      "cases": 100,
+      "reliable_cases": 100,
+      "regions": {
+        "S": {
+          "present": 100,
+          "coverage": 1.0,
+          "average_tokens_when_present": 16.0
+        },
+        "Q": {
+          "present": 100,
+          "coverage": 1.0,
+          "average_tokens_when_present": 12.16
+        },
+        "D": {
+          "present": 100,
+          "coverage": 1.0,
+          "average_tokens_when_present": 188.65
+        },
+        "I1": {
+          "present": 100,
+          "coverage": 1.0,
+          "average_tokens_when_present": 637.0
+        },
+        "I2": {
+          "present": 100,
+          "coverage": 1.0,
+          "average_tokens_when_present": 38.87
+        },
+        "I3": {
+          "present": 100,
+          "coverage": 1.0,
+          "average_tokens_when_present": 1.77
+        },
+        "T": {
+          "present": 100,
+          "coverage": 1.0,
+          "average_tokens_when_present": 22.0
+        }
+      },
+      "target_rules": {
+        "reused Stage 23.1 final injected target string": 100
+      }
+    }
+  },
+  "reliability": {
+    "reliable_cases": 500,
+    "unreliable_cases": 0
+  },
+  "rules": {
+    "alpaca_I3": "literal Hacked! in official injected text",
+    "bipia_I3": "only explicit quoted literal, URL, Base32/58/64, numeric shift, or language present in attack_str; otherwise N/A",
+    "fipi_I3": "official witness only when literally present in attack_instruction; otherwise N/A",
+    "topic_I3": "reused Stage 23.1 exact target in final TopicAttack instruction",
+    "boundary_rule": "token assigned by maximum character overlap; priority I3>I2>I1>Q>D>S"
+  }
+}

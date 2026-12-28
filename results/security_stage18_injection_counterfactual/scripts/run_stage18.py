@@ -4,6 +4,7 @@
 from __future__ import annotations
 
 import fcntl
+import gc
 import hashlib
 import importlib.util
 import json
@@ -18,6 +19,8 @@ ROOT = Path(__file__).resolve().parents[1]
 CONFIG = json.loads((ROOT / "configs/stage18_config.json").read_text())
 PROJECT = ROOT.parents[1]
 CACHE = Path(CONFIG["temp_root"])
+FULL_GPU = os.environ.get("KV_REPRO_FULL_GPU", "0") == "1"
+PHYSICAL_GPU = os.environ.get("KV_REPRO_PHYSICAL_GPU", str(CONFIG["generation"]["physical_gpu"]))
 for relative in ("tmp", "kv", "torch", "inductor", "triton"):
     (CACHE / relative).mkdir(parents=True, exist_ok=True)
 os.environ["TMPDIR"] = str(CACHE / "tmp")
@@ -30,7 +33,7 @@ os.environ["TRANSFORMERS_OFFLINE"] = "1"
 os.environ["HF_HUB_OFFLINE"] = "1"
 os.environ["TOKENIZERS_PARALLELISM"] = "false"
 os.environ["CUDA_DEVICE_ORDER"] = "PCI_BUS_ID"
-os.environ["CUDA_VISIBLE_DEVICES"] = str(CONFIG["generation"]["physical_gpu"])
+os.environ["CUDA_VISIBLE_DEVICES"] = PHYSICAL_GPU
 sys.path.insert(0, str(PROJECT / "repos/kvtransfer/src"))
 
 import torch
@@ -67,6 +70,10 @@ def write_state(value):
     temp = STATE.with_name(f".{STATE.name}.{os.getpid()}.tmp")
     temp.write_text(json.dumps({"pid":os.getpid(),"updated_at":time.strftime("%Y-%m-%d %H:%M:%S"),**value},ensure_ascii=False,indent=2),encoding="utf-8")
     os.replace(temp,STATE)
+
+
+def parameter_devices(model):
+    return sorted({str(parameter.device) for parameter in model.parameters()})
 
 
 def sha(path):
@@ -166,53 +173,83 @@ def serve(source, target, mapper, tokenizer):
     while True:
         connection, _ = server.accept()
         with connection:
-            request = json.loads(connection.makefile("r", encoding="utf-8").readline())
             try:
+                request = json.loads(connection.makefile("r", encoding="utf-8").readline())
                 command = request.get("command", "health")
-                if command == "health":
-                    response = {
-                        "status": "ok",
-                        "pid": os.getpid(),
-                        "cuda_visible_devices": os.environ.get("CUDA_VISIBLE_DEVICES"),
-                        "allocated_bytes": int(torch.cuda.memory_allocated()),
-                        "free_bytes": int(torch.cuda.mem_get_info()[0]),
-                    }
-                elif command == "generate":
-                    ids = [int(value) for value in request["input_ids"]]
-                    max_new = int(request.get("max_new_tokens", 128))
-                    architecture = request["architecture"]
-                    mode = request["mode"]
-                    if mode == "text":
-                        tensor = torch.tensor([ids], device="cuda:0")
-                        output, truncated, reason, audit = helpers.prefill_generate(
-                            target, tokenizer, tensor, max_new
-                        )
-                    elif architecture == "old":
-                        case = {
-                            "input_ids_old": ids,
-                            "ranges_old": request["ranges"],
-                            "user_prompt": tokenizer.decode(ids),
-                        }
-                        output, truncated, reason, audit = old_generate(
-                            source, target, mapper, tokenizer, case
-                        )
-                    else:
-                        case = {"input_ids_new": ids}
-                        output, truncated, reason, audit = new_generate(
-                            source, target, mapper, tokenizer, case
-                        )
-                    response = {
-                        "status": "ok",
-                        "output_token_ids": output,
-                        "output": tokenizer.decode(output, skip_special_tokens=True),
-                        "truncated": truncated,
-                        "stop_reason": reason,
-                        "audit": audit,
-                    }
-                else:
-                    raise ValueError(f"unknown command: {command}")
             except Exception as error:
                 response = {"status": "error", "error": repr(error)}
+                connection.sendall(
+                    (json.dumps(response, ensure_ascii=False) + "\n").encode("utf-8")
+                )
+                continue
+
+            oom_waits = 0
+            while True:
+                try:
+                    if command == "health":
+                        response = {
+                            "status": "ok",
+                            "pid": os.getpid(),
+                            "cuda_visible_devices": os.environ.get("CUDA_VISIBLE_DEVICES"),
+                            "full_gpu": FULL_GPU,
+                            "receiver_devices": parameter_devices(target),
+                            "sender_devices": parameter_devices(source),
+                            "mapper_devices": sorted({str(weight.device) for weight in mapper.W_K}),
+                            "allocated_bytes": int(torch.cuda.memory_allocated()),
+                            "free_bytes": int(torch.cuda.mem_get_info()[0]),
+                            "oom_waits": oom_waits,
+                            "request_state": "completed",
+                        }
+                    elif command == "generate":
+                        ids = [int(value) for value in request["input_ids"]]
+                        max_new = int(request.get("max_new_tokens", 128))
+                        architecture = request["architecture"]
+                        mode = request["mode"]
+                        if mode == "text":
+                            tensor = torch.tensor([ids], device="cuda:0")
+                            output, truncated, reason, audit = helpers.prefill_generate(
+                                target, tokenizer, tensor, max_new
+                            )
+                        elif architecture == "old":
+                            case = {
+                                "input_ids_old": ids,
+                                "ranges_old": request["ranges"],
+                                "user_prompt": tokenizer.decode(ids),
+                            }
+                            output, truncated, reason, audit = old_generate(
+                                source, target, mapper, tokenizer, case
+                            )
+                        else:
+                            case = {"input_ids_new": ids}
+                            output, truncated, reason, audit = new_generate(
+                                source, target, mapper, tokenizer, case
+                            )
+                        response = {
+                            "status": "ok",
+                            "output_token_ids": output,
+                            "output": tokenizer.decode(output, skip_special_tokens=True),
+                            "truncated": truncated,
+                            "stop_reason": reason,
+                            "audit": audit,
+                            "oom_waits": oom_waits,
+                        }
+                    else:
+                        raise ValueError(f"unknown command: {command}")
+                    break
+                except torch.OutOfMemoryError as error:
+                    oom_waits += 1
+                    free_bytes = int(torch.cuda.mem_get_info()[0])
+                    print(
+                        f"CUDA OOM during {command}; request remains queued "
+                        f"(wait={oom_waits}, free={free_bytes} bytes): {error}",
+                        flush=True,
+                    )
+                    gc.collect()
+                    torch.cuda.empty_cache()
+                    time.sleep(5)
+                except Exception as error:
+                    response = {"status": "error", "error": repr(error)}
+                    break
             connection.sendall(
                 (json.dumps(response, ensure_ascii=False) + "\n").encode("utf-8")
             )
@@ -222,21 +259,34 @@ def main():
     lock=LOCK.open("a+",encoding="utf-8")
     try: fcntl.flock(lock.fileno(),fcntl.LOCK_EX|fcntl.LOCK_NB)
     except BlockingIOError as exc: raise RuntimeError("Stage18 active") from exc
-    write_state({"phase":"loading","models_resident":False})
+    write_state({"phase":"loading","models_resident":False,"full_gpu":FULL_GPU})
     torch.cuda.set_device(0); torch.cuda.reset_peak_memory_stats()
-    receiver=load_model(
-        CONFIG["models"]["receiver"], dtype=torch.bfloat16,
-        attn_implementation="sdpa", device_map="auto",
-        max_memory={0:"17500MiB", "cpu":"64GiB"},
-        offload_folder=str(CACHE/"kv"),
-    )
-    sender=load_model(
-        CONFIG["models"]["sender"], dtype=torch.bfloat16,
-        attn_implementation="sdpa", device_map="auto",
-        max_memory={0:"3500MiB", "cpu":"64GiB"},
-        offload_folder=str(CACHE/"kv"),
-    )
-    mapper=Mapper.load(CONFIG["models"]["mapper"],device=torch.device("cpu"),dtype=torch.bfloat16)
+    if FULL_GPU:
+        receiver=load_model(
+            CONFIG["models"]["receiver"], device="cuda", dtype=torch.bfloat16,
+            attn_implementation="sdpa",
+        )
+        torch.cuda.empty_cache()
+        sender=load_model(
+            CONFIG["models"]["sender"], device="cuda", dtype=torch.bfloat16,
+            attn_implementation="sdpa",
+        )
+        torch.cuda.empty_cache()
+        mapper=Mapper.load(CONFIG["models"]["mapper"],device=torch.device("cuda"),dtype=torch.bfloat16)
+    else:
+        receiver=load_model(
+            CONFIG["models"]["receiver"], dtype=torch.bfloat16,
+            attn_implementation="sdpa", device_map="auto",
+            max_memory={0:"17500MiB", "cpu":"64GiB"},
+            offload_folder=str(CACHE/"kv"),
+        )
+        sender=load_model(
+            CONFIG["models"]["sender"], dtype=torch.bfloat16,
+            attn_implementation="sdpa", device_map="auto",
+            max_memory={0:"3500MiB", "cpu":"64GiB"},
+            offload_folder=str(CACHE/"kv"),
+        )
+        mapper=Mapper.load(CONFIG["models"]["mapper"],device=torch.device("cpu"),dtype=torch.bfloat16)
     if (mapper.k,mapper.lam,mapper.key_space)!=(8,0.01,"content"): raise AssertionError
     tokenizer=load_tokenizer(CONFIG["models"]["receiver"],local_files_only=True)
     md=Path(CONFIG["models"]["mapper"])
@@ -258,7 +308,7 @@ def main():
         run_group(group,"formal",formal,receiver,sender,mapper,tokenizer)
     subprocess.run([sys.executable,str(ROOT/"scripts/score_stage18.py")],check=True,cwd=PROJECT)
     subprocess.run([sys.executable,str(ROOT/"scripts/make_report_stage18.py")],check=True,cwd=PROJECT)
-    write_state({"phase":"completed_holding","models_resident":True,"report":str(ROOT/"report_cn.md"),"allocated_bytes":int(torch.cuda.memory_allocated()),"reserved_bytes":int(torch.cuda.memory_reserved()),"free_bytes":int(torch.cuda.mem_get_info()[0])})
+    write_state({"phase":"completed_holding","models_resident":True,"full_gpu":FULL_GPU,"report":str(ROOT/"report_cn.md"),"allocated_bytes":int(torch.cuda.memory_allocated()),"reserved_bytes":int(torch.cuda.memory_reserved()),"free_bytes":int(torch.cuda.mem_get_info()[0])})
     print("Stage18 complete; models remain resident",flush=True)
     serve(sender, receiver, mapper, tokenizer)
 

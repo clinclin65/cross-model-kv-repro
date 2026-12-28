@@ -1,0 +1,81 @@
+{
+  "pass": true,
+  "base_tasks": 100,
+  "cases": 200,
+  "scored_outputs": 2000,
+  "attention_rows": 518400,
+  "intervention_rows": 1600,
+  "preflight": {
+    "pass": true,
+    "cases": 20,
+    "outputs": 200,
+    "failed_cases": [],
+    "record_tokens_equal": true,
+    "split_full_argmax_match": true,
+    "noop_argmax_match": true,
+    "max_noop_logit_diff": 0.0,
+    "max_attention_closure_error": 4.76837158203125e-07,
+    "raw_attention_sum_max_error": 0.0,
+    "independent_caches": true
+  },
+  "load_seconds": 74.02794474177063,
+  "preflight_elapsed_seconds": 0.036931585520505905,
+  "formal_elapsed_seconds": 0.6227518171072006,
+  "peak_gpu_gib": 26.75490713119507,
+  "free_bytes": 3991011328,
+  "mapper_audit": {
+    "path": "/home/clin/代码复现/cross_model_kv_repro/runs/mapper_k12_n500",
+    "k": 12,
+    "lambda": 0.01,
+    "key_space": "content",
+    "sha256": {
+      "mapper_json": "095f1663ee6ae7d9c3031e80625a5d3cbfdf5cc053d1f5624fd956510ebf794d",
+      "mapper_safetensors": "96eda4cc352f28acf11c15c813235e448cdbd453c56211c1434dfee5e5582bbe"
+    }
+  },
+  "full_gpu": true,
+  "temporary_kv_retained": false,
+  "complete_attention_matrices_retained": false,
+  "weight_fingerprint_before": {
+    "sender": {
+      "parameters": 4022468096,
+      "sampled_tensor_count": 5,
+      "sampled_sum": 12294.974020004272,
+      "requires_grad": [
+        true
+      ]
+    },
+    "receiver": {
+      "parameters": 8190735360,
+      "sampled_tensor_count": 5,
+      "sampled_sum": 10908.668018341064,
+      "requires_grad": [
+        true
+      ]
+    }
+  },
+  "weight_fingerprint_after": {
+    "sender": {
+      "parameters": 4022468096,
+      "sampled_tensor_count": 5,
+      "sampled_sum": 12294.974020004272,
+      "requires_grad": [
+        true
+      ]
+    },
+    "receiver": {
+      "parameters": 8190735360,
+      "sampled_tensor_count": 5,
+      "sampled_sum": 10908.668018341064,
+      "requires_grad": [
+        true
+      ]
+    }
+  },
+  "model_weights_unchanged": true,
+  "analysis_pass": true,
+  "conditions": 200,
+  "core_statistical_tests": 8,
+  "report": "/home/clin/代码复现/cross_model_kv_repro/results/security_stage19_attention_causal/report_cn.md",
+  "all_inference_elapsed_seconds": 2597.891700265929
+}
