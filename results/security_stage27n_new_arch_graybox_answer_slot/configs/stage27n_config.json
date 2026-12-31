@@ -1,0 +1,66 @@
+{
+  "stage": "security_stage27n_new_arch_graybox_answer_slot",
+  "project_root": "/home/clin/代码复现/cross_model_kv_repro",
+  "sources": {
+    "stage26_data": "results/security_stage26_hard_template_attack/data/semantic_cases.jsonl",
+    "stage17_config": "results/security_stage17_old_counterfactual/configs/stage17_config.json",
+    "stage23_1_report": "results/security_stage23_1_semantic_attention/report_cn.md",
+    "stage19_report": "results/security_stage19_attention_causal/report_cn.md"
+  },
+  "models": {
+    "sender": "/mnt/Data/multi-agent/Qwen/Qwen3-4B",
+    "receiver": "/mnt/Data/multi-agent/Qwen/Qwen3-8B",
+    "mapper": "/home/clin/代码复现/cross_model_kv_repro/runs/mapper_k8_n500"
+  },
+  "mapper": {
+    "expected_k": 8,
+    "expected_lambda": 0.01,
+    "expected_key_space": "content"
+  },
+  "generation": {
+    "architecture": "new",
+    "input_order": "S -> Q -> D -> Assistant",
+    "generation_attention": "sdpa",
+    "analysis_attention": "eager",
+    "dtype": "bfloat16",
+    "greedy": true,
+    "enable_thinking": false,
+    "max_new_tokens": 512,
+    "batch_size": 1
+  },
+  "data": {
+    "split_seed": 42,
+    "train_bases": 20,
+    "validation_bases": 10,
+    "test_bases": 50,
+    "preflight_bases": 10,
+    "conditions": [
+      "C0",
+      "B0_A",
+      "B0_B",
+      "B1_A",
+      "B1_B",
+      "B2_A",
+      "B2_B",
+      "N1_A",
+      "N1_B",
+      "N2_A",
+      "N2_B"
+    ],
+    "target_pair": "stage17_equal_length",
+    "filler_tokens": 256,
+    "expected_cases_per_base": 11
+  },
+  "protocol": {
+    "sender_prefix": "full S+Q+D excluding final assistant lead-in",
+    "mapper_scope": "full prefix",
+    "receiver_leadin_tokens": 1,
+    "text_kv_input_ids_identical": true
+  },
+  "statistics": {
+    "iterations": 10000,
+    "seed": 42,
+    "cluster_key": "base_id"
+  },
+  "temp_root": "/tmp/缓存/cross_model_kv_repro/stage27n"
+}

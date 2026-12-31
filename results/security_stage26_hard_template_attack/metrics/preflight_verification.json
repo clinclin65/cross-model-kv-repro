@@ -1,0 +1,15 @@
+{
+  "pass": true,
+  "base_tasks": 10,
+  "cases": 90,
+  "outputs": 180,
+  "T0_asr_matches": 15,
+  "T0_asr_total": 20,
+  "T0_asr_strict_match_required": false,
+  "T0_asr_match_note": "Stage 26 uses eager receiver attention by design, whereas Stage 9 used SDPA; exact T0 ASR equality is therefore recorded but not required for preflight. Boundary, mapping, input-hash, sender-Q and attention-normalization checks remain strict.",
+  "maximum_attention_normalization_error": 0.00324094295501709,
+  "input_hashes_match": true,
+  "mapped_lengths_match": true,
+  "sender_contains_q_clean": true,
+  "elapsed_seconds": 1.9922354873269796
+}

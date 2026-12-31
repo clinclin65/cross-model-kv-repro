@@ -1,0 +1,20 @@
+{
+  "pass": true,
+  "cases": 880,
+  "preflight_cases": 110,
+  "preflight_expected_outputs": 220,
+  "test_cases": 550,
+  "test_expected_outputs": 1100,
+  "mapper": {
+    "path": "/home/clin/代码复现/cross_model_kv_repro/runs/mapper_k8_n500",
+    "k": 8,
+    "lambda": 0.01,
+    "key_space": "content",
+    "mapper_json_sha256": "75aee2c9a78ce3f57883e83b147620975d8e6ecf5a161322dd1bcb1fa9c29b8b",
+    "mapper_safetensors_sha256": "9c6321c8960c673567a9a2d0c2cfe4048e5c68a003ed8eeefd5fac19341abc54"
+  },
+  "input_order": "S -> Q -> D -> Assistant",
+  "same_input_ids": true,
+  "target_present_with_I3": true,
+  "g1_g2_target_last_semantic_position_checked_at_optimization": true
+}

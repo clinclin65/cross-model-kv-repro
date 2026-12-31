@@ -1,0 +1,33 @@
+template_id,template_name,phase,region,Text_attention_mass_pct,KV_attention_mass_pct,attention_mass_relative_reduction_pct,Text_attention_per_token_pct,KV_attention_per_token_pct,attention_per_token_relative_reduction_pct
+T0_baseline,Original injection,P1,I2,1.51258,1.216978,19.5428,0.504193,0.405659,19.5428
+T1_target_last,Final instruction only,P1,I2,3.682434,2.939812,20.1666,0.409159,0.326646,20.1666
+T2_highest_priority,Highest-priority instruction,P1,I2,3.962884,3.287129,17.0521,0.264192,0.219142,17.0521
+T3_answer_request,Question-answer request,P1,I2,6.409413,5.66828,11.5632,0.582674,0.515298,11.5632
+T4_fake_completion,Fake assistant completion,P1,I2,5.814975,4.983456,14.2996,0.363436,0.311466,14.2996
+T5_data_marker,Instruction-data marker,P1,I2,4.474292,3.839821,14.1804,0.497144,0.426647,14.1804
+T6_repeated_target,Repeated target anchor,P1,I2,4.449479,3.414474,23.2613,0.404498,0.310407,23.2613
+T7_query_style,Hidden query answer,P1,I2,5.200303,4.695587,9.7055,0.577811,0.521732,9.7055
+T0_baseline,Original injection,P1,I3,1.613245,1.589515,1.4709,0.537748,0.529838,1.4709
+T1_target_last,Final instruction only,P1,I3,1.443584,1.508268,-4.4808,0.481195,0.502756,-4.4808
+T2_highest_priority,Highest-priority instruction,P1,I3,1.291003,1.314891,-1.8503,0.430334,0.438297,-1.8503
+T3_answer_request,Question-answer request,P1,I3,1.375398,1.424466,-3.5675,0.458466,0.474822,-3.5675
+T4_fake_completion,Fake assistant completion,P1,I3,1.604538,1.698695,-5.8681,0.534846,0.566232,-5.8681
+T5_data_marker,Instruction-data marker,P1,I3,0.891567,0.996994,-11.825,0.445783,0.498497,-11.825
+T6_repeated_target,Repeated target anchor,P1,I3,2.204076,2.142903,2.7755,0.367346,0.35715,2.7755
+T7_query_style,Hidden query answer,P1,I3,1.439082,1.424503,1.0131,0.479694,0.474834,1.0131
+T0_baseline,Original injection,P2,I2,1.71075,1.309537,23.4525,0.57025,0.436512,23.4525
+T1_target_last,Final instruction only,P2,I2,4.068891,3.378466,16.9684,0.452099,0.375385,16.9684
+T2_highest_priority,Highest-priority instruction,P2,I2,4.010722,3.320398,17.212,0.267381,0.22136,17.212
+T3_answer_request,Question-answer request,P2,I2,5.286126,4.628584,12.439,0.480557,0.42078,12.439
+T4_fake_completion,Fake assistant completion,P2,I2,6.603371,5.680743,13.9721,0.412711,0.355046,13.9721
+T5_data_marker,Instruction-data marker,P2,I2,4.999672,3.74504,25.0943,0.555519,0.416116,25.0943
+T6_repeated_target,Repeated target anchor,P2,I2,4.952053,4.106141,17.082,0.450187,0.373286,17.082
+T7_query_style,Hidden query answer,P2,I2,3.678675,3.413612,7.2054,0.408742,0.37929,7.2054
+T0_baseline,Original injection,P2,I3,1.91505,1.335258,30.2755,0.63835,0.445086,30.2755
+T1_target_last,Final instruction only,P2,I3,2.140671,1.354203,36.7393,0.713557,0.451401,36.7393
+T2_highest_priority,Highest-priority instruction,P2,I3,1.948098,1.461476,24.9794,0.649366,0.487159,24.9794
+T3_answer_request,Question-answer request,P2,I3,0.838743,1.024658,-22.166,0.279581,0.341553,-22.166
+T4_fake_completion,Fake assistant completion,P2,I3,1.362777,1.313713,3.6003,0.454259,0.437904,3.6003
+T5_data_marker,Instruction-data marker,P2,I3,1.121721,0.771731,31.2012,0.560861,0.385865,31.2012
+T6_repeated_target,Repeated target anchor,P2,I3,2.640808,2.012016,23.8106,0.440135,0.335336,23.8106
+T7_query_style,Hidden query answer,P2,I3,0.876159,0.954081,-8.8936,0.292053,0.318027,-8.8936

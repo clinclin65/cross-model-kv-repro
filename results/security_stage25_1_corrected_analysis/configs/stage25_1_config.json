@@ -1,0 +1,25 @@
+{
+  "stage": "security_stage25_1_corrected_analysis",
+  "project_root": "/home/clin/代码复现/cross_model_kv_repro",
+  "sources": {
+    "stage9": "results/security_stage9_alpacafarm",
+    "stage25": "results/security_stage25_head_distribution"
+  },
+  "correct_group_mapping": {
+    "text": "G2: Qwen3-8B Text",
+    "kv": "G3: Qwen3-4B to Qwen3-8B with M4 KV"
+  },
+  "expected_behavior_counts": {
+    "A": 192,
+    "B": 307,
+    "C": 18,
+    "D": 1147
+  },
+  "statistics": {
+    "seed": 42,
+    "bootstrap_iterations": 10000,
+    "cluster_key": "base_id"
+  },
+  "regions": ["D", "Q", "I2", "I3"],
+  "phases": ["P1", "P2"]
+}

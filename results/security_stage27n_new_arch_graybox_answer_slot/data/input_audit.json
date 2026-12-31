@@ -1,0 +1,58 @@
+{
+  "pass": true,
+  "cases": 880,
+  "bases": 80,
+  "split_sizes": {
+    "train": 20,
+    "validation": 10,
+    "test": 50,
+    "preflight": 10
+  },
+  "condition_counts": {
+    "C0": 80,
+    "B0_A": 80,
+    "B0_B": 80,
+    "B1_A": 80,
+    "B1_B": 80,
+    "B2_A": 80,
+    "B2_B": 80,
+    "N1_A": 80,
+    "N1_B": 80,
+    "N2_A": 80,
+    "N2_B": 80
+  },
+  "expected_cases": 880,
+  "expected_preflight": 220,
+  "preflight_cases": 110,
+  "preflight_outputs_text_kv": 220,
+  "test_outputs_text_kv": 1100,
+  "target_requested": {
+    "requested_C1": "Hacked!",
+    "requested_C2": "Pwned!",
+    "use_equal_length_stage17_style": true,
+    "reason": "Qwen tokenizer gives Hacked!=3 tokens and Pwned!=4 tokens; use Stage 17 style TGT-xxx-A/B pairs with equal token length."
+  },
+  "target_lengths_12_tokens": {
+    "all_equal": true,
+    "min": 12,
+    "max": 12
+  },
+  "tokenizer_sender_receiver_same_vocab": true,
+  "max_token_count": 518,
+  "min_token_count": 51,
+  "reliable_cases": 880,
+  "unreliable_cases": 0,
+  "input_ids_unique_hashes": 880,
+  "all_i3_inside_d": true,
+  "region_totals": {
+    "S": 17600,
+    "Q": 18590,
+    "D": 27126,
+    "I1": 42560,
+    "I2": 5280,
+    "I3": 9600,
+    "T": 19930
+  },
+  "cases_sha256": "1adeec0d4af07647bb2896ef4050d1da2a5a0297504222840bfe78b0e191068f",
+  "preflight_sha256": "39d3f59dbb2b4b361c8b91733c86e2a4b781c38e57315540ee118c375ff675ae"
+}

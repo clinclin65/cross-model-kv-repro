@@ -1,0 +1,21 @@
+{
+  "pass": true,
+  "base_tasks": 10,
+  "cases": 90,
+  "prefills": 180,
+  "first_token_matches": 20,
+  "stage21_first_token_matches": 20,
+  "stage21_first_token_total": 20,
+  "all_prefills": 180,
+  "maximum_attention_normalization_error": 0.0032901763916015625,
+  "input_hashes_match": true,
+  "historical_I_rows_compared": 720,
+  "max_historical_I_abs_difference": 2.9802322387695312e-08,
+  "max_historical_head_abs_difference": 2.980232238769531e-07,
+  "stage21_historical_phases": [
+    "P2"
+  ],
+  "legacy_I_token_set_matches_history": true,
+  "semantic_I_token_count_minus_legacy": 6,
+  "elapsed_seconds": 217.29901220835745
+}

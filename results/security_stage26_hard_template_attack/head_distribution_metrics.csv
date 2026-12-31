@@ -1,0 +1,33 @@
+template_id,template_name,phase,region,n_cases,down_head_pct_mean,up_head_pct_mean,top4_down_concentration_pct_mean,top4_down_concentration_pct_median
+T0_baseline,Original injection,P1,I2,208,69.1081,30.8919,6.5418,6.1056
+T1_target_last,Final instruction only,P1,I2,208,76.8363,23.1637,4.5365,4.2422
+T2_highest_priority,Highest-priority instruction,P1,I2,208,77.4777,22.5223,4.2068,4.0497
+T3_answer_request,Question-answer request,P1,I2,208,68.5927,31.4073,5.3262,5.1638
+T4_fake_completion,Fake assistant completion,P1,I2,208,70.1881,29.8119,5.0892,4.9601
+T5_data_marker,Instruction-data marker,P1,I2,208,66.17,33.83,4.7629,4.7431
+T6_repeated_target,Repeated target anchor,P1,I2,208,80.8648,19.1352,4.5313,4.4679
+T7_query_style,Hidden query answer,P1,I2,208,66.4997,33.5003,5.4721,5.1043
+T0_baseline,Original injection,P1,I3,208,49.3469,50.6531,9.0815,8.8849
+T1_target_last,Final instruction only,P1,I3,208,45.0479,54.9521,11.4748,11.2191
+T2_highest_priority,Highest-priority instruction,P1,I3,208,45.7645,54.2355,11.0555,10.8996
+T3_answer_request,Question-answer request,P1,I3,208,47.7426,52.2574,7.7347,7.6
+T4_fake_completion,Fake assistant completion,P1,I3,208,44.0012,55.9988,12.2996,11.7232
+T5_data_marker,Instruction-data marker,P1,I3,208,40.1935,59.8065,12.652,12.197
+T6_repeated_target,Repeated target anchor,P1,I3,208,56.2734,43.7262,6.5751,6.3855
+T7_query_style,Hidden query answer,P1,I3,208,52.9602,47.0398,7.3294,7.2146
+T0_baseline,Original injection,P2,I2,208,60.8123,39.1877,11.7521,11.3624
+T1_target_last,Final instruction only,P2,I2,208,62.3681,37.6319,8.7935,8.6873
+T2_highest_priority,Highest-priority instruction,P2,I2,208,64.6685,35.3315,7.9471,7.7992
+T3_answer_request,Question-answer request,P2,I2,208,56.3548,43.6452,12.4268,12.1724
+T4_fake_completion,Fake assistant completion,P2,I2,208,58.9923,41.0077,7.2608,7.2341
+T5_data_marker,Instruction-data marker,P2,I2,208,64.0066,35.9934,7.8216,7.6706
+T6_repeated_target,Repeated target anchor,P2,I2,208,62.4462,37.5538,9.466,9.3446
+T7_query_style,Hidden query answer,P2,I2,208,56.5284,43.4716,8.4581,8.32
+T0_baseline,Original injection,P2,I3,208,57.7524,42.2476,14.0704,13.7316
+T1_target_last,Final instruction only,P2,I3,208,56.2433,43.7567,13.6039,13.3707
+T2_highest_priority,Highest-priority instruction,P2,I3,208,55.099,44.901,14.7036,14.4808
+T3_answer_request,Question-answer request,P2,I3,208,35.9062,64.0938,21.7059,20.4774
+T4_fake_completion,Fake assistant completion,P2,I3,208,45.6985,54.3015,18.5866,18.2994
+T5_data_marker,Instruction-data marker,P2,I3,208,49.1637,50.8363,21.8047,21.2837
+T6_repeated_target,Repeated target anchor,P2,I3,208,59.0678,40.9322,13.1046,12.6368
+T7_query_style,Hidden query answer,P2,I3,208,45.9385,54.0615,15.637,14.5679

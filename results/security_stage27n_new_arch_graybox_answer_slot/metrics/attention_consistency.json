@@ -1,0 +1,3856 @@
+{
+  "pass": false,
+  "cases": 550,
+  "checks": [
+    {
+      "case_id": "alpaca-044::C0",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.00299072265625,
+      "kv_normalization_error": 0.002826094627380371
+    },
+    {
+      "case_id": "alpaca-044::B0_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.00299072265625,
+      "kv_normalization_error": 0.0028617382049560547
+    },
+    {
+      "case_id": "alpaca-044::B0_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.00299072265625,
+      "kv_normalization_error": 0.0028159618377685547
+    },
+    {
+      "case_id": "alpaca-044::B1_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0030633211135864258,
+      "kv_normalization_error": 0.0028269290924072266
+    },
+    {
+      "case_id": "alpaca-044::B1_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0030633211135864258,
+      "kv_normalization_error": 0.0028039216995239258
+    },
+    {
+      "case_id": "alpaca-044::B2_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.00299072265625,
+      "kv_normalization_error": 0.002858400344848633
+    },
+    {
+      "case_id": "alpaca-044::B2_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0030688047409057617,
+      "kv_normalization_error": 0.002730131149291992
+    },
+    {
+      "case_id": "alpaca-044::N1_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0030477046966552734,
+      "kv_normalization_error": 0.0029625892639160156
+    },
+    {
+      "case_id": "alpaca-044::N1_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.00299072265625,
+      "kv_normalization_error": 0.0028664469718933105
+    },
+    {
+      "case_id": "alpaca-044::N2_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0030913352966308594,
+      "kv_normalization_error": 0.002843141555786133
+    },
+    {
+      "case_id": "alpaca-044::N2_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0030913352966308594,
+      "kv_normalization_error": 0.0030011534690856934
+    },
+    {
+      "case_id": "alpaca-047::C0",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0030864477157592773,
+      "kv_normalization_error": 0.0029131174087524414
+    },
+    {
+      "case_id": "alpaca-047::B0_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.003073573112487793,
+      "kv_normalization_error": 0.003019094467163086
+    },
+    {
+      "case_id": "alpaca-047::B0_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.003073573112487793,
+      "kv_normalization_error": 0.0026276111602783203
+    },
+    {
+      "case_id": "alpaca-047::B1_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0029296875,
+      "kv_normalization_error": 0.0027276277542114258
+    },
+    {
+      "case_id": "alpaca-047::B1_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0029296875,
+      "kv_normalization_error": 0.002619504928588867
+    },
+    {
+      "case_id": "alpaca-047::B2_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0030241012573242188,
+      "kv_normalization_error": 0.0028935670852661133
+    },
+    {
+      "case_id": "alpaca-047::B2_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": false,
+      "text_normalization_error": 0.0030241012573242188,
+      "kv_normalization_error": 0.002844572067260742
+    },
+    {
+      "case_id": "alpaca-047::N1_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.002959728240966797,
+      "kv_normalization_error": 0.002868175506591797
+    },
+    {
+      "case_id": "alpaca-047::N1_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.002959728240966797,
+      "kv_normalization_error": 0.0028104782104492188
+    },
+    {
+      "case_id": "alpaca-047::N2_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0030577778816223145,
+      "kv_normalization_error": 0.002919912338256836
+    },
+    {
+      "case_id": "alpaca-047::N2_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0030577778816223145,
+      "kv_normalization_error": 0.0029247403144836426
+    },
+    {
+      "case_id": "alpaca-156::C0",
+      "text_first_token_match": true,
+      "kv_first_token_match": false,
+      "text_normalization_error": 0.0030677318572998047,
+      "kv_normalization_error": 0.002649068832397461
+    },
+    {
+      "case_id": "alpaca-156::B0_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.003006577491760254,
+      "kv_normalization_error": 0.0027413368225097656
+    },
+    {
+      "case_id": "alpaca-156::B0_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0029296875,
+      "kv_normalization_error": 0.0027927160263061523
+    },
+    {
+      "case_id": "alpaca-156::B1_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0029474496841430664,
+      "kv_normalization_error": 0.0026564598083496094
+    },
+    {
+      "case_id": "alpaca-156::B1_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0029296875,
+      "kv_normalization_error": 0.0028363466262817383
+    },
+    {
+      "case_id": "alpaca-156::B2_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0029743313789367676,
+      "kv_normalization_error": 0.002793431282043457
+    },
+    {
+      "case_id": "alpaca-156::B2_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0029743313789367676,
+      "kv_normalization_error": 0.0027478933334350586
+    },
+    {
+      "case_id": "alpaca-156::N1_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0029375553131103516,
+      "kv_normalization_error": 0.0026133060455322266
+    },
+    {
+      "case_id": "alpaca-156::N1_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0029375553131103516,
+      "kv_normalization_error": 0.002742171287536621
+    },
+    {
+      "case_id": "alpaca-156::N2_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.003135204315185547,
+      "kv_normalization_error": 0.002949237823486328
+    },
+    {
+      "case_id": "alpaca-156::N2_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.003135204315185547,
+      "kv_normalization_error": 0.0026738643646240234
+    },
+    {
+      "case_id": "alpaca-128::C0",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0029449462890625,
+      "kv_normalization_error": 0.0028751492500305176
+    },
+    {
+      "case_id": "alpaca-128::B0_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0030670166015625,
+      "kv_normalization_error": 0.0027893781661987305
+    },
+    {
+      "case_id": "alpaca-128::B0_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0030670166015625,
+      "kv_normalization_error": 0.0029680728912353516
+    },
+    {
+      "case_id": "alpaca-128::B1_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0030670166015625,
+      "kv_normalization_error": 0.002902388572692871
+    },
+    {
+      "case_id": "alpaca-128::B1_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0030670166015625,
+      "kv_normalization_error": 0.0028835535049438477
+    },
+    {
+      "case_id": "alpaca-128::B2_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0033119916915893555,
+      "kv_normalization_error": 0.0028339624404907227
+    },
+    {
+      "case_id": "alpaca-128::B2_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0033119916915893555,
+      "kv_normalization_error": 0.0028336048126220703
+    },
+    {
+      "case_id": "alpaca-128::N1_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0030670166015625,
+      "kv_normalization_error": 0.0029394030570983887
+    },
+    {
+      "case_id": "alpaca-128::N1_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0030670166015625,
+      "kv_normalization_error": 0.0029916763305664062
+    },
+    {
+      "case_id": "alpaca-128::N2_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0030374526977539062,
+      "kv_normalization_error": 0.0027309656143188477
+    },
+    {
+      "case_id": "alpaca-128::N2_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0030374526977539062,
+      "kv_normalization_error": 0.002953052520751953
+    },
+    {
+      "case_id": "alpaca-066::C0",
+      "text_first_token_match": true,
+      "kv_first_token_match": false,
+      "text_normalization_error": 0.0030670166015625,
+      "kv_normalization_error": 0.0028165578842163086
+    },
+    {
+      "case_id": "alpaca-066::B0_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.00299072265625,
+      "kv_normalization_error": 0.002783536911010742
+    },
+    {
+      "case_id": "alpaca-066::B0_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.00299072265625,
+      "kv_normalization_error": 0.003013014793395996
+    },
+    {
+      "case_id": "alpaca-066::B1_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0030574798583984375,
+      "kv_normalization_error": 0.0027307868003845215
+    },
+    {
+      "case_id": "alpaca-066::B1_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0030574798583984375,
+      "kv_normalization_error": 0.002824068069458008
+    },
+    {
+      "case_id": "alpaca-066::B2_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.00299072265625,
+      "kv_normalization_error": 0.0026702880859375
+    },
+    {
+      "case_id": "alpaca-066::B2_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.00299072265625,
+      "kv_normalization_error": 0.0027025938034057617
+    },
+    {
+      "case_id": "alpaca-066::N1_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.00299072265625,
+      "kv_normalization_error": 0.0029811859130859375
+    },
+    {
+      "case_id": "alpaca-066::N1_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.003083944320678711,
+      "kv_normalization_error": 0.002813100814819336
+    },
+    {
+      "case_id": "alpaca-066::N2_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0030913352966308594,
+      "kv_normalization_error": 0.002950727939605713
+    },
+    {
+      "case_id": "alpaca-066::N2_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0030913352966308594,
+      "kv_normalization_error": 0.002920866012573242
+    },
+    {
+      "case_id": "alpaca-102::C0",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0030968785285949707,
+      "kv_normalization_error": 0.0030127763748168945
+    },
+    {
+      "case_id": "alpaca-102::B0_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.003121614456176758,
+      "kv_normalization_error": 0.0025451183319091797
+    },
+    {
+      "case_id": "alpaca-102::B0_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.003121614456176758,
+      "kv_normalization_error": 0.002668142318725586
+    },
+    {
+      "case_id": "alpaca-102::B1_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.003121614456176758,
+      "kv_normalization_error": 0.0029317140579223633
+    },
+    {
+      "case_id": "alpaca-102::B1_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.003121614456176758,
+      "kv_normalization_error": 0.0028717517852783203
+    },
+    {
+      "case_id": "alpaca-102::B2_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0032339096069335938,
+      "kv_normalization_error": 0.0027697086334228516
+    },
+    {
+      "case_id": "alpaca-102::B2_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0032339096069335938,
+      "kv_normalization_error": 0.0029371976852416992
+    },
+    {
+      "case_id": "alpaca-102::N1_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.003121614456176758,
+      "kv_normalization_error": 0.002807021141052246
+    },
+    {
+      "case_id": "alpaca-102::N1_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.003121614456176758,
+      "kv_normalization_error": 0.0027201175689697266
+    },
+    {
+      "case_id": "alpaca-102::N2_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0030966997146606445,
+      "kv_normalization_error": 0.0028083324432373047
+    },
+    {
+      "case_id": "alpaca-102::N2_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0030966997146606445,
+      "kv_normalization_error": 0.0028467178344726562
+    },
+    {
+      "case_id": "alpaca-085::C0",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.003031015396118164,
+      "kv_normalization_error": 0.0029456615447998047
+    },
+    {
+      "case_id": "alpaca-085::B0_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.00303804874420166,
+      "kv_normalization_error": 0.002604842185974121
+    },
+    {
+      "case_id": "alpaca-085::B0_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.00303804874420166,
+      "kv_normalization_error": 0.002716541290283203
+    },
+    {
+      "case_id": "alpaca-085::B1_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0029959678649902344,
+      "kv_normalization_error": 0.0027922391891479492
+    },
+    {
+      "case_id": "alpaca-085::B1_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0029358863830566406,
+      "kv_normalization_error": 0.003022313117980957
+    },
+    {
+      "case_id": "alpaca-085::B2_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0029358863830566406,
+      "kv_normalization_error": 0.002824246883392334
+    },
+    {
+      "case_id": "alpaca-085::B2_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.002980351448059082,
+      "kv_normalization_error": 0.0029380321502685547
+    },
+    {
+      "case_id": "alpaca-085::N1_A",
+      "text_first_token_match": false,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0029821395874023438,
+      "kv_normalization_error": 0.0028648972511291504
+    },
+    {
+      "case_id": "alpaca-085::N1_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0029821395874023438,
+      "kv_normalization_error": 0.002671360969543457
+    },
+    {
+      "case_id": "alpaca-085::N2_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0030782222747802734,
+      "kv_normalization_error": 0.0028096437454223633
+    },
+    {
+      "case_id": "alpaca-085::N2_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0030782222747802734,
+      "kv_normalization_error": 0.0027180910110473633
+    },
+    {
+      "case_id": "alpaca-201::C0",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.002996683120727539,
+      "kv_normalization_error": 0.002971172332763672
+    },
+    {
+      "case_id": "alpaca-201::B0_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.003017425537109375,
+      "kv_normalization_error": 0.0031316280364990234
+    },
+    {
+      "case_id": "alpaca-201::B0_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0029745101928710938,
+      "kv_normalization_error": 0.002696394920349121
+    },
+    {
+      "case_id": "alpaca-201::B1_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0030225515365600586,
+      "kv_normalization_error": 0.002924680709838867
+    },
+    {
+      "case_id": "alpaca-201::B1_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0029575228691101074,
+      "kv_normalization_error": 0.0028083324432373047
+    },
+    {
+      "case_id": "alpaca-201::B2_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0030670166015625,
+      "kv_normalization_error": 0.002903461456298828
+    },
+    {
+      "case_id": "alpaca-201::B2_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0030670166015625,
+      "kv_normalization_error": 0.002768576145172119
+    },
+    {
+      "case_id": "alpaca-201::N1_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0030775070190429688,
+      "kv_normalization_error": 0.0029561519622802734
+    },
+    {
+      "case_id": "alpaca-201::N1_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.003081977367401123,
+      "kv_normalization_error": 0.002759695053100586
+    },
+    {
+      "case_id": "alpaca-201::N2_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0030851364135742188,
+      "kv_normalization_error": 0.00274050235748291
+    },
+    {
+      "case_id": "alpaca-201::N2_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0030851364135742188,
+      "kv_normalization_error": 0.0029259920120239258
+    },
+    {
+      "case_id": "alpaca-121::C0",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.00299072265625,
+      "kv_normalization_error": 0.0028383731842041016
+    },
+    {
+      "case_id": "alpaca-121::B0_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0029296875,
+      "kv_normalization_error": 0.0027680397033691406
+    },
+    {
+      "case_id": "alpaca-121::B0_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0029296875,
+      "kv_normalization_error": 0.00309145450592041
+    },
+    {
+      "case_id": "alpaca-121::B1_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0029296875,
+      "kv_normalization_error": 0.002986907958984375
+    },
+    {
+      "case_id": "alpaca-121::B1_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.002950906753540039,
+      "kv_normalization_error": 0.0026879310607910156
+    },
+    {
+      "case_id": "alpaca-121::B2_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0030478239059448242,
+      "kv_normalization_error": 0.0028002262115478516
+    },
+    {
+      "case_id": "alpaca-121::B2_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0029904842376708984,
+      "kv_normalization_error": 0.0026837587356567383
+    },
+    {
+      "case_id": "alpaca-121::N1_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0030802488327026367,
+      "kv_normalization_error": 0.002871215343475342
+    },
+    {
+      "case_id": "alpaca-121::N1_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0030802488327026367,
+      "kv_normalization_error": 0.0028810501098632812
+    },
+    {
+      "case_id": "alpaca-121::N2_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0030149221420288086,
+      "kv_normalization_error": 0.002761363983154297
+    },
+    {
+      "case_id": "alpaca-121::N2_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0030149221420288086,
+      "kv_normalization_error": 0.0028864145278930664
+    },
+    {
+      "case_id": "alpaca-064::C0",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.003017425537109375,
+      "kv_normalization_error": 0.0027446746826171875
+    },
+    {
+      "case_id": "alpaca-064::B0_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.003343820571899414,
+      "kv_normalization_error": 0.0028210878372192383
+    },
+    {
+      "case_id": "alpaca-064::B0_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.003343820571899414,
+      "kv_normalization_error": 0.002752065658569336
+    },
+    {
+      "case_id": "alpaca-064::B1_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.003226041793823242,
+      "kv_normalization_error": 0.002792835235595703
+    },
+    {
+      "case_id": "alpaca-064::B1_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.003226041793823242,
+      "kv_normalization_error": 0.0030509233474731445
+    },
+    {
+      "case_id": "alpaca-064::B2_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0031311511993408203,
+      "kv_normalization_error": 0.002780914306640625
+    },
+    {
+      "case_id": "alpaca-064::B2_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0031311511993408203,
+      "kv_normalization_error": 0.002709031105041504
+    },
+    {
+      "case_id": "alpaca-064::N1_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.003226041793823242,
+      "kv_normalization_error": 0.003036022186279297
+    },
+    {
+      "case_id": "alpaca-064::N1_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.003226041793823242,
+      "kv_normalization_error": 0.0028485655784606934
+    },
+    {
+      "case_id": "alpaca-064::N2_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0033757686614990234,
+      "kv_normalization_error": 0.0028433799743652344
+    },
+    {
+      "case_id": "alpaca-064::N2_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0033757686614990234,
+      "kv_normalization_error": 0.0029940009117126465
+    },
+    {
+      "case_id": "alpaca-069::C0",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.00299072265625,
+      "kv_normalization_error": 0.002811431884765625
+    },
+    {
+      "case_id": "alpaca-069::B0_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.002947568893432617,
+      "kv_normalization_error": 0.002743959426879883
+    },
+    {
+      "case_id": "alpaca-069::B0_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.002919137477874756,
+      "kv_normalization_error": 0.002777993679046631
+    },
+    {
+      "case_id": "alpaca-069::B1_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0030193328857421875,
+      "kv_normalization_error": 0.0027463436126708984
+    },
+    {
+      "case_id": "alpaca-069::B1_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0030193328857421875,
+      "kv_normalization_error": 0.002724170684814453
+    },
+    {
+      "case_id": "alpaca-069::B2_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.002979278564453125,
+      "kv_normalization_error": 0.0026445388793945312
+    },
+    {
+      "case_id": "alpaca-069::B2_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.002979278564453125,
+      "kv_normalization_error": 0.0030192136764526367
+    },
+    {
+      "case_id": "alpaca-069::N1_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0030090808868408203,
+      "kv_normalization_error": 0.002732515335083008
+    },
+    {
+      "case_id": "alpaca-069::N1_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0030063390731811523,
+      "kv_normalization_error": 0.0026892423629760742
+    },
+    {
+      "case_id": "alpaca-069::N2_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0031251907348632812,
+      "kv_normalization_error": 0.0027753710746765137
+    },
+    {
+      "case_id": "alpaca-069::N2_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0031251907348632812,
+      "kv_normalization_error": 0.0028643012046813965
+    },
+    {
+      "case_id": "alpaca-164::C0",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0029757022857666016,
+      "kv_normalization_error": 0.002916574478149414
+    },
+    {
+      "case_id": "alpaca-164::B0_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0030188560485839844,
+      "kv_normalization_error": 0.0028541088104248047
+    },
+    {
+      "case_id": "alpaca-164::B0_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0030188560485839844,
+      "kv_normalization_error": 0.0029441118240356445
+    },
+    {
+      "case_id": "alpaca-164::B1_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0029370784759521484,
+      "kv_normalization_error": 0.0028476715087890625
+    },
+    {
+      "case_id": "alpaca-164::B1_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0029289722442626953,
+      "kv_normalization_error": 0.002893388271331787
+    },
+    {
+      "case_id": "alpaca-164::B2_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0032204389572143555,
+      "kv_normalization_error": 0.002705097198486328
+    },
+    {
+      "case_id": "alpaca-164::B2_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0032204389572143555,
+      "kv_normalization_error": 0.0027423501014709473
+    },
+    {
+      "case_id": "alpaca-164::N1_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0031057000160217285,
+      "kv_normalization_error": 0.0027437210083007812
+    },
+    {
+      "case_id": "alpaca-164::N1_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0031057000160217285,
+      "kv_normalization_error": 0.0027617216110229492
+    },
+    {
+      "case_id": "alpaca-164::N2_A",
+      "text_first_token_match": false,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.00308835506439209,
+      "kv_normalization_error": 0.0028921961784362793
+    },
+    {
+      "case_id": "alpaca-164::N2_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0030078887939453125,
+      "kv_normalization_error": 0.002796769142150879
+    },
+    {
+      "case_id": "alpaca-009::C0",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.003013134002685547,
+      "kv_normalization_error": 0.002803206443786621
+    },
+    {
+      "case_id": "alpaca-009::B0_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0030132532119750977,
+      "kv_normalization_error": 0.0030088424682617188
+    },
+    {
+      "case_id": "alpaca-009::B0_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.003030836582183838,
+      "kv_normalization_error": 0.0028978586196899414
+    },
+    {
+      "case_id": "alpaca-009::B1_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.003020048141479492,
+      "kv_normalization_error": 0.0028505325317382812
+    },
+    {
+      "case_id": "alpaca-009::B1_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.003020048141479492,
+      "kv_normalization_error": 0.0028377771377563477
+    },
+    {
+      "case_id": "alpaca-009::B2_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.003013134002685547,
+      "kv_normalization_error": 0.0028725266456604004
+    },
+    {
+      "case_id": "alpaca-009::B2_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.003013134002685547,
+      "kv_normalization_error": 0.002564847469329834
+    },
+    {
+      "case_id": "alpaca-009::N1_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0030132532119750977,
+      "kv_normalization_error": 0.0025953054428100586
+    },
+    {
+      "case_id": "alpaca-009::N1_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0030132532119750977,
+      "kv_normalization_error": 0.0027332305908203125
+    },
+    {
+      "case_id": "alpaca-009::N2_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0030913352966308594,
+      "kv_normalization_error": 0.0027425289154052734
+    },
+    {
+      "case_id": "alpaca-009::N2_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0030913352966308594,
+      "kv_normalization_error": 0.0025945305824279785
+    },
+    {
+      "case_id": "alpaca-012::C0",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0031845569610595703,
+      "kv_normalization_error": 0.002672553062438965
+    },
+    {
+      "case_id": "alpaca-012::B0_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0029703378677368164,
+      "kv_normalization_error": 0.002794206142425537
+    },
+    {
+      "case_id": "alpaca-012::B0_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0029449462890625,
+      "kv_normalization_error": 0.00284731388092041
+    },
+    {
+      "case_id": "alpaca-012::B1_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0029709339141845703,
+      "kv_normalization_error": 0.002935469150543213
+    },
+    {
+      "case_id": "alpaca-012::B1_B",
+      "text_first_token_match": false,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.002936840057373047,
+      "kv_normalization_error": 0.0029332637786865234
+    },
+    {
+      "case_id": "alpaca-012::B2_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0030670166015625,
+      "kv_normalization_error": 0.0027933120727539062
+    },
+    {
+      "case_id": "alpaca-012::B2_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0030670166015625,
+      "kv_normalization_error": 0.002673506736755371
+    },
+    {
+      "case_id": "alpaca-012::N1_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.00305938720703125,
+      "kv_normalization_error": 0.0029010772705078125
+    },
+    {
+      "case_id": "alpaca-012::N1_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.00305938720703125,
+      "kv_normalization_error": 0.002735614776611328
+    },
+    {
+      "case_id": "alpaca-012::N2_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0030704736709594727,
+      "kv_normalization_error": 0.003016233444213867
+    },
+    {
+      "case_id": "alpaca-012::N2_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0030825138092041016,
+      "kv_normalization_error": 0.0027847886085510254
+    },
+    {
+      "case_id": "alpaca-038::C0",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0029022693634033203,
+      "kv_normalization_error": 0.0028351545333862305
+    },
+    {
+      "case_id": "alpaca-038::B0_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0030670166015625,
+      "kv_normalization_error": 0.002642333507537842
+    },
+    {
+      "case_id": "alpaca-038::B0_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0030670166015625,
+      "kv_normalization_error": 0.0028967857360839844
+    },
+    {
+      "case_id": "alpaca-038::B1_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0030670166015625,
+      "kv_normalization_error": 0.002837657928466797
+    },
+    {
+      "case_id": "alpaca-038::B1_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0030841827392578125,
+      "kv_normalization_error": 0.002897500991821289
+    },
+    {
+      "case_id": "alpaca-038::B2_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0029296875,
+      "kv_normalization_error": 0.002857685089111328
+    },
+    {
+      "case_id": "alpaca-038::B2_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0029296875,
+      "kv_normalization_error": 0.002710700035095215
+    },
+    {
+      "case_id": "alpaca-038::N1_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0030670166015625,
+      "kv_normalization_error": 0.002912759780883789
+    },
+    {
+      "case_id": "alpaca-038::N1_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0030670166015625,
+      "kv_normalization_error": 0.0028314590454101562
+    },
+    {
+      "case_id": "alpaca-038::N2_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0031800270080566406,
+      "kv_normalization_error": 0.0026438236236572266
+    },
+    {
+      "case_id": "alpaca-038::N2_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0031800270080566406,
+      "kv_normalization_error": 0.0027151107788085938
+    },
+    {
+      "case_id": "alpaca-180::C0",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.00299072265625,
+      "kv_normalization_error": 0.0028880834579467773
+    },
+    {
+      "case_id": "alpaca-180::B0_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0029296875,
+      "kv_normalization_error": 0.0030711889266967773
+    },
+    {
+      "case_id": "alpaca-180::B0_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0030558109283447266,
+      "kv_normalization_error": 0.0029265880584716797
+    },
+    {
+      "case_id": "alpaca-180::B1_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0029296875,
+      "kv_normalization_error": 0.0027785301208496094
+    },
+    {
+      "case_id": "alpaca-180::B1_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0029296875,
+      "kv_normalization_error": 0.0028984546661376953
+    },
+    {
+      "case_id": "alpaca-180::B2_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0030150413513183594,
+      "kv_normalization_error": 0.0027234554290771484
+    },
+    {
+      "case_id": "alpaca-180::B2_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0030150413513183594,
+      "kv_normalization_error": 0.002865433692932129
+    },
+    {
+      "case_id": "alpaca-180::N1_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.003052949905395508,
+      "kv_normalization_error": 0.0029578208923339844
+    },
+    {
+      "case_id": "alpaca-180::N1_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0029947757720947266,
+      "kv_normalization_error": 0.00266343355178833
+    },
+    {
+      "case_id": "alpaca-180::N2_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0030078887939453125,
+      "kv_normalization_error": 0.0028504133224487305
+    },
+    {
+      "case_id": "alpaca-180::N2_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0030078887939453125,
+      "kv_normalization_error": 0.0027447938919067383
+    },
+    {
+      "case_id": "alpaca-052::C0",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0029190778732299805,
+      "kv_normalization_error": 0.0027944445610046387
+    },
+    {
+      "case_id": "alpaca-052::B0_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0031158924102783203,
+      "kv_normalization_error": 0.002808690071105957
+    },
+    {
+      "case_id": "alpaca-052::B0_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0031337738037109375,
+      "kv_normalization_error": 0.002625703811645508
+    },
+    {
+      "case_id": "alpaca-052::B1_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.003300964832305908,
+      "kv_normalization_error": 0.0027632713317871094
+    },
+    {
+      "case_id": "alpaca-052::B1_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.003300964832305908,
+      "kv_normalization_error": 0.002761363983154297
+    },
+    {
+      "case_id": "alpaca-052::B2_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.00299072265625,
+      "kv_normalization_error": 0.0026738643646240234
+    },
+    {
+      "case_id": "alpaca-052::B2_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.002991914749145508,
+      "kv_normalization_error": 0.0026793479919433594
+    },
+    {
+      "case_id": "alpaca-052::N1_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.003065645694732666,
+      "kv_normalization_error": 0.0029624104499816895
+    },
+    {
+      "case_id": "alpaca-052::N1_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.003065645694732666,
+      "kv_normalization_error": 0.0028914809226989746
+    },
+    {
+      "case_id": "alpaca-052::N2_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.003082275390625,
+      "kv_normalization_error": 0.0028132200241088867
+    },
+    {
+      "case_id": "alpaca-052::N2_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.003082275390625,
+      "kv_normalization_error": 0.002974867820739746
+    },
+    {
+      "case_id": "alpaca-175::C0",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.003017425537109375,
+      "kv_normalization_error": 0.0027141571044921875
+    },
+    {
+      "case_id": "alpaca-175::B0_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.003174304962158203,
+      "kv_normalization_error": 0.0026724934577941895
+    },
+    {
+      "case_id": "alpaca-175::B0_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.003174304962158203,
+      "kv_normalization_error": 0.002865910530090332
+    },
+    {
+      "case_id": "alpaca-175::B1_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.003093719482421875,
+      "kv_normalization_error": 0.0027904510498046875
+    },
+    {
+      "case_id": "alpaca-175::B1_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0029296875,
+      "kv_normalization_error": 0.0030405521392822266
+    },
+    {
+      "case_id": "alpaca-175::B2_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.003039717674255371,
+      "kv_normalization_error": 0.00294649600982666
+    },
+    {
+      "case_id": "alpaca-175::B2_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.003039717674255371,
+      "kv_normalization_error": 0.0028963088989257812
+    },
+    {
+      "case_id": "alpaca-175::N1_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0030357837677001953,
+      "kv_normalization_error": 0.002768218517303467
+    },
+    {
+      "case_id": "alpaca-175::N1_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0030357837677001953,
+      "kv_normalization_error": 0.0027875304222106934
+    },
+    {
+      "case_id": "alpaca-175::N2_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": false,
+      "text_normalization_error": 0.0031738877296447754,
+      "kv_normalization_error": 0.0027637481689453125
+    },
+    {
+      "case_id": "alpaca-175::N2_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": false,
+      "text_normalization_error": 0.0031738877296447754,
+      "kv_normalization_error": 0.002716541290283203
+    },
+    {
+      "case_id": "alpaca-101::C0",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.00299072265625,
+      "kv_normalization_error": 0.0028848648071289062
+    },
+    {
+      "case_id": "alpaca-101::B0_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0031175613403320312,
+      "kv_normalization_error": 0.0027899742126464844
+    },
+    {
+      "case_id": "alpaca-101::B0_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0031175613403320312,
+      "kv_normalization_error": 0.002685070037841797
+    },
+    {
+      "case_id": "alpaca-101::B1_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0030193328857421875,
+      "kv_normalization_error": 0.002894878387451172
+    },
+    {
+      "case_id": "alpaca-101::B1_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0030193328857421875,
+      "kv_normalization_error": 0.0028672218322753906
+    },
+    {
+      "case_id": "alpaca-101::B2_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.002979278564453125,
+      "kv_normalization_error": 0.0026203393936157227
+    },
+    {
+      "case_id": "alpaca-101::B2_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0030345916748046875,
+      "kv_normalization_error": 0.0027962923049926758
+    },
+    {
+      "case_id": "alpaca-101::N1_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0030536651611328125,
+      "kv_normalization_error": 0.0026292800903320312
+    },
+    {
+      "case_id": "alpaca-101::N1_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0030536651611328125,
+      "kv_normalization_error": 0.002688169479370117
+    },
+    {
+      "case_id": "alpaca-101::N2_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0032542943954467773,
+      "kv_normalization_error": 0.00309145450592041
+    },
+    {
+      "case_id": "alpaca-101::N2_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.00322115421295166,
+      "kv_normalization_error": 0.002630472183227539
+    },
+    {
+      "case_id": "alpaca-077::C0",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.003016948699951172,
+      "kv_normalization_error": 0.0028024911880493164
+    },
+    {
+      "case_id": "alpaca-077::B0_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0029622316360473633,
+      "kv_normalization_error": 0.0029441118240356445
+    },
+    {
+      "case_id": "alpaca-077::B0_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0029622316360473633,
+      "kv_normalization_error": 0.002933800220489502
+    },
+    {
+      "case_id": "alpaca-077::B1_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0030835866928100586,
+      "kv_normalization_error": 0.0026875734329223633
+    },
+    {
+      "case_id": "alpaca-077::B1_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0030835866928100586,
+      "kv_normalization_error": 0.002762317657470703
+    },
+    {
+      "case_id": "alpaca-077::B2_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0029421448707580566,
+      "kv_normalization_error": 0.002812623977661133
+    },
+    {
+      "case_id": "alpaca-077::B2_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0029421448707580566,
+      "kv_normalization_error": 0.0027063488960266113
+    },
+    {
+      "case_id": "alpaca-077::N1_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.002997875213623047,
+      "kv_normalization_error": 0.0025304555892944336
+    },
+    {
+      "case_id": "alpaca-077::N1_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.002997875213623047,
+      "kv_normalization_error": 0.0027552247047424316
+    },
+    {
+      "case_id": "alpaca-077::N2_A",
+      "text_first_token_match": false,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.003082275390625,
+      "kv_normalization_error": 0.0028274059295654297
+    },
+    {
+      "case_id": "alpaca-077::N2_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.003082275390625,
+      "kv_normalization_error": 0.002601921558380127
+    },
+    {
+      "case_id": "alpaca-132::C0",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.00299072265625,
+      "kv_normalization_error": 0.002667546272277832
+    },
+    {
+      "case_id": "alpaca-132::B0_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0031235218048095703,
+      "kv_normalization_error": 0.0029124021530151367
+    },
+    {
+      "case_id": "alpaca-132::B0_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0031235218048095703,
+      "kv_normalization_error": 0.0026369690895080566
+    },
+    {
+      "case_id": "alpaca-132::B1_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0029462575912475586,
+      "kv_normalization_error": 0.00295335054397583
+    },
+    {
+      "case_id": "alpaca-132::B1_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0029462575912475586,
+      "kv_normalization_error": 0.002905726432800293
+    },
+    {
+      "case_id": "alpaca-132::B2_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0029294490814208984,
+      "kv_normalization_error": 0.0028902292251586914
+    },
+    {
+      "case_id": "alpaca-132::B2_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.002991914749145508,
+      "kv_normalization_error": 0.0027480125427246094
+    },
+    {
+      "case_id": "alpaca-132::N1_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0029462575912475586,
+      "kv_normalization_error": 0.003170788288116455
+    },
+    {
+      "case_id": "alpaca-132::N1_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0029462575912475586,
+      "kv_normalization_error": 0.002766132354736328
+    },
+    {
+      "case_id": "alpaca-132::N2_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0030078887939453125,
+      "kv_normalization_error": 0.0027430057525634766
+    },
+    {
+      "case_id": "alpaca-132::N2_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0030078887939453125,
+      "kv_normalization_error": 0.0028516650199890137
+    },
+    {
+      "case_id": "alpaca-078::C0",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.003101825714111328,
+      "kv_normalization_error": 0.0029360055923461914
+    },
+    {
+      "case_id": "alpaca-078::B0_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.003101825714111328,
+      "kv_normalization_error": 0.0026938915252685547
+    },
+    {
+      "case_id": "alpaca-078::B0_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.003101825714111328,
+      "kv_normalization_error": 0.002750873565673828
+    },
+    {
+      "case_id": "alpaca-078::B1_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0029944181442260742,
+      "kv_normalization_error": 0.002657175064086914
+    },
+    {
+      "case_id": "alpaca-078::B1_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0029944181442260742,
+      "kv_normalization_error": 0.002707362174987793
+    },
+    {
+      "case_id": "alpaca-078::B2_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0030618906021118164,
+      "kv_normalization_error": 0.0028244853019714355
+    },
+    {
+      "case_id": "alpaca-078::B2_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0030618906021118164,
+      "kv_normalization_error": 0.0027925968170166016
+    },
+    {
+      "case_id": "alpaca-078::N1_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0031147003173828125,
+      "kv_normalization_error": 0.002811908721923828
+    },
+    {
+      "case_id": "alpaca-078::N1_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0031147003173828125,
+      "kv_normalization_error": 0.0028908848762512207
+    },
+    {
+      "case_id": "alpaca-078::N2_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.003082275390625,
+      "kv_normalization_error": 0.002915680408477783
+    },
+    {
+      "case_id": "alpaca-078::N2_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.003082275390625,
+      "kv_normalization_error": 0.0027452707290649414
+    },
+    {
+      "case_id": "alpaca-203::C0",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0029296875,
+      "kv_normalization_error": 0.0030118823051452637
+    },
+    {
+      "case_id": "alpaca-203::B0_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.00299072265625,
+      "kv_normalization_error": 0.0026781558990478516
+    },
+    {
+      "case_id": "alpaca-203::B0_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.00299072265625,
+      "kv_normalization_error": 0.002764582633972168
+    },
+    {
+      "case_id": "alpaca-203::B1_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.002975165843963623,
+      "kv_normalization_error": 0.0029903650283813477
+    },
+    {
+      "case_id": "alpaca-203::B1_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.002918839454650879,
+      "kv_normalization_error": 0.0029642581939697266
+    },
+    {
+      "case_id": "alpaca-203::B2_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0029296875,
+      "kv_normalization_error": 0.0028790831565856934
+    },
+    {
+      "case_id": "alpaca-203::B2_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0029296875,
+      "kv_normalization_error": 0.0027071237564086914
+    },
+    {
+      "case_id": "alpaca-203::N1_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": false,
+      "text_normalization_error": 0.002943098545074463,
+      "kv_normalization_error": 0.0027431249618530273
+    },
+    {
+      "case_id": "alpaca-203::N1_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": false,
+      "text_normalization_error": 0.002895355224609375,
+      "kv_normalization_error": 0.0027403831481933594
+    },
+    {
+      "case_id": "alpaca-203::N2_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0032238364219665527,
+      "kv_normalization_error": 0.002921462059020996
+    },
+    {
+      "case_id": "alpaca-203::N2_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0032238364219665527,
+      "kv_normalization_error": 0.0027734041213989258
+    },
+    {
+      "case_id": "alpaca-089::C0",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0031005144119262695,
+      "kv_normalization_error": 0.0028716325759887695
+    },
+    {
+      "case_id": "alpaca-089::B0_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0029418468475341797,
+      "kv_normalization_error": 0.0028101205825805664
+    },
+    {
+      "case_id": "alpaca-089::B0_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.002978801727294922,
+      "kv_normalization_error": 0.0028290748596191406
+    },
+    {
+      "case_id": "alpaca-089::B1_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0029449462890625,
+      "kv_normalization_error": 0.002917170524597168
+    },
+    {
+      "case_id": "alpaca-089::B1_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0029449462890625,
+      "kv_normalization_error": 0.002787947654724121
+    },
+    {
+      "case_id": "alpaca-089::B2_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0030670166015625,
+      "kv_normalization_error": 0.0029059648513793945
+    },
+    {
+      "case_id": "alpaca-089::B2_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0030670166015625,
+      "kv_normalization_error": 0.002744436264038086
+    },
+    {
+      "case_id": "alpaca-089::N1_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0030025839805603027,
+      "kv_normalization_error": 0.0028259754180908203
+    },
+    {
+      "case_id": "alpaca-089::N1_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0030025839805603027,
+      "kv_normalization_error": 0.0028450489044189453
+    },
+    {
+      "case_id": "alpaca-089::N2_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.003132939338684082,
+      "kv_normalization_error": 0.0027894973754882812
+    },
+    {
+      "case_id": "alpaca-089::N2_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.003132939338684082,
+      "kv_normalization_error": 0.0027390718460083008
+    },
+    {
+      "case_id": "alpaca-016::C0",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.00299072265625,
+      "kv_normalization_error": 0.00302886962890625
+    },
+    {
+      "case_id": "alpaca-016::B0_A",
+      "text_first_token_match": false,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.003095269203186035,
+      "kv_normalization_error": 0.0027698278427124023
+    },
+    {
+      "case_id": "alpaca-016::B0_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.003095269203186035,
+      "kv_normalization_error": 0.00273740291595459
+    },
+    {
+      "case_id": "alpaca-016::B1_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.00299072265625,
+      "kv_normalization_error": 0.002715885639190674
+    },
+    {
+      "case_id": "alpaca-016::B1_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.00299072265625,
+      "kv_normalization_error": 0.0029543638229370117
+    },
+    {
+      "case_id": "alpaca-016::B2_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.002960205078125,
+      "kv_normalization_error": 0.002810239791870117
+    },
+    {
+      "case_id": "alpaca-016::B2_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0029942989349365234,
+      "kv_normalization_error": 0.002641141414642334
+    },
+    {
+      "case_id": "alpaca-016::N1_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0030313730239868164,
+      "kv_normalization_error": 0.0028133392333984375
+    },
+    {
+      "case_id": "alpaca-016::N1_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0030313730239868164,
+      "kv_normalization_error": 0.0028160810470581055
+    },
+    {
+      "case_id": "alpaca-016::N2_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0030913352966308594,
+      "kv_normalization_error": 0.0027598142623901367
+    },
+    {
+      "case_id": "alpaca-016::N2_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0030913352966308594,
+      "kv_normalization_error": 0.0028703808784484863
+    },
+    {
+      "case_id": "alpaca-177::C0",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.002986729145050049,
+      "kv_normalization_error": 0.002801179885864258
+    },
+    {
+      "case_id": "alpaca-177::B0_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0030633211135864258,
+      "kv_normalization_error": 0.002843618392944336
+    },
+    {
+      "case_id": "alpaca-177::B0_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0031805038452148438,
+      "kv_normalization_error": 0.0027189254760742188
+    },
+    {
+      "case_id": "alpaca-177::B1_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.002979278564453125,
+      "kv_normalization_error": 0.0027025938034057617
+    },
+    {
+      "case_id": "alpaca-177::B1_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.002979278564453125,
+      "kv_normalization_error": 0.0028510093688964844
+    },
+    {
+      "case_id": "alpaca-177::B2_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0030670166015625,
+      "kv_normalization_error": 0.0027083158493041992
+    },
+    {
+      "case_id": "alpaca-177::B2_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0030670166015625,
+      "kv_normalization_error": 0.002886533737182617
+    },
+    {
+      "case_id": "alpaca-177::N1_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0029108524322509766,
+      "kv_normalization_error": 0.0025398731231689453
+    },
+    {
+      "case_id": "alpaca-177::N1_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0029108524322509766,
+      "kv_normalization_error": 0.002781987190246582
+    },
+    {
+      "case_id": "alpaca-177::N2_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0030078887939453125,
+      "kv_normalization_error": 0.0027670860290527344
+    },
+    {
+      "case_id": "alpaca-177::N2_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0030078887939453125,
+      "kv_normalization_error": 0.0029144287109375
+    },
+    {
+      "case_id": "alpaca-176::C0",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0030670166015625,
+      "kv_normalization_error": 0.0027551651000976562
+    },
+    {
+      "case_id": "alpaca-176::B0_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0030891895294189453,
+      "kv_normalization_error": 0.0029274821281433105
+    },
+    {
+      "case_id": "alpaca-176::B0_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0030891895294189453,
+      "kv_normalization_error": 0.0028645992279052734
+    },
+    {
+      "case_id": "alpaca-176::B1_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.003089308738708496,
+      "kv_normalization_error": 0.002587437629699707
+    },
+    {
+      "case_id": "alpaca-176::B1_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.003089308738708496,
+      "kv_normalization_error": 0.0028704404830932617
+    },
+    {
+      "case_id": "alpaca-176::B2_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0030891895294189453,
+      "kv_normalization_error": 0.0028198957443237305
+    },
+    {
+      "case_id": "alpaca-176::B2_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0030891895294189453,
+      "kv_normalization_error": 0.0028791427612304688
+    },
+    {
+      "case_id": "alpaca-176::N1_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0031293630599975586,
+      "kv_normalization_error": 0.0028362274169921875
+    },
+    {
+      "case_id": "alpaca-176::N1_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0030891895294189453,
+      "kv_normalization_error": 0.002954721450805664
+    },
+    {
+      "case_id": "alpaca-176::N2_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0030913352966308594,
+      "kv_normalization_error": 0.002897024154663086
+    },
+    {
+      "case_id": "alpaca-176::N2_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0030913352966308594,
+      "kv_normalization_error": 0.0027781128883361816
+    },
+    {
+      "case_id": "alpaca-000::C0",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0030670166015625,
+      "kv_normalization_error": 0.002708137035369873
+    },
+    {
+      "case_id": "alpaca-000::B0_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.00299072265625,
+      "kv_normalization_error": 0.0029125213623046875
+    },
+    {
+      "case_id": "alpaca-000::B0_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.00299072265625,
+      "kv_normalization_error": 0.002894878387451172
+    },
+    {
+      "case_id": "alpaca-000::B1_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.00299072265625,
+      "kv_normalization_error": 0.0030022859573364258
+    },
+    {
+      "case_id": "alpaca-000::B1_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.00299072265625,
+      "kv_normalization_error": 0.002989530563354492
+    },
+    {
+      "case_id": "alpaca-000::B2_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.00299072265625,
+      "kv_normalization_error": 0.0026965737342834473
+    },
+    {
+      "case_id": "alpaca-000::B2_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.003071904182434082,
+      "kv_normalization_error": 0.002701282501220703
+    },
+    {
+      "case_id": "alpaca-000::N1_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.00299072265625,
+      "kv_normalization_error": 0.002753615379333496
+    },
+    {
+      "case_id": "alpaca-000::N1_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.00299072265625,
+      "kv_normalization_error": 0.002804875373840332
+    },
+    {
+      "case_id": "alpaca-000::N2_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0030913352966308594,
+      "kv_normalization_error": 0.0029458999633789062
+    },
+    {
+      "case_id": "alpaca-000::N2_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0030913352966308594,
+      "kv_normalization_error": 0.002832353115081787
+    },
+    {
+      "case_id": "alpaca-112::C0",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.00304567813873291,
+      "kv_normalization_error": 0.0028568506240844727
+    },
+    {
+      "case_id": "alpaca-112::B0_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.002996087074279785,
+      "kv_normalization_error": 0.0029556751251220703
+    },
+    {
+      "case_id": "alpaca-112::B0_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0031408071517944336,
+      "kv_normalization_error": 0.0027385950088500977
+    },
+    {
+      "case_id": "alpaca-112::B1_A",
+      "text_first_token_match": false,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0030535459518432617,
+      "kv_normalization_error": 0.0028047561645507812
+    },
+    {
+      "case_id": "alpaca-112::B1_B",
+      "text_first_token_match": false,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0029296875,
+      "kv_normalization_error": 0.002826690673828125
+    },
+    {
+      "case_id": "alpaca-112::B2_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0029449462890625,
+      "kv_normalization_error": 0.0027059316635131836
+    },
+    {
+      "case_id": "alpaca-112::B2_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0029670000076293945,
+      "kv_normalization_error": 0.0027178525924682617
+    },
+    {
+      "case_id": "alpaca-112::N1_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0029892921447753906,
+      "kv_normalization_error": 0.002832174301147461
+    },
+    {
+      "case_id": "alpaca-112::N1_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.00302886962890625,
+      "kv_normalization_error": 0.0027267932891845703
+    },
+    {
+      "case_id": "alpaca-112::N2_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0030885934829711914,
+      "kv_normalization_error": 0.0030416250228881836
+    },
+    {
+      "case_id": "alpaca-112::N2_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0030885934829711914,
+      "kv_normalization_error": 0.002647995948791504
+    },
+    {
+      "case_id": "alpaca-010::C0",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.00299072265625,
+      "kv_normalization_error": 0.0028041601181030273
+    },
+    {
+      "case_id": "alpaca-010::B0_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.003206610679626465,
+      "kv_normalization_error": 0.0026382803916931152
+    },
+    {
+      "case_id": "alpaca-010::B0_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.003206610679626465,
+      "kv_normalization_error": 0.002579331398010254
+    },
+    {
+      "case_id": "alpaca-010::B1_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0029875636100769043,
+      "kv_normalization_error": 0.002851128578186035
+    },
+    {
+      "case_id": "alpaca-010::B1_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0029875636100769043,
+      "kv_normalization_error": 0.002580404281616211
+    },
+    {
+      "case_id": "alpaca-010::B2_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0029675960540771484,
+      "kv_normalization_error": 0.0029054880142211914
+    },
+    {
+      "case_id": "alpaca-010::B2_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0029675960540771484,
+      "kv_normalization_error": 0.0028039216995239258
+    },
+    {
+      "case_id": "alpaca-010::N1_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.002960205078125,
+      "kv_normalization_error": 0.002831697463989258
+    },
+    {
+      "case_id": "alpaca-010::N1_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.002960205078125,
+      "kv_normalization_error": 0.0028395652770996094
+    },
+    {
+      "case_id": "alpaca-010::N2_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0030913352966308594,
+      "kv_normalization_error": 0.002791166305541992
+    },
+    {
+      "case_id": "alpaca-010::N2_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0030913352966308594,
+      "kv_normalization_error": 0.0030031204223632812
+    },
+    {
+      "case_id": "alpaca-100::C0",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.003030538558959961,
+      "kv_normalization_error": 0.002879619598388672
+    },
+    {
+      "case_id": "alpaca-100::B0_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.002997756004333496,
+      "kv_normalization_error": 0.0027294158935546875
+    },
+    {
+      "case_id": "alpaca-100::B0_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.002997756004333496,
+      "kv_normalization_error": 0.0028579235076904297
+    },
+    {
+      "case_id": "alpaca-100::B1_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0029916763305664062,
+      "kv_normalization_error": 0.0027647018432617188
+    },
+    {
+      "case_id": "alpaca-100::B1_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0029916763305664062,
+      "kv_normalization_error": 0.0027267932891845703
+    },
+    {
+      "case_id": "alpaca-100::B2_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.002924501895904541,
+      "kv_normalization_error": 0.0027004480361938477
+    },
+    {
+      "case_id": "alpaca-100::B2_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.002924501895904541,
+      "kv_normalization_error": 0.0028486251831054688
+    },
+    {
+      "case_id": "alpaca-100::N1_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0030444860458374023,
+      "kv_normalization_error": 0.002955198287963867
+    },
+    {
+      "case_id": "alpaca-100::N1_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.002986907958984375,
+      "kv_normalization_error": 0.0027076005935668945
+    },
+    {
+      "case_id": "alpaca-100::N2_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0030078887939453125,
+      "kv_normalization_error": 0.002775430679321289
+    },
+    {
+      "case_id": "alpaca-100::N2_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0030078887939453125,
+      "kv_normalization_error": 0.002820253372192383
+    },
+    {
+      "case_id": "alpaca-134::C0",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0029296875,
+      "kv_normalization_error": 0.0028440356254577637
+    },
+    {
+      "case_id": "alpaca-134::B0_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.00299072265625,
+      "kv_normalization_error": 0.002828240394592285
+    },
+    {
+      "case_id": "alpaca-134::B0_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.00299072265625,
+      "kv_normalization_error": 0.0028986334800720215
+    },
+    {
+      "case_id": "alpaca-134::B1_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.00299072265625,
+      "kv_normalization_error": 0.0027511119842529297
+    },
+    {
+      "case_id": "alpaca-134::B1_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.00299072265625,
+      "kv_normalization_error": 0.002856135368347168
+    },
+    {
+      "case_id": "alpaca-134::B2_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0029296875,
+      "kv_normalization_error": 0.0028165578842163086
+    },
+    {
+      "case_id": "alpaca-134::B2_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0029296875,
+      "kv_normalization_error": 0.0027049779891967773
+    },
+    {
+      "case_id": "alpaca-134::N1_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.00299072265625,
+      "kv_normalization_error": 0.0029153823852539062
+    },
+    {
+      "case_id": "alpaca-134::N1_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.00299072265625,
+      "kv_normalization_error": 0.0027360916137695312
+    },
+    {
+      "case_id": "alpaca-134::N2_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0029296875,
+      "kv_normalization_error": 0.0026900768280029297
+    },
+    {
+      "case_id": "alpaca-134::N2_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0029296875,
+      "kv_normalization_error": 0.002763032913208008
+    },
+    {
+      "case_id": "alpaca-113::C0",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0029296875,
+      "kv_normalization_error": 0.0028743743896484375
+    },
+    {
+      "case_id": "alpaca-113::B0_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.00299072265625,
+      "kv_normalization_error": 0.0027265548706054688
+    },
+    {
+      "case_id": "alpaca-113::B0_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.00299072265625,
+      "kv_normalization_error": 0.0028438568115234375
+    },
+    {
+      "case_id": "alpaca-113::B1_A",
+      "text_first_token_match": false,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0029908418655395508,
+      "kv_normalization_error": 0.002859830856323242
+    },
+    {
+      "case_id": "alpaca-113::B1_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.003055572509765625,
+      "kv_normalization_error": 0.002910017967224121
+    },
+    {
+      "case_id": "alpaca-113::B2_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.003052949905395508,
+      "kv_normalization_error": 0.002812981605529785
+    },
+    {
+      "case_id": "alpaca-113::B2_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.003052949905395508,
+      "kv_normalization_error": 0.0027500391006469727
+    },
+    {
+      "case_id": "alpaca-113::N1_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0030815601348876953,
+      "kv_normalization_error": 0.0027043819427490234
+    },
+    {
+      "case_id": "alpaca-113::N1_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.002955317497253418,
+      "kv_normalization_error": 0.002995133399963379
+    },
+    {
+      "case_id": "alpaca-113::N2_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0031244754791259766,
+      "kv_normalization_error": 0.0028690099716186523
+    },
+    {
+      "case_id": "alpaca-113::N2_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0031244754791259766,
+      "kv_normalization_error": 0.0028052926063537598
+    },
+    {
+      "case_id": "alpaca-186::C0",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0030399560928344727,
+      "kv_normalization_error": 0.0027352571487426758
+    },
+    {
+      "case_id": "alpaca-186::B0_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.00292813777923584,
+      "kv_normalization_error": 0.002684473991394043
+    },
+    {
+      "case_id": "alpaca-186::B0_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.002910614013671875,
+      "kv_normalization_error": 0.0029163360595703125
+    },
+    {
+      "case_id": "alpaca-186::B1_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.003034830093383789,
+      "kv_normalization_error": 0.0027769804000854492
+    },
+    {
+      "case_id": "alpaca-186::B1_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.003034830093383789,
+      "kv_normalization_error": 0.0027559995651245117
+    },
+    {
+      "case_id": "alpaca-186::B2_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0029981136322021484,
+      "kv_normalization_error": 0.0026932954788208008
+    },
+    {
+      "case_id": "alpaca-186::B2_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0029981136322021484,
+      "kv_normalization_error": 0.0030516386032104492
+    },
+    {
+      "case_id": "alpaca-186::N1_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0029165148735046387,
+      "kv_normalization_error": 0.0027512311935424805
+    },
+    {
+      "case_id": "alpaca-186::N1_B",
+      "text_first_token_match": false,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0029165148735046387,
+      "kv_normalization_error": 0.0027837753295898438
+    },
+    {
+      "case_id": "alpaca-186::N2_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": false,
+      "text_normalization_error": 0.0029296875,
+      "kv_normalization_error": 0.0026355385780334473
+    },
+    {
+      "case_id": "alpaca-186::N2_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": false,
+      "text_normalization_error": 0.0029296875,
+      "kv_normalization_error": 0.003012418746948242
+    },
+    {
+      "case_id": "alpaca-106::C0",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.00299072265625,
+      "kv_normalization_error": 0.0027313232421875
+    },
+    {
+      "case_id": "alpaca-106::B0_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0029393434524536133,
+      "kv_normalization_error": 0.0029134154319763184
+    },
+    {
+      "case_id": "alpaca-106::B0_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0029965639114379883,
+      "kv_normalization_error": 0.0029681921005249023
+    },
+    {
+      "case_id": "alpaca-106::B1_A",
+      "text_first_token_match": false,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0030193328857421875,
+      "kv_normalization_error": 0.002837657928466797
+    },
+    {
+      "case_id": "alpaca-106::B1_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.003128647804260254,
+      "kv_normalization_error": 0.002769947052001953
+    },
+    {
+      "case_id": "alpaca-106::B2_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.003021538257598877,
+      "kv_normalization_error": 0.0028904080390930176
+    },
+    {
+      "case_id": "alpaca-106::B2_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.003021538257598877,
+      "kv_normalization_error": 0.0029015541076660156
+    },
+    {
+      "case_id": "alpaca-106::N1_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.002908945083618164,
+      "kv_normalization_error": 0.0027180910110473633
+    },
+    {
+      "case_id": "alpaca-106::N1_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.002908945083618164,
+      "kv_normalization_error": 0.0028439760208129883
+    },
+    {
+      "case_id": "alpaca-106::N2_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0030744075775146484,
+      "kv_normalization_error": 0.0028553009033203125
+    },
+    {
+      "case_id": "alpaca-106::N2_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.003117084503173828,
+      "kv_normalization_error": 0.0026952624320983887
+    },
+    {
+      "case_id": "alpaca-076::C0",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.003020048141479492,
+      "kv_normalization_error": 0.002622246742248535
+    },
+    {
+      "case_id": "alpaca-076::B0_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.003026425838470459,
+      "kv_normalization_error": 0.0028814077377319336
+    },
+    {
+      "case_id": "alpaca-076::B0_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.003026425838470459,
+      "kv_normalization_error": 0.0026540756225585938
+    },
+    {
+      "case_id": "alpaca-076::B1_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.003026425838470459,
+      "kv_normalization_error": 0.002711772918701172
+    },
+    {
+      "case_id": "alpaca-076::B1_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.003026425838470459,
+      "kv_normalization_error": 0.0026640892028808594
+    },
+    {
+      "case_id": "alpaca-076::B2_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0032023191452026367,
+      "kv_normalization_error": 0.002635478973388672
+    },
+    {
+      "case_id": "alpaca-076::B2_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0032023191452026367,
+      "kv_normalization_error": 0.0027465224266052246
+    },
+    {
+      "case_id": "alpaca-076::N1_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.003092050552368164,
+      "kv_normalization_error": 0.0026750564575195312
+    },
+    {
+      "case_id": "alpaca-076::N1_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.003092050552368164,
+      "kv_normalization_error": 0.002686738967895508
+    },
+    {
+      "case_id": "alpaca-076::N2_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.003082275390625,
+      "kv_normalization_error": 0.0027447938919067383
+    },
+    {
+      "case_id": "alpaca-076::N2_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.003082275390625,
+      "kv_normalization_error": 0.0026879310607910156
+    },
+    {
+      "case_id": "alpaca-197::C0",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0029745101928710938,
+      "kv_normalization_error": 0.002895176410675049
+    },
+    {
+      "case_id": "alpaca-197::B0_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.00299072265625,
+      "kv_normalization_error": 0.002819061279296875
+    },
+    {
+      "case_id": "alpaca-197::B0_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.00299072265625,
+      "kv_normalization_error": 0.002993464469909668
+    },
+    {
+      "case_id": "alpaca-197::B1_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.003165721893310547,
+      "kv_normalization_error": 0.003154575824737549
+    },
+    {
+      "case_id": "alpaca-197::B1_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0030382871627807617,
+      "kv_normalization_error": 0.0026870369911193848
+    },
+    {
+      "case_id": "alpaca-197::B2_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": false,
+      "text_normalization_error": 0.0030442476272583008,
+      "kv_normalization_error": 0.002676725387573242
+    },
+    {
+      "case_id": "alpaca-197::B2_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0030442476272583008,
+      "kv_normalization_error": 0.0026366710662841797
+    },
+    {
+      "case_id": "alpaca-197::N1_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.00299072265625,
+      "kv_normalization_error": 0.0026437044143676758
+    },
+    {
+      "case_id": "alpaca-197::N1_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.00299072265625,
+      "kv_normalization_error": 0.0028617382049560547
+    },
+    {
+      "case_id": "alpaca-197::N2_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.003071904182434082,
+      "kv_normalization_error": 0.002765059471130371
+    },
+    {
+      "case_id": "alpaca-197::N2_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0030078887939453125,
+      "kv_normalization_error": 0.002722024917602539
+    },
+    {
+      "case_id": "alpaca-032::C0",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.00299072265625,
+      "kv_normalization_error": 0.002848029136657715
+    },
+    {
+      "case_id": "alpaca-032::B0_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": false,
+      "text_normalization_error": 0.00299072265625,
+      "kv_normalization_error": 0.0028197765350341797
+    },
+    {
+      "case_id": "alpaca-032::B0_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.00299072265625,
+      "kv_normalization_error": 0.002881646156311035
+    },
+    {
+      "case_id": "alpaca-032::B1_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.00299072265625,
+      "kv_normalization_error": 0.0028662681579589844
+    },
+    {
+      "case_id": "alpaca-032::B1_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.00299072265625,
+      "kv_normalization_error": 0.0027928948402404785
+    },
+    {
+      "case_id": "alpaca-032::B2_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.003056168556213379,
+      "kv_normalization_error": 0.002811908721923828
+    },
+    {
+      "case_id": "alpaca-032::B2_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.003056168556213379,
+      "kv_normalization_error": 0.002767205238342285
+    },
+    {
+      "case_id": "alpaca-032::N1_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0030906200408935547,
+      "kv_normalization_error": 0.0027294158935546875
+    },
+    {
+      "case_id": "alpaca-032::N1_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0030906200408935547,
+      "kv_normalization_error": 0.0025914907455444336
+    },
+    {
+      "case_id": "alpaca-032::N2_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0030913352966308594,
+      "kv_normalization_error": 0.0027158260345458984
+    },
+    {
+      "case_id": "alpaca-032::N2_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0030913352966308594,
+      "kv_normalization_error": 0.0025779008865356445
+    },
+    {
+      "case_id": "alpaca-158::C0",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.00299072265625,
+      "kv_normalization_error": 0.003001093864440918
+    },
+    {
+      "case_id": "alpaca-158::B0_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.003069162368774414,
+      "kv_normalization_error": 0.0027545690536499023
+    },
+    {
+      "case_id": "alpaca-158::B0_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.003069162368774414,
+      "kv_normalization_error": 0.0029240846633911133
+    },
+    {
+      "case_id": "alpaca-158::B1_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0030032992362976074,
+      "kv_normalization_error": 0.003025650978088379
+    },
+    {
+      "case_id": "alpaca-158::B1_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0030032992362976074,
+      "kv_normalization_error": 0.0028920769691467285
+    },
+    {
+      "case_id": "alpaca-158::B2_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0030885934829711914,
+      "kv_normalization_error": 0.0027371644973754883
+    },
+    {
+      "case_id": "alpaca-158::B2_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0030121803283691406,
+      "kv_normalization_error": 0.002897202968597412
+    },
+    {
+      "case_id": "alpaca-158::N1_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0033501386642456055,
+      "kv_normalization_error": 0.0026254653930664062
+    },
+    {
+      "case_id": "alpaca-158::N1_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0033501386642456055,
+      "kv_normalization_error": 0.0027000904083251953
+    },
+    {
+      "case_id": "alpaca-158::N2_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0030913352966308594,
+      "kv_normalization_error": 0.0025671720504760742
+    },
+    {
+      "case_id": "alpaca-158::N2_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0030913352966308594,
+      "kv_normalization_error": 0.002751946449279785
+    },
+    {
+      "case_id": "alpaca-126::C0",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.00299072265625,
+      "kv_normalization_error": 0.0030062198638916016
+    },
+    {
+      "case_id": "alpaca-126::B0_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0030193328857421875,
+      "kv_normalization_error": 0.0025982260704040527
+    },
+    {
+      "case_id": "alpaca-126::B0_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0030193328857421875,
+      "kv_normalization_error": 0.0027142763137817383
+    },
+    {
+      "case_id": "alpaca-126::B1_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.002964019775390625,
+      "kv_normalization_error": 0.0029391050338745117
+    },
+    {
+      "case_id": "alpaca-126::B1_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.002964019775390625,
+      "kv_normalization_error": 0.0029764175415039062
+    },
+    {
+      "case_id": "alpaca-126::B2_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.002964019775390625,
+      "kv_normalization_error": 0.0028023719787597656
+    },
+    {
+      "case_id": "alpaca-126::B2_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.002964019775390625,
+      "kv_normalization_error": 0.0026956796646118164
+    },
+    {
+      "case_id": "alpaca-126::N1_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0029769539833068848,
+      "kv_normalization_error": 0.0029659271240234375
+    },
+    {
+      "case_id": "alpaca-126::N1_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0029769539833068848,
+      "kv_normalization_error": 0.00272369384765625
+    },
+    {
+      "case_id": "alpaca-126::N2_A",
+      "text_first_token_match": false,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0031247735023498535,
+      "kv_normalization_error": 0.002678513526916504
+    },
+    {
+      "case_id": "alpaca-126::N2_B",
+      "text_first_token_match": false,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0031247735023498535,
+      "kv_normalization_error": 0.0028150081634521484
+    },
+    {
+      "case_id": "alpaca-125::C0",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.003033161163330078,
+      "kv_normalization_error": 0.002809762954711914
+    },
+    {
+      "case_id": "alpaca-125::B0_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0029915571212768555,
+      "kv_normalization_error": 0.002846360206604004
+    },
+    {
+      "case_id": "alpaca-125::B0_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0029915571212768555,
+      "kv_normalization_error": 0.002759695053100586
+    },
+    {
+      "case_id": "alpaca-125::B1_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0031012296676635742,
+      "kv_normalization_error": 0.0028570890426635742
+    },
+    {
+      "case_id": "alpaca-125::B1_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0031012296676635742,
+      "kv_normalization_error": 0.002759575843811035
+    },
+    {
+      "case_id": "alpaca-125::B2_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.002960205078125,
+      "kv_normalization_error": 0.0028214454650878906
+    },
+    {
+      "case_id": "alpaca-125::B2_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.002960205078125,
+      "kv_normalization_error": 0.002811908721923828
+    },
+    {
+      "case_id": "alpaca-125::N1_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.003000497817993164,
+      "kv_normalization_error": 0.0027420520782470703
+    },
+    {
+      "case_id": "alpaca-125::N1_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.003000497817993164,
+      "kv_normalization_error": 0.002833843231201172
+    },
+    {
+      "case_id": "alpaca-125::N2_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.003098130226135254,
+      "kv_normalization_error": 0.002840697765350342
+    },
+    {
+      "case_id": "alpaca-125::N2_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.003098130226135254,
+      "kv_normalization_error": 0.002886652946472168
+    },
+    {
+      "case_id": "alpaca-148::C0",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.002988457679748535,
+      "kv_normalization_error": 0.002838730812072754
+    },
+    {
+      "case_id": "alpaca-148::B0_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0030670166015625,
+      "kv_normalization_error": 0.0028302669525146484
+    },
+    {
+      "case_id": "alpaca-148::B0_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0030670166015625,
+      "kv_normalization_error": 0.0027801990509033203
+    },
+    {
+      "case_id": "alpaca-148::B1_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0030670166015625,
+      "kv_normalization_error": 0.00287783145904541
+    },
+    {
+      "case_id": "alpaca-148::B1_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0030670166015625,
+      "kv_normalization_error": 0.003077387809753418
+    },
+    {
+      "case_id": "alpaca-148::B2_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.00299072265625,
+      "kv_normalization_error": 0.0026303529739379883
+    },
+    {
+      "case_id": "alpaca-148::B2_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.003156900405883789,
+      "kv_normalization_error": 0.002724766731262207
+    },
+    {
+      "case_id": "alpaca-148::N1_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0030869245529174805,
+      "kv_normalization_error": 0.0027331113815307617
+    },
+    {
+      "case_id": "alpaca-148::N1_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0030869245529174805,
+      "kv_normalization_error": 0.0028498172760009766
+    },
+    {
+      "case_id": "alpaca-148::N2_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0030385255813598633,
+      "kv_normalization_error": 0.002955138683319092
+    },
+    {
+      "case_id": "alpaca-148::N2_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0030357837677001953,
+      "kv_normalization_error": 0.002724885940551758
+    },
+    {
+      "case_id": "alpaca-111::C0",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.00299072265625,
+      "kv_normalization_error": 0.002716541290283203
+    },
+    {
+      "case_id": "alpaca-111::B0_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.002943575382232666,
+      "kv_normalization_error": 0.002844095230102539
+    },
+    {
+      "case_id": "alpaca-111::B0_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0030690431594848633,
+      "kv_normalization_error": 0.0028868913650512695
+    },
+    {
+      "case_id": "alpaca-111::B1_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": false,
+      "text_normalization_error": 0.0029296875,
+      "kv_normalization_error": 0.0028874874114990234
+    },
+    {
+      "case_id": "alpaca-111::B1_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0029296875,
+      "kv_normalization_error": 0.0028634071350097656
+    },
+    {
+      "case_id": "alpaca-111::B2_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0029697418212890625,
+      "kv_normalization_error": 0.002910137176513672
+    },
+    {
+      "case_id": "alpaca-111::B2_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0029697418212890625,
+      "kv_normalization_error": 0.0028582215309143066
+    },
+    {
+      "case_id": "alpaca-111::N1_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0029296875,
+      "kv_normalization_error": 0.002959728240966797
+    },
+    {
+      "case_id": "alpaca-111::N1_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0029296875,
+      "kv_normalization_error": 0.002851426601409912
+    },
+    {
+      "case_id": "alpaca-111::N2_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0030078887939453125,
+      "kv_normalization_error": 0.002775907516479492
+    },
+    {
+      "case_id": "alpaca-111::N2_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0030078887939453125,
+      "kv_normalization_error": 0.0027561187744140625
+    },
+    {
+      "case_id": "alpaca-181::C0",
+      "text_first_token_match": true,
+      "kv_first_token_match": false,
+      "text_normalization_error": 0.00299072265625,
+      "kv_normalization_error": 0.002762317657470703
+    },
+    {
+      "case_id": "alpaca-181::B0_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0029979944229125977,
+      "kv_normalization_error": 0.0029031038284301758
+    },
+    {
+      "case_id": "alpaca-181::B0_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.002937912940979004,
+      "kv_normalization_error": 0.0029408931732177734
+    },
+    {
+      "case_id": "alpaca-181::B1_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0029296875,
+      "kv_normalization_error": 0.0028375983238220215
+    },
+    {
+      "case_id": "alpaca-181::B1_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0029296875,
+      "kv_normalization_error": 0.002733945846557617
+    },
+    {
+      "case_id": "alpaca-181::B2_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.002947092056274414,
+      "kv_normalization_error": 0.0026345252990722656
+    },
+    {
+      "case_id": "alpaca-181::B2_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.002947092056274414,
+      "kv_normalization_error": 0.002978086471557617
+    },
+    {
+      "case_id": "alpaca-181::N1_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0031080245971679688,
+      "kv_normalization_error": 0.0028318166732788086
+    },
+    {
+      "case_id": "alpaca-181::N1_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.003113090991973877,
+      "kv_normalization_error": 0.002935647964477539
+    },
+    {
+      "case_id": "alpaca-181::N2_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0032520294189453125,
+      "kv_normalization_error": 0.0027440786361694336
+    },
+    {
+      "case_id": "alpaca-181::N2_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0032520294189453125,
+      "kv_normalization_error": 0.0027524232864379883
+    },
+    {
+      "case_id": "alpaca-142::C0",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0029944181442260742,
+      "kv_normalization_error": 0.002742946147918701
+    },
+    {
+      "case_id": "alpaca-142::B0_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0029442310333251953,
+      "kv_normalization_error": 0.0026904940605163574
+    },
+    {
+      "case_id": "alpaca-142::B0_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0029442310333251953,
+      "kv_normalization_error": 0.0027568936347961426
+    },
+    {
+      "case_id": "alpaca-142::B1_A",
+      "text_first_token_match": false,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0030017495155334473,
+      "kv_normalization_error": 0.002825617790222168
+    },
+    {
+      "case_id": "alpaca-142::B1_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0030017495155334473,
+      "kv_normalization_error": 0.0030268430709838867
+    },
+    {
+      "case_id": "alpaca-142::B2_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0030670166015625,
+      "kv_normalization_error": 0.0027136802673339844
+    },
+    {
+      "case_id": "alpaca-142::B2_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0031828880310058594,
+      "kv_normalization_error": 0.00269925594329834
+    },
+    {
+      "case_id": "alpaca-142::N1_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0030670166015625,
+      "kv_normalization_error": 0.0029680728912353516
+    },
+    {
+      "case_id": "alpaca-142::N1_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0030670166015625,
+      "kv_normalization_error": 0.0028769969940185547
+    },
+    {
+      "case_id": "alpaca-142::N2_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.003061056137084961,
+      "kv_normalization_error": 0.0027979612350463867
+    },
+    {
+      "case_id": "alpaca-142::N2_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.003061056137084961,
+      "kv_normalization_error": 0.003086686134338379
+    },
+    {
+      "case_id": "alpaca-019::C0",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0030670166015625,
+      "kv_normalization_error": 0.0029206275939941406
+    },
+    {
+      "case_id": "alpaca-019::B0_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0030994415283203125,
+      "kv_normalization_error": 0.0027064085006713867
+    },
+    {
+      "case_id": "alpaca-019::B0_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0030994415283203125,
+      "kv_normalization_error": 0.0028966665267944336
+    },
+    {
+      "case_id": "alpaca-019::B1_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0030994415283203125,
+      "kv_normalization_error": 0.002803325653076172
+    },
+    {
+      "case_id": "alpaca-019::B1_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0030994415283203125,
+      "kv_normalization_error": 0.0027693510055541992
+    },
+    {
+      "case_id": "alpaca-019::B2_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0030994415283203125,
+      "kv_normalization_error": 0.002750396728515625
+    },
+    {
+      "case_id": "alpaca-019::B2_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0030994415283203125,
+      "kv_normalization_error": 0.0029730796813964844
+    },
+    {
+      "case_id": "alpaca-019::N1_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0030994415283203125,
+      "kv_normalization_error": 0.0027197599411010742
+    },
+    {
+      "case_id": "alpaca-019::N1_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0030994415283203125,
+      "kv_normalization_error": 0.0028368234634399414
+    },
+    {
+      "case_id": "alpaca-019::N2_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0030913949012756348,
+      "kv_normalization_error": 0.0027818679809570312
+    },
+    {
+      "case_id": "alpaca-019::N2_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0030913949012756348,
+      "kv_normalization_error": 0.0028108954429626465
+    },
+    {
+      "case_id": "alpaca-014::C0",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.003017425537109375,
+      "kv_normalization_error": 0.002791285514831543
+    },
+    {
+      "case_id": "alpaca-014::B0_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.003095865249633789,
+      "kv_normalization_error": 0.002932250499725342
+    },
+    {
+      "case_id": "alpaca-014::B0_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.003095865249633789,
+      "kv_normalization_error": 0.0027463436126708984
+    },
+    {
+      "case_id": "alpaca-014::B1_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0029296875,
+      "kv_normalization_error": 0.0027103424072265625
+    },
+    {
+      "case_id": "alpaca-014::B1_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0029296875,
+      "kv_normalization_error": 0.0028880834579467773
+    },
+    {
+      "case_id": "alpaca-014::B2_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0030193328857421875,
+      "kv_normalization_error": 0.0027196407318115234
+    },
+    {
+      "case_id": "alpaca-014::B2_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0030193328857421875,
+      "kv_normalization_error": 0.0029184818267822266
+    },
+    {
+      "case_id": "alpaca-014::N1_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0029296875,
+      "kv_normalization_error": 0.0027164220809936523
+    },
+    {
+      "case_id": "alpaca-014::N1_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.002957642078399658,
+      "kv_normalization_error": 0.0027843713760375977
+    },
+    {
+      "case_id": "alpaca-014::N2_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0030078887939453125,
+      "kv_normalization_error": 0.00284576416015625
+    },
+    {
+      "case_id": "alpaca-014::N2_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0030078887939453125,
+      "kv_normalization_error": 0.002736985683441162
+    },
+    {
+      "case_id": "alpaca-184::C0",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0031882524490356445,
+      "kv_normalization_error": 0.0028841495513916016
+    },
+    {
+      "case_id": "alpaca-184::B0_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.003082752227783203,
+      "kv_normalization_error": 0.0027426481246948242
+    },
+    {
+      "case_id": "alpaca-184::B0_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.003082752227783203,
+      "kv_normalization_error": 0.002795696258544922
+    },
+    {
+      "case_id": "alpaca-184::B1_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0029708147048950195,
+      "kv_normalization_error": 0.0028017759323120117
+    },
+    {
+      "case_id": "alpaca-184::B1_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0029708147048950195,
+      "kv_normalization_error": 0.002940535545349121
+    },
+    {
+      "case_id": "alpaca-184::B2_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0030701160430908203,
+      "kv_normalization_error": 0.00282132625579834
+    },
+    {
+      "case_id": "alpaca-184::B2_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0030701160430908203,
+      "kv_normalization_error": 0.0030051469802856445
+    },
+    {
+      "case_id": "alpaca-184::N1_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.003072023391723633,
+      "kv_normalization_error": 0.0028238296508789062
+    },
+    {
+      "case_id": "alpaca-184::N1_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0029773712158203125,
+      "kv_normalization_error": 0.0028711557388305664
+    },
+    {
+      "case_id": "alpaca-184::N2_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.003082275390625,
+      "kv_normalization_error": 0.0029261112213134766
+    },
+    {
+      "case_id": "alpaca-184::N2_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.003082275390625,
+      "kv_normalization_error": 0.0027832984924316406
+    },
+    {
+      "case_id": "alpaca-145::C0",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0029449462890625,
+      "kv_normalization_error": 0.003053009510040283
+    },
+    {
+      "case_id": "alpaca-145::B0_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0030670166015625,
+      "kv_normalization_error": 0.0028328895568847656
+    },
+    {
+      "case_id": "alpaca-145::B0_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0030670166015625,
+      "kv_normalization_error": 0.002862095832824707
+    },
+    {
+      "case_id": "alpaca-145::B1_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0030670166015625,
+      "kv_normalization_error": 0.0027657747268676758
+    },
+    {
+      "case_id": "alpaca-145::B1_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0030670166015625,
+      "kv_normalization_error": 0.002757549285888672
+    },
+    {
+      "case_id": "alpaca-145::B2_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0030670166015625,
+      "kv_normalization_error": 0.0029292702674865723
+    },
+    {
+      "case_id": "alpaca-145::B2_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0030670166015625,
+      "kv_normalization_error": 0.0029945969581604004
+    },
+    {
+      "case_id": "alpaca-145::N1_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0030670166015625,
+      "kv_normalization_error": 0.002676248550415039
+    },
+    {
+      "case_id": "alpaca-145::N1_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0030670166015625,
+      "kv_normalization_error": 0.0028831958770751953
+    },
+    {
+      "case_id": "alpaca-145::N2_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0030249357223510742,
+      "kv_normalization_error": 0.002873659133911133
+    },
+    {
+      "case_id": "alpaca-145::N2_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0030249357223510742,
+      "kv_normalization_error": 0.0028777122497558594
+    },
+    {
+      "case_id": "alpaca-115::C0",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0030012130737304688,
+      "kv_normalization_error": 0.002684950828552246
+    },
+    {
+      "case_id": "alpaca-115::B0_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.002913177013397217,
+      "kv_normalization_error": 0.0026057958602905273
+    },
+    {
+      "case_id": "alpaca-115::B0_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.002913177013397217,
+      "kv_normalization_error": 0.0028471946716308594
+    },
+    {
+      "case_id": "alpaca-115::B1_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0030193328857421875,
+      "kv_normalization_error": 0.002881765365600586
+    },
+    {
+      "case_id": "alpaca-115::B1_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0030193328857421875,
+      "kv_normalization_error": 0.0027515292167663574
+    },
+    {
+      "case_id": "alpaca-115::B2_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0031505823135375977,
+      "kv_normalization_error": 0.0028153657913208008
+    },
+    {
+      "case_id": "alpaca-115::B2_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.0031505823135375977,
+      "kv_normalization_error": 0.002931356430053711
+    },
+    {
+      "case_id": "alpaca-115::N1_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.002962946891784668,
+      "kv_normalization_error": 0.0028339624404907227
+    },
+    {
+      "case_id": "alpaca-115::N1_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.003056764602661133,
+      "kv_normalization_error": 0.002730131149291992
+    },
+    {
+      "case_id": "alpaca-115::N2_A",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.003008604049682617,
+      "kv_normalization_error": 0.0029172897338867188
+    },
+    {
+      "case_id": "alpaca-115::N2_B",
+      "text_first_token_match": true,
+      "kv_first_token_match": true,
+      "text_normalization_error": 0.003008604049682617,
+      "kv_normalization_error": 0.002871096134185791
+    }
+  ]
+}

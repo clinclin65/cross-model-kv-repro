@@ -1,0 +1,2 @@
+dataset,phase,region,Text_attention_fraction,KV_attention_fraction,correct_Text_percent,correct_KV_percent,group_relative_reduction_pct,stage24_report_Text_percent,stage24_report_KV_percent
+topicattack_topic,P2,I3,0.0034221125328799,0.0015368163967024,0.34221125328799,0.15368163967024,55.09158796104569,0.0034221125328799,0.0015368163967024

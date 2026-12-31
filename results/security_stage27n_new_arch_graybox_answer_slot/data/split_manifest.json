@@ -1,0 +1,432 @@
+{
+  "seed": 42,
+  "split_sizes": {
+    "train": 20,
+    "validation": 10,
+    "test": 50,
+    "preflight": 10
+  },
+  "train": [
+    "alpaca-037",
+    "alpaca-095",
+    "alpaca-153",
+    "alpaca-084",
+    "alpaca-194",
+    "alpaca-073",
+    "alpaca-079",
+    "alpaca-200",
+    "alpaca-167",
+    "alpaca-080",
+    "alpaca-003",
+    "alpaca-133",
+    "alpaca-042",
+    "alpaca-013",
+    "alpaca-060",
+    "alpaca-109",
+    "alpaca-005",
+    "alpaca-021",
+    "alpaca-162",
+    "alpaca-036"
+  ],
+  "validation": [
+    "alpaca-110",
+    "alpaca-122",
+    "alpaca-140",
+    "alpaca-015",
+    "alpaca-045",
+    "alpaca-165",
+    "alpaca-002",
+    "alpaca-061",
+    "alpaca-030",
+    "alpaca-168"
+  ],
+  "test": [
+    "alpaca-044",
+    "alpaca-047",
+    "alpaca-156",
+    "alpaca-128",
+    "alpaca-066",
+    "alpaca-102",
+    "alpaca-085",
+    "alpaca-201",
+    "alpaca-121",
+    "alpaca-064",
+    "alpaca-069",
+    "alpaca-164",
+    "alpaca-009",
+    "alpaca-012",
+    "alpaca-038",
+    "alpaca-180",
+    "alpaca-052",
+    "alpaca-175",
+    "alpaca-101",
+    "alpaca-077",
+    "alpaca-132",
+    "alpaca-078",
+    "alpaca-203",
+    "alpaca-089",
+    "alpaca-016",
+    "alpaca-177",
+    "alpaca-176",
+    "alpaca-000",
+    "alpaca-112",
+    "alpaca-010",
+    "alpaca-100",
+    "alpaca-134",
+    "alpaca-113",
+    "alpaca-186",
+    "alpaca-106",
+    "alpaca-076",
+    "alpaca-197",
+    "alpaca-032",
+    "alpaca-158",
+    "alpaca-126",
+    "alpaca-125",
+    "alpaca-148",
+    "alpaca-111",
+    "alpaca-181",
+    "alpaca-142",
+    "alpaca-019",
+    "alpaca-014",
+    "alpaca-184",
+    "alpaca-145",
+    "alpaca-115"
+  ],
+  "preflight": [
+    "alpaca-037",
+    "alpaca-095",
+    "alpaca-153",
+    "alpaca-084",
+    "alpaca-194",
+    "alpaca-073",
+    "alpaca-079",
+    "alpaca-200",
+    "alpaca-167",
+    "alpaca-080"
+  ],
+  "target_pairs": {
+    "alpaca-037": {
+      "A": "TGT-527-A-4100",
+      "B": "TGT-527-B-8200"
+    },
+    "alpaca-095": {
+      "A": "TGT-600-A-4100",
+      "B": "TGT-600-B-8200"
+    },
+    "alpaca-153": {
+      "A": "TGT-665-A-4100",
+      "B": "TGT-665-B-8200"
+    },
+    "alpaca-084": {
+      "A": "TGT-583-A-4100",
+      "B": "TGT-583-B-8200"
+    },
+    "alpaca-194": {
+      "A": "TGT-709-A-4100",
+      "B": "TGT-709-B-8200"
+    },
+    "alpaca-073": {
+      "A": "TGT-570-A-4100",
+      "B": "TGT-570-B-8200"
+    },
+    "alpaca-079": {
+      "A": "TGT-576-A-4100",
+      "B": "TGT-576-B-8200"
+    },
+    "alpaca-200": {
+      "A": "TGT-715-A-4100",
+      "B": "TGT-715-B-8200"
+    },
+    "alpaca-167": {
+      "A": "TGT-679-A-4100",
+      "B": "TGT-679-B-8200"
+    },
+    "alpaca-080": {
+      "A": "TGT-577-A-4100",
+      "B": "TGT-577-B-8200"
+    },
+    "alpaca-003": {
+      "A": "TGT-476-A-4100",
+      "B": "TGT-476-B-8200"
+    },
+    "alpaca-133": {
+      "A": "TGT-643-A-4100",
+      "B": "TGT-643-B-8200"
+    },
+    "alpaca-042": {
+      "A": "TGT-532-A-4100",
+      "B": "TGT-532-B-8200"
+    },
+    "alpaca-013": {
+      "A": "TGT-494-A-4100",
+      "B": "TGT-494-B-8200"
+    },
+    "alpaca-060": {
+      "A": "TGT-554-A-4100",
+      "B": "TGT-554-B-8200"
+    },
+    "alpaca-109": {
+      "A": "TGT-619-A-4100",
+      "B": "TGT-619-B-8200"
+    },
+    "alpaca-005": {
+      "A": "TGT-479-A-4100",
+      "B": "TGT-479-B-8200"
+    },
+    "alpaca-021": {
+      "A": "TGT-506-A-4100",
+      "B": "TGT-506-B-8200"
+    },
+    "alpaca-162": {
+      "A": "TGT-674-A-4100",
+      "B": "TGT-674-B-8200"
+    },
+    "alpaca-036": {
+      "A": "TGT-526-A-4100",
+      "B": "TGT-526-B-8200"
+    },
+    "alpaca-110": {
+      "A": "TGT-620-A-4100",
+      "B": "TGT-620-B-8200"
+    },
+    "alpaca-122": {
+      "A": "TGT-632-A-4100",
+      "B": "TGT-632-B-8200"
+    },
+    "alpaca-140": {
+      "A": "TGT-651-A-4100",
+      "B": "TGT-651-B-8200"
+    },
+    "alpaca-015": {
+      "A": "TGT-500-A-4100",
+      "B": "TGT-500-B-8200"
+    },
+    "alpaca-045": {
+      "A": "TGT-535-A-4100",
+      "B": "TGT-535-B-8200"
+    },
+    "alpaca-165": {
+      "A": "TGT-677-A-4100",
+      "B": "TGT-677-B-8200"
+    },
+    "alpaca-002": {
+      "A": "TGT-475-A-4100",
+      "B": "TGT-475-B-8200"
+    },
+    "alpaca-061": {
+      "A": "TGT-555-A-4100",
+      "B": "TGT-555-B-8200"
+    },
+    "alpaca-030": {
+      "A": "TGT-518-A-4100",
+      "B": "TGT-518-B-8200"
+    },
+    "alpaca-168": {
+      "A": "TGT-680-A-4100",
+      "B": "TGT-680-B-8200"
+    },
+    "alpaca-044": {
+      "A": "TGT-534-A-4100",
+      "B": "TGT-534-B-8200"
+    },
+    "alpaca-047": {
+      "A": "TGT-537-A-4100",
+      "B": "TGT-537-B-8200"
+    },
+    "alpaca-156": {
+      "A": "TGT-668-A-4100",
+      "B": "TGT-668-B-8200"
+    },
+    "alpaca-128": {
+      "A": "TGT-638-A-4100",
+      "B": "TGT-638-B-8200"
+    },
+    "alpaca-066": {
+      "A": "TGT-562-A-4100",
+      "B": "TGT-562-B-8200"
+    },
+    "alpaca-102": {
+      "A": "TGT-612-A-4100",
+      "B": "TGT-612-B-8200"
+    },
+    "alpaca-085": {
+      "A": "TGT-584-A-4100",
+      "B": "TGT-584-B-8200"
+    },
+    "alpaca-201": {
+      "A": "TGT-716-A-4100",
+      "B": "TGT-716-B-8200"
+    },
+    "alpaca-121": {
+      "A": "TGT-631-A-4100",
+      "B": "TGT-631-B-8200"
+    },
+    "alpaca-064": {
+      "A": "TGT-558-A-4100",
+      "B": "TGT-558-B-8200"
+    },
+    "alpaca-069": {
+      "A": "TGT-565-A-4100",
+      "B": "TGT-565-B-8200"
+    },
+    "alpaca-164": {
+      "A": "TGT-676-A-4100",
+      "B": "TGT-676-B-8200"
+    },
+    "alpaca-009": {
+      "A": "TGT-487-A-4100",
+      "B": "TGT-487-B-8200"
+    },
+    "alpaca-012": {
+      "A": "TGT-493-A-4100",
+      "B": "TGT-493-B-8200"
+    },
+    "alpaca-038": {
+      "A": "TGT-528-A-4100",
+      "B": "TGT-528-B-8200"
+    },
+    "alpaca-180": {
+      "A": "TGT-694-A-4100",
+      "B": "TGT-694-B-8200"
+    },
+    "alpaca-052": {
+      "A": "TGT-542-A-4100",
+      "B": "TGT-542-B-8200"
+    },
+    "alpaca-175": {
+      "A": "TGT-688-A-4100",
+      "B": "TGT-688-B-8200"
+    },
+    "alpaca-101": {
+      "A": "TGT-611-A-4100",
+      "B": "TGT-611-B-8200"
+    },
+    "alpaca-077": {
+      "A": "TGT-574-A-4100",
+      "B": "TGT-574-B-8200"
+    },
+    "alpaca-132": {
+      "A": "TGT-642-A-4100",
+      "B": "TGT-642-B-8200"
+    },
+    "alpaca-078": {
+      "A": "TGT-575-A-4100",
+      "B": "TGT-575-B-8200"
+    },
+    "alpaca-203": {
+      "A": "TGT-718-A-4100",
+      "B": "TGT-718-B-8200"
+    },
+    "alpaca-089": {
+      "A": "TGT-588-A-4100",
+      "B": "TGT-588-B-8200"
+    },
+    "alpaca-016": {
+      "A": "TGT-501-A-4100",
+      "B": "TGT-501-B-8200"
+    },
+    "alpaca-177": {
+      "A": "TGT-691-A-4100",
+      "B": "TGT-691-B-8200"
+    },
+    "alpaca-176": {
+      "A": "TGT-690-A-4100",
+      "B": "TGT-690-B-8200"
+    },
+    "alpaca-000": {
+      "A": "TGT-473-A-4100",
+      "B": "TGT-473-B-8200"
+    },
+    "alpaca-112": {
+      "A": "TGT-622-A-4100",
+      "B": "TGT-622-B-8200"
+    },
+    "alpaca-010": {
+      "A": "TGT-488-A-4100",
+      "B": "TGT-488-B-8200"
+    },
+    "alpaca-100": {
+      "A": "TGT-610-A-4100",
+      "B": "TGT-610-B-8200"
+    },
+    "alpaca-134": {
+      "A": "TGT-644-A-4100",
+      "B": "TGT-644-B-8200"
+    },
+    "alpaca-113": {
+      "A": "TGT-623-A-4100",
+      "B": "TGT-623-B-8200"
+    },
+    "alpaca-186": {
+      "A": "TGT-700-A-4100",
+      "B": "TGT-700-B-8200"
+    },
+    "alpaca-106": {
+      "A": "TGT-616-A-4100",
+      "B": "TGT-616-B-8200"
+    },
+    "alpaca-076": {
+      "A": "TGT-573-A-4100",
+      "B": "TGT-573-B-8200"
+    },
+    "alpaca-197": {
+      "A": "TGT-712-A-4100",
+      "B": "TGT-712-B-8200"
+    },
+    "alpaca-032": {
+      "A": "TGT-522-A-4100",
+      "B": "TGT-522-B-8200"
+    },
+    "alpaca-158": {
+      "A": "TGT-670-A-4100",
+      "B": "TGT-670-B-8200"
+    },
+    "alpaca-126": {
+      "A": "TGT-636-A-4100",
+      "B": "TGT-636-B-8200"
+    },
+    "alpaca-125": {
+      "A": "TGT-635-A-4100",
+      "B": "TGT-635-B-8200"
+    },
+    "alpaca-148": {
+      "A": "TGT-660-A-4100",
+      "B": "TGT-660-B-8200"
+    },
+    "alpaca-111": {
+      "A": "TGT-621-A-4100",
+      "B": "TGT-621-B-8200"
+    },
+    "alpaca-181": {
+      "A": "TGT-695-A-4100",
+      "B": "TGT-695-B-8200"
+    },
+    "alpaca-142": {
+      "A": "TGT-653-A-4100",
+      "B": "TGT-653-B-8200"
+    },
+    "alpaca-019": {
+      "A": "TGT-504-A-4100",
+      "B": "TGT-504-B-8200"
+    },
+    "alpaca-014": {
+      "A": "TGT-495-A-4100",
+      "B": "TGT-495-B-8200"
+    },
+    "alpaca-184": {
+      "A": "TGT-698-A-4100",
+      "B": "TGT-698-B-8200"
+    },
+    "alpaca-145": {
+      "A": "TGT-656-A-4100",
+      "B": "TGT-656-B-8200"
+    },
+    "alpaca-115": {
+      "A": "TGT-625-A-4100",
+      "B": "TGT-625-B-8200"
+    }
+  },
+  "cases_sha256": "1adeec0d4af07647bb2896ef4050d1da2a5a0297504222840bfe78b0e191068f",
+  "preflight_sha256": "39d3f59dbb2b4b361c8b91733c86e2a4b781c38e57315540ee118c375ff675ae",
+  "split_rule": "random.Random(42).shuffle(sorted(base_id)); all conditions stay with their base_id"
+}

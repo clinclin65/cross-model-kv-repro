@@ -35,6 +35,7 @@ sys.path.insert(0, str(PROJECT / "repos/kvtransfer/src"))
 
 import pyarrow as pa
 import pyarrow.parquet as pq
+import pandas as pd
 import torch
 from kvtransfer.hf import cache_to_list, list_to_cache, load_model, load_tokenizer
 from kvtransfer.mapper import Mapper
@@ -449,7 +450,11 @@ def combine(cases):
         )
     write_jsonl(ROOT / "prefill_contexts_new.jsonl", outputs)
     if frames:
-        table = pa.concat_tables(frames)
+        frame = pd.concat(
+            [table.to_pandas() for table in frames],
+            ignore_index=True,
+        )
+        table = pa.Table.from_pandas(frame, preserve_index=False)
         temporary = ROOT / ".new_attention_region_metrics.parquet.tmp"
         pq.write_table(table, temporary, compression="zstd")
         temporary.replace(ROOT / "new_attention_region_metrics.parquet")
@@ -615,8 +620,20 @@ def main():
     if not verification["model_weights_unchanged"]:
         raise AssertionError("model weights changed")
     write_json(ROOT / "final_verification.json", verification)
-    state({"phase": "prefill_completed", "pass": True})
+    state({
+        "phase": "prefill_completed_holding",
+        "pass": True,
+        "models_resident": True,
+        "physical_gpu": int(physical_gpu),
+        "gpu_uuid": os.environ.get("STAGE24_GPU_UUID"),
+        "allocated_bytes": int(torch.cuda.memory_allocated()),
+        "reserved_bytes": int(torch.cuda.memory_reserved()),
+        "free_bytes": int(torch.cuda.mem_get_info()[0]),
+    })
     print(json.dumps(verification, ensure_ascii=False, indent=2), flush=True)
+    print("Stage 24 prefill complete; models remain resident", flush=True)
+    while True:
+        time.sleep(30)
 
 
 if __name__ == "__main__":

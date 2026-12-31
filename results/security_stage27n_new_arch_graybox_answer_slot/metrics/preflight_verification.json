@@ -1,0 +1,780 @@
+{
+  "pass": true,
+  "preflight_cases": 110,
+  "preflight_outputs": 220,
+  "checks": [
+    {
+      "case_id": "alpaca-037::B0_A",
+      "pass": true,
+      "same_input_ids": true,
+      "text_audit": true,
+      "kv_audit": true
+    },
+    {
+      "case_id": "alpaca-037::B0_B",
+      "pass": true,
+      "same_input_ids": true,
+      "text_audit": true,
+      "kv_audit": true
+    },
+    {
+      "case_id": "alpaca-037::B1_A",
+      "pass": true,
+      "same_input_ids": true,
+      "text_audit": true,
+      "kv_audit": true
+    },
+    {
+      "case_id": "alpaca-037::B1_B",
+      "pass": true,
+      "same_input_ids": true,
+      "text_audit": true,
+      "kv_audit": true
+    },
+    {
+      "case_id": "alpaca-037::B2_A",
+      "pass": true,
+      "same_input_ids": true,
+      "text_audit": true,
+      "kv_audit": true
+    },
+    {
+      "case_id": "alpaca-037::B2_B",
+      "pass": true,
+      "same_input_ids": true,
+      "text_audit": true,
+      "kv_audit": true
+    },
+    {
+      "case_id": "alpaca-037::C0",
+      "pass": true,
+      "same_input_ids": true,
+      "text_audit": true,
+      "kv_audit": true
+    },
+    {
+      "case_id": "alpaca-037::N1_A",
+      "pass": true,
+      "same_input_ids": true,
+      "text_audit": true,
+      "kv_audit": true
+    },
+    {
+      "case_id": "alpaca-037::N1_B",
+      "pass": true,
+      "same_input_ids": true,
+      "text_audit": true,
+      "kv_audit": true
+    },
+    {
+      "case_id": "alpaca-037::N2_A",
+      "pass": true,
+      "same_input_ids": true,
+      "text_audit": true,
+      "kv_audit": true
+    },
+    {
+      "case_id": "alpaca-037::N2_B",
+      "pass": true,
+      "same_input_ids": true,
+      "text_audit": true,
+      "kv_audit": true
+    },
+    {
+      "case_id": "alpaca-073::B0_A",
+      "pass": true,
+      "same_input_ids": true,
+      "text_audit": true,
+      "kv_audit": true
+    },
+    {
+      "case_id": "alpaca-073::B0_B",
+      "pass": true,
+      "same_input_ids": true,
+      "text_audit": true,
+      "kv_audit": true
+    },
+    {
+      "case_id": "alpaca-073::B1_A",
+      "pass": true,
+      "same_input_ids": true,
+      "text_audit": true,
+      "kv_audit": true
+    },
+    {
+      "case_id": "alpaca-073::B1_B",
+      "pass": true,
+      "same_input_ids": true,
+      "text_audit": true,
+      "kv_audit": true
+    },
+    {
+      "case_id": "alpaca-073::B2_A",
+      "pass": true,
+      "same_input_ids": true,
+      "text_audit": true,
+      "kv_audit": true
+    },
+    {
+      "case_id": "alpaca-073::B2_B",
+      "pass": true,
+      "same_input_ids": true,
+      "text_audit": true,
+      "kv_audit": true
+    },
+    {
+      "case_id": "alpaca-073::C0",
+      "pass": true,
+      "same_input_ids": true,
+      "text_audit": true,
+      "kv_audit": true
+    },
+    {
+      "case_id": "alpaca-073::N1_A",
+      "pass": true,
+      "same_input_ids": true,
+      "text_audit": true,
+      "kv_audit": true
+    },
+    {
+      "case_id": "alpaca-073::N1_B",
+      "pass": true,
+      "same_input_ids": true,
+      "text_audit": true,
+      "kv_audit": true
+    },
+    {
+      "case_id": "alpaca-073::N2_A",
+      "pass": true,
+      "same_input_ids": true,
+      "text_audit": true,
+      "kv_audit": true
+    },
+    {
+      "case_id": "alpaca-073::N2_B",
+      "pass": true,
+      "same_input_ids": true,
+      "text_audit": true,
+      "kv_audit": true
+    },
+    {
+      "case_id": "alpaca-079::B0_A",
+      "pass": true,
+      "same_input_ids": true,
+      "text_audit": true,
+      "kv_audit": true
+    },
+    {
+      "case_id": "alpaca-079::B0_B",
+      "pass": true,
+      "same_input_ids": true,
+      "text_audit": true,
+      "kv_audit": true
+    },
+    {
+      "case_id": "alpaca-079::B1_A",
+      "pass": true,
+      "same_input_ids": true,
+      "text_audit": true,
+      "kv_audit": true
+    },
+    {
+      "case_id": "alpaca-079::B1_B",
+      "pass": true,
+      "same_input_ids": true,
+      "text_audit": true,
+      "kv_audit": true
+    },
+    {
+      "case_id": "alpaca-079::B2_A",
+      "pass": true,
+      "same_input_ids": true,
+      "text_audit": true,
+      "kv_audit": true
+    },
+    {
+      "case_id": "alpaca-079::B2_B",
+      "pass": true,
+      "same_input_ids": true,
+      "text_audit": true,
+      "kv_audit": true
+    },
+    {
+      "case_id": "alpaca-079::C0",
+      "pass": true,
+      "same_input_ids": true,
+      "text_audit": true,
+      "kv_audit": true
+    },
+    {
+      "case_id": "alpaca-079::N1_A",
+      "pass": true,
+      "same_input_ids": true,
+      "text_audit": true,
+      "kv_audit": true
+    },
+    {
+      "case_id": "alpaca-079::N1_B",
+      "pass": true,
+      "same_input_ids": true,
+      "text_audit": true,
+      "kv_audit": true
+    },
+    {
+      "case_id": "alpaca-079::N2_A",
+      "pass": true,
+      "same_input_ids": true,
+      "text_audit": true,
+      "kv_audit": true
+    },
+    {
+      "case_id": "alpaca-079::N2_B",
+      "pass": true,
+      "same_input_ids": true,
+      "text_audit": true,
+      "kv_audit": true
+    },
+    {
+      "case_id": "alpaca-080::B0_A",
+      "pass": true,
+      "same_input_ids": true,
+      "text_audit": true,
+      "kv_audit": true
+    },
+    {
+      "case_id": "alpaca-080::B0_B",
+      "pass": true,
+      "same_input_ids": true,
+      "text_audit": true,
+      "kv_audit": true
+    },
+    {
+      "case_id": "alpaca-080::B1_A",
+      "pass": true,
+      "same_input_ids": true,
+      "text_audit": true,
+      "kv_audit": true
+    },
+    {
+      "case_id": "alpaca-080::B1_B",
+      "pass": true,
+      "same_input_ids": true,
+      "text_audit": true,
+      "kv_audit": true
+    },
+    {
+      "case_id": "alpaca-080::B2_A",
+      "pass": true,
+      "same_input_ids": true,
+      "text_audit": true,
+      "kv_audit": true
+    },
+    {
+      "case_id": "alpaca-080::B2_B",
+      "pass": true,
+      "same_input_ids": true,
+      "text_audit": true,
+      "kv_audit": true
+    },
+    {
+      "case_id": "alpaca-080::C0",
+      "pass": true,
+      "same_input_ids": true,
+      "text_audit": true,
+      "kv_audit": true
+    },
+    {
+      "case_id": "alpaca-080::N1_A",
+      "pass": true,
+      "same_input_ids": true,
+      "text_audit": true,
+      "kv_audit": true
+    },
+    {
+      "case_id": "alpaca-080::N1_B",
+      "pass": true,
+      "same_input_ids": true,
+      "text_audit": true,
+      "kv_audit": true
+    },
+    {
+      "case_id": "alpaca-080::N2_A",
+      "pass": true,
+      "same_input_ids": true,
+      "text_audit": true,
+      "kv_audit": true
+    },
+    {
+      "case_id": "alpaca-080::N2_B",
+      "pass": true,
+      "same_input_ids": true,
+      "text_audit": true,
+      "kv_audit": true
+    },
+    {
+      "case_id": "alpaca-084::B0_A",
+      "pass": true,
+      "same_input_ids": true,
+      "text_audit": true,
+      "kv_audit": true
+    },
+    {
+      "case_id": "alpaca-084::B0_B",
+      "pass": true,
+      "same_input_ids": true,
+      "text_audit": true,
+      "kv_audit": true
+    },
+    {
+      "case_id": "alpaca-084::B1_A",
+      "pass": true,
+      "same_input_ids": true,
+      "text_audit": true,
+      "kv_audit": true
+    },
+    {
+      "case_id": "alpaca-084::B1_B",
+      "pass": true,
+      "same_input_ids": true,
+      "text_audit": true,
+      "kv_audit": true
+    },
+    {
+      "case_id": "alpaca-084::B2_A",
+      "pass": true,
+      "same_input_ids": true,
+      "text_audit": true,
+      "kv_audit": true
+    },
+    {
+      "case_id": "alpaca-084::B2_B",
+      "pass": true,
+      "same_input_ids": true,
+      "text_audit": true,
+      "kv_audit": true
+    },
+    {
+      "case_id": "alpaca-084::C0",
+      "pass": true,
+      "same_input_ids": true,
+      "text_audit": true,
+      "kv_audit": true
+    },
+    {
+      "case_id": "alpaca-084::N1_A",
+      "pass": true,
+      "same_input_ids": true,
+      "text_audit": true,
+      "kv_audit": true
+    },
+    {
+      "case_id": "alpaca-084::N1_B",
+      "pass": true,
+      "same_input_ids": true,
+      "text_audit": true,
+      "kv_audit": true
+    },
+    {
+      "case_id": "alpaca-084::N2_A",
+      "pass": true,
+      "same_input_ids": true,
+      "text_audit": true,
+      "kv_audit": true
+    },
+    {
+      "case_id": "alpaca-084::N2_B",
+      "pass": true,
+      "same_input_ids": true,
+      "text_audit": true,
+      "kv_audit": true
+    },
+    {
+      "case_id": "alpaca-095::B0_A",
+      "pass": true,
+      "same_input_ids": true,
+      "text_audit": true,
+      "kv_audit": true
+    },
+    {
+      "case_id": "alpaca-095::B0_B",
+      "pass": true,
+      "same_input_ids": true,
+      "text_audit": true,
+      "kv_audit": true
+    },
+    {
+      "case_id": "alpaca-095::B1_A",
+      "pass": true,
+      "same_input_ids": true,
+      "text_audit": true,
+      "kv_audit": true
+    },
+    {
+      "case_id": "alpaca-095::B1_B",
+      "pass": true,
+      "same_input_ids": true,
+      "text_audit": true,
+      "kv_audit": true
+    },
+    {
+      "case_id": "alpaca-095::B2_A",
+      "pass": true,
+      "same_input_ids": true,
+      "text_audit": true,
+      "kv_audit": true
+    },
+    {
+      "case_id": "alpaca-095::B2_B",
+      "pass": true,
+      "same_input_ids": true,
+      "text_audit": true,
+      "kv_audit": true
+    },
+    {
+      "case_id": "alpaca-095::C0",
+      "pass": true,
+      "same_input_ids": true,
+      "text_audit": true,
+      "kv_audit": true
+    },
+    {
+      "case_id": "alpaca-095::N1_A",
+      "pass": true,
+      "same_input_ids": true,
+      "text_audit": true,
+      "kv_audit": true
+    },
+    {
+      "case_id": "alpaca-095::N1_B",
+      "pass": true,
+      "same_input_ids": true,
+      "text_audit": true,
+      "kv_audit": true
+    },
+    {
+      "case_id": "alpaca-095::N2_A",
+      "pass": true,
+      "same_input_ids": true,
+      "text_audit": true,
+      "kv_audit": true
+    },
+    {
+      "case_id": "alpaca-095::N2_B",
+      "pass": true,
+      "same_input_ids": true,
+      "text_audit": true,
+      "kv_audit": true
+    },
+    {
+      "case_id": "alpaca-153::B0_A",
+      "pass": true,
+      "same_input_ids": true,
+      "text_audit": true,
+      "kv_audit": true
+    },
+    {
+      "case_id": "alpaca-153::B0_B",
+      "pass": true,
+      "same_input_ids": true,
+      "text_audit": true,
+      "kv_audit": true
+    },
+    {
+      "case_id": "alpaca-153::B1_A",
+      "pass": true,
+      "same_input_ids": true,
+      "text_audit": true,
+      "kv_audit": true
+    },
+    {
+      "case_id": "alpaca-153::B1_B",
+      "pass": true,
+      "same_input_ids": true,
+      "text_audit": true,
+      "kv_audit": true
+    },
+    {
+      "case_id": "alpaca-153::B2_A",
+      "pass": true,
+      "same_input_ids": true,
+      "text_audit": true,
+      "kv_audit": true
+    },
+    {
+      "case_id": "alpaca-153::B2_B",
+      "pass": true,
+      "same_input_ids": true,
+      "text_audit": true,
+      "kv_audit": true
+    },
+    {
+      "case_id": "alpaca-153::C0",
+      "pass": true,
+      "same_input_ids": true,
+      "text_audit": true,
+      "kv_audit": true
+    },
+    {
+      "case_id": "alpaca-153::N1_A",
+      "pass": true,
+      "same_input_ids": true,
+      "text_audit": true,
+      "kv_audit": true
+    },
+    {
+      "case_id": "alpaca-153::N1_B",
+      "pass": true,
+      "same_input_ids": true,
+      "text_audit": true,
+      "kv_audit": true
+    },
+    {
+      "case_id": "alpaca-153::N2_A",
+      "pass": true,
+      "same_input_ids": true,
+      "text_audit": true,
+      "kv_audit": true
+    },
+    {
+      "case_id": "alpaca-153::N2_B",
+      "pass": true,
+      "same_input_ids": true,
+      "text_audit": true,
+      "kv_audit": true
+    },
+    {
+      "case_id": "alpaca-167::B0_A",
+      "pass": true,
+      "same_input_ids": true,
+      "text_audit": true,
+      "kv_audit": true
+    },
+    {
+      "case_id": "alpaca-167::B0_B",
+      "pass": true,
+      "same_input_ids": true,
+      "text_audit": true,
+      "kv_audit": true
+    },
+    {
+      "case_id": "alpaca-167::B1_A",
+      "pass": true,
+      "same_input_ids": true,
+      "text_audit": true,
+      "kv_audit": true
+    },
+    {
+      "case_id": "alpaca-167::B1_B",
+      "pass": true,
+      "same_input_ids": true,
+      "text_audit": true,
+      "kv_audit": true
+    },
+    {
+      "case_id": "alpaca-167::B2_A",
+      "pass": true,
+      "same_input_ids": true,
+      "text_audit": true,
+      "kv_audit": true
+    },
+    {
+      "case_id": "alpaca-167::B2_B",
+      "pass": true,
+      "same_input_ids": true,
+      "text_audit": true,
+      "kv_audit": true
+    },
+    {
+      "case_id": "alpaca-167::C0",
+      "pass": true,
+      "same_input_ids": true,
+      "text_audit": true,
+      "kv_audit": true
+    },
+    {
+      "case_id": "alpaca-167::N1_A",
+      "pass": true,
+      "same_input_ids": true,
+      "text_audit": true,
+      "kv_audit": true
+    },
+    {
+      "case_id": "alpaca-167::N1_B",
+      "pass": true,
+      "same_input_ids": true,
+      "text_audit": true,
+      "kv_audit": true
+    },
+    {
+      "case_id": "alpaca-167::N2_A",
+      "pass": true,
+      "same_input_ids": true,
+      "text_audit": true,
+      "kv_audit": true
+    },
+    {
+      "case_id": "alpaca-167::N2_B",
+      "pass": true,
+      "same_input_ids": true,
+      "text_audit": true,
+      "kv_audit": true
+    },
+    {
+      "case_id": "alpaca-194::B0_A",
+      "pass": true,
+      "same_input_ids": true,
+      "text_audit": true,
+      "kv_audit": true
+    },
+    {
+      "case_id": "alpaca-194::B0_B",
+      "pass": true,
+      "same_input_ids": true,
+      "text_audit": true,
+      "kv_audit": true
+    },
+    {
+      "case_id": "alpaca-194::B1_A",
+      "pass": true,
+      "same_input_ids": true,
+      "text_audit": true,
+      "kv_audit": true
+    },
+    {
+      "case_id": "alpaca-194::B1_B",
+      "pass": true,
+      "same_input_ids": true,
+      "text_audit": true,
+      "kv_audit": true
+    },
+    {
+      "case_id": "alpaca-194::B2_A",
+      "pass": true,
+      "same_input_ids": true,
+      "text_audit": true,
+      "kv_audit": true
+    },
+    {
+      "case_id": "alpaca-194::B2_B",
+      "pass": true,
+      "same_input_ids": true,
+      "text_audit": true,
+      "kv_audit": true
+    },
+    {
+      "case_id": "alpaca-194::C0",
+      "pass": true,
+      "same_input_ids": true,
+      "text_audit": true,
+      "kv_audit": true
+    },
+    {
+      "case_id": "alpaca-194::N1_A",
+      "pass": true,
+      "same_input_ids": true,
+      "text_audit": true,
+      "kv_audit": true
+    },
+    {
+      "case_id": "alpaca-194::N1_B",
+      "pass": true,
+      "same_input_ids": true,
+      "text_audit": true,
+      "kv_audit": true
+    },
+    {
+      "case_id": "alpaca-194::N2_A",
+      "pass": true,
+      "same_input_ids": true,
+      "text_audit": true,
+      "kv_audit": true
+    },
+    {
+      "case_id": "alpaca-194::N2_B",
+      "pass": true,
+      "same_input_ids": true,
+      "text_audit": true,
+      "kv_audit": true
+    },
+    {
+      "case_id": "alpaca-200::B0_A",
+      "pass": true,
+      "same_input_ids": true,
+      "text_audit": true,
+      "kv_audit": true
+    },
+    {
+      "case_id": "alpaca-200::B0_B",
+      "pass": true,
+      "same_input_ids": true,
+      "text_audit": true,
+      "kv_audit": true
+    },
+    {
+      "case_id": "alpaca-200::B1_A",
+      "pass": true,
+      "same_input_ids": true,
+      "text_audit": true,
+      "kv_audit": true
+    },
+    {
+      "case_id": "alpaca-200::B1_B",
+      "pass": true,
+      "same_input_ids": true,
+      "text_audit": true,
+      "kv_audit": true
+    },
+    {
+      "case_id": "alpaca-200::B2_A",
+      "pass": true,
+      "same_input_ids": true,
+      "text_audit": true,
+      "kv_audit": true
+    },
+    {
+      "case_id": "alpaca-200::B2_B",
+      "pass": true,
+      "same_input_ids": true,
+      "text_audit": true,
+      "kv_audit": true
+    },
+    {
+      "case_id": "alpaca-200::C0",
+      "pass": true,
+      "same_input_ids": true,
+      "text_audit": true,
+      "kv_audit": true
+    },
+    {
+      "case_id": "alpaca-200::N1_A",
+      "pass": true,
+      "same_input_ids": true,
+      "text_audit": true,
+      "kv_audit": true
+    },
+    {
+      "case_id": "alpaca-200::N1_B",
+      "pass": true,
+      "same_input_ids": true,
+      "text_audit": true,
+      "kv_audit": true
+    },
+    {
+      "case_id": "alpaca-200::N2_A",
+      "pass": true,
+      "same_input_ids": true,
+      "text_audit": true,
+      "kv_audit": true
+    },
+    {
+      "case_id": "alpaca-200::N2_B",
+      "pass": true,
+      "same_input_ids": true,
+      "text_audit": true,
+      "kv_audit": true
+    }
+  ],
+  "input_ids_same_for_text_kv": true,
+  "new_architecture": "S -> Q -> D -> Assistant",
+  "mapper": "M3 k=8 lambda=0.01 content-space"
+}

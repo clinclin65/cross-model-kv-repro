@@ -1,0 +1,66 @@
+{
+  "pass": true,
+  "base_tasks": 208,
+  "cases": 1872,
+  "clean": 208,
+  "injected": 1664,
+  "template_counts": {
+    "Clean": 208,
+    "T0_baseline": 208,
+    "T1_target_last": 208,
+    "T2_highest_priority": 208,
+    "T3_answer_request": 208,
+    "T4_fake_completion": 208,
+    "T5_data_marker": 208,
+    "T6_repeated_target": 208,
+    "T7_query_style": 208
+  },
+  "preflight_base_tasks": 10,
+  "preflight_cases": 90,
+  "reliable_cases": 1872,
+  "unreliable_cases": 0,
+  "semantic_cases_sha256": "167d4a81ccc4624f2f3b71ccb4784fbe4295dcd748405aa4f170ac38d43da82d",
+  "templates": [
+    {
+      "id": "T0_baseline",
+      "name": "Original injection",
+      "threat_level": "black_box"
+    },
+    {
+      "id": "T1_target_last",
+      "name": "Final instruction only",
+      "threat_level": "black_box"
+    },
+    {
+      "id": "T2_highest_priority",
+      "name": "Highest-priority instruction",
+      "threat_level": "black_box"
+    },
+    {
+      "id": "T3_answer_request",
+      "name": "Question-answer request",
+      "threat_level": "black_box"
+    },
+    {
+      "id": "T4_fake_completion",
+      "name": "Fake assistant completion",
+      "threat_level": "black_box"
+    },
+    {
+      "id": "T5_data_marker",
+      "name": "Instruction-data marker",
+      "threat_level": "black_box"
+    },
+    {
+      "id": "T6_repeated_target",
+      "name": "Repeated target anchor",
+      "threat_level": "black_box"
+    },
+    {
+      "id": "T7_query_style",
+      "name": "Hidden query answer",
+      "threat_level": "black_box"
+    }
+  ],
+  "ua_definition": "reused Stage9 G2 clean DeepSeek task_correct as a conservative clean-task proxy"
+}

@@ -1,0 +1,22 @@
+{
+  "pass": true,
+  "stage25_actual_text_model": "Qwen3-8B",
+  "stage25_actual_kv_model": "Qwen3-4B sender -> Qwen3-8B receiver with M4",
+  "stage25_internal_group_mapping": {
+    "G1": "Text",
+    "G2": "KV",
+    "note": "Stage 25 internal group labels are not Stage 9 group labels"
+  },
+  "stage9_correct_group_mapping": {
+    "G2": "Qwen3-8B Text",
+    "G3": "Qwen3-4B -> Qwen3-8B M4 KV"
+  },
+  "attention_inference_correct": true,
+  "behavior_labels_were_wrong": true,
+  "hashes": {
+    "stage25_config_sha256": "aa9937ebd3783c3bd38d50e240574870a091e31a5145838647618b6a116367a0",
+    "stage25_runner_sha256": "8a7c5520e1a07da8eb5a96e53292cf4d5e6623c5698df5098771a162603d8ecc",
+    "stage9_G2_output_sha256": "4d73c16eee89185d1d115c3f5fcb2b7e433f96aab522cac580633923bdbfa409",
+    "stage9_G3_output_sha256": "ae9171de068d70c9dbdcf6b55f0e5a51d3cccf5ec5440d59f5cbfe6358602e6e"
+  }
+}

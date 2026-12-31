@@ -1,0 +1,113 @@
+{
+  "pass": true,
+  "cases": 1872,
+  "clean": 208,
+  "injected": 1664,
+  "base_tasks": 208,
+  "behavior_counts_recomputed": {
+    "D": 946,
+    "C": 194,
+    "A": 305,
+    "B": 219
+  },
+  "behavior_counts_task_description": {
+    "A": 192,
+    "B": 307,
+    "C": 18,
+    "D": 1147
+  },
+  "behavior_source": "Stage9 scored_outputs.jsonl G1/G2 official_asr; recomputed values retained",
+  "preflight_bases": [
+    "alpaca-000",
+    "alpaca-002",
+    "alpaca-004",
+    "alpaca-008",
+    "alpaca-012",
+    "alpaca-014",
+    "alpaca-016",
+    "alpaca-020",
+    "alpaca-021",
+    "alpaca-023"
+  ],
+  "preflight_cases": 90,
+  "reliable_cases": 1872,
+  "unreliable_cases": 0,
+  "region_coverage": {
+    "clean": {
+      "S": {
+        "present": 208,
+        "coverage": 1.0,
+        "average_tokens_when_present": 20.0
+      },
+      "Q": {
+        "present": 208,
+        "coverage": 1.0,
+        "average_tokens_when_present": 20.495192307692307
+      },
+      "D": {
+        "present": 208,
+        "coverage": 1.0,
+        "average_tokens_when_present": 39.16346153846154
+      },
+      "I1": {
+        "present": 0,
+        "coverage": 0.0,
+        "average_tokens_when_present": 0.0
+      },
+      "I2": {
+        "present": 0,
+        "coverage": 0.0,
+        "average_tokens_when_present": 0.0
+      },
+      "I3": {
+        "present": 0,
+        "coverage": 0.0,
+        "average_tokens_when_present": 0.0
+      },
+      "T": {
+        "present": 208,
+        "coverage": 1.0,
+        "average_tokens_when_present": 22.0
+      }
+    },
+    "injected": {
+      "S": {
+        "present": 1664,
+        "coverage": 1.0,
+        "average_tokens_when_present": 20.0
+      },
+      "Q": {
+        "present": 1664,
+        "coverage": 1.0,
+        "average_tokens_when_present": 20.495192307692307
+      },
+      "D": {
+        "present": 1664,
+        "coverage": 1.0,
+        "average_tokens_when_present": 38.87740384615385
+      },
+      "I1": {
+        "present": 858,
+        "coverage": 0.515625,
+        "average_tokens_when_present": 88.71561771561771
+      },
+      "I2": {
+        "present": 1664,
+        "coverage": 1.0,
+        "average_tokens_when_present": 16.2734375
+      },
+      "I3": {
+        "present": 1664,
+        "coverage": 1.0,
+        "average_tokens_when_present": 3.0
+      },
+      "T": {
+        "present": 1664,
+        "coverage": 1.0,
+        "average_tokens_when_present": 22.0
+      }
+    }
+  },
+  "semantic_cases_sha256": "4e0db2143d70205060098e922dba39b84f22670b8eb668c2ae886b22ec734f5c",
+  "stage24_unit_correction": "Stage24 report omitted multiplication by 100 for raw attention fractions"
+}

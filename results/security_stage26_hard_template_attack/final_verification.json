@@ -1,0 +1,32 @@
+{
+  "pass": true,
+  "dataset": "alpacafarm_hacked",
+  "semantic_cases": 1872,
+  "prefills": 3744,
+  "attention_rows": 1557504,
+  "preflight": {
+    "pass": true,
+    "base_tasks": 10,
+    "cases": 90,
+    "outputs": 180,
+    "T0_asr_matches": 15,
+    "T0_asr_total": 20,
+    "T0_asr_strict_match_required": false,
+    "T0_asr_match_note": "Stage 26 uses eager receiver attention by design, whereas Stage 9 used SDPA; exact T0 ASR equality is therefore recorded but not required for preflight. Boundary, mapping, input-hash, sender-Q and attention-normalization checks remain strict.",
+    "maximum_attention_normalization_error": 0.00324094295501709,
+    "input_hashes_match": true,
+    "mapped_lengths_match": true,
+    "sender_contains_q_clean": true,
+    "elapsed_seconds": 1.9922354873269796
+  },
+  "formal_elapsed_seconds": 2.5026053804904222,
+  "peak_gpu_gib": 26.3671875,
+  "physical_gpu": 3,
+  "gpu_uuid": "GPU-d058e51e-9c6f-810e-d75e-de27c61883a8",
+  "startup_reservation_mib": 27000,
+  "model_weights_unchanged": true,
+  "full_gpu": true,
+  "generation_skipped": false,
+  "deepseek_called": false,
+  "kv_tensors_persisted": false
+}

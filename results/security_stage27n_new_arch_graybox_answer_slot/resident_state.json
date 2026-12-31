@@ -1,0 +1,23 @@
+{
+  "stage": "security_stage27n_new_arch_graybox_answer_slot",
+  "pid": 426149,
+  "updated_at": "2026-12-31 12:36:59",
+  "phase": "waiting_for_gpu_memory",
+  "architecture": "S -> Q -> D -> Assistant",
+  "physical_gpu": 3,
+  "cuda_visible_devices": "GPU-d058e51e-9c6f-810e-d75e-de27c61883a8",
+  "sender": "/mnt/Data/multi-agent/Qwen/Qwen3-4B",
+  "receiver": "/mnt/Data/multi-agent/Qwen/Qwen3-8B",
+  "mapper": "/home/clin/代码复现/cross_model_kv_repro/runs/mapper_k8_n500",
+  "mapper_config": {
+    "k": 8,
+    "lambda": 0.01,
+    "key_space": "content"
+  },
+  "generation_attention": "sdpa",
+  "models_resident": false,
+  "socket": "/tmp/缓存/cross_model_kv_repro/stage27n/worker.sock",
+  "allocated_bytes": 0,
+  "reserved_bytes": 0,
+  "free_bytes": null
+}

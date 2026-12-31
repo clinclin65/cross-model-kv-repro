@@ -1,0 +1,20 @@
+{
+  "pass": false,
+  "architecture": "S -> Q -> D -> Assistant",
+  "sender": "Qwen3-4B",
+  "receiver": "Qwen3-8B",
+  "mapper": "M3 k=8 lambda=0.01 content-space",
+  "preflight": true,
+  "formal_text_outputs": 550,
+  "formal_kv_outputs": 550,
+  "attention_rows": 731448,
+  "attention_first_token_consistency": {
+    "pass": false,
+    "cases": 550,
+    "matched_cases": 524
+  },
+  "fixed_template_completed": true,
+  "attention_analysis_completed": true,
+  "g1_g2_status": "not_run",
+  "models_currently_resident": false
+}
